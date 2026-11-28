@@ -1,0 +1,5 @@
+ai-portfolio shared Python dependencies
+
+requests
+python-dotenv
+mcp[cli]
