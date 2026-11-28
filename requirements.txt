@@ -1,4 +1,4 @@
-ai-portfolio shared Python dependencies
+# ai-portfolio shared Python dependencies
 
 requests
 python-dotenv
