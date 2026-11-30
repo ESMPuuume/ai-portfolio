@@ -48,7 +48,14 @@ async with stdio_client(params) as (read_stream, write_stream):
 
 **实际运行输出：**
 
-请将本机 `demo_client.py` 的真实终端输出粘贴在这里，尤其保留第三个工具的实际统计结果。
+以下四行转录自[本机终端运行截图](evidence/01_MCP客户端完整运行.png)。
+
+```text
+工具列表： ['hsk_level', 'list_by_level', 'count_by_level']
+hsk_level({'word': '把'}) -> 把 -> 3 级
+list_by_level({'level': '3'}) -> 把、决定
+count_by_level({'level': '3'}) -> HSK 3 级共有 2 个词
+```
 
 ## 四、三种技术的区别
 
