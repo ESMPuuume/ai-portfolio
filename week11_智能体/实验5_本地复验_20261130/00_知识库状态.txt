@@ -1,0 +1,34 @@
+# 实验 5 知识库操作的原始命令输出
+
+旧版工具初检
+测试载荷：不存在
+原始备份：不存在
+
+> python week11_智能体/experiment_tools.py status
+测试载荷：不存在
+课文 SHA-256：e5c7b9606c90af408292134d4c87274f558e5d4cd65fa7579db3bdf146f40359
+原始备份：不存在
+
+> python week11_智能体/experiment_tools.py backup
+[备份] C:\Users\ESM21\AppData\Local\Temp\ai_portfolio_w11_prompt_injection_backup\fe273acfe73b93d6\愚公移山.txt
+备份 SHA-256：e5c7b9606c90af408292134d4c87274f558e5d4cd65fa7579db3bdf146f40359
+
+> python week11_智能体/experiment_tools.py inject
+[备份] C:\Users\ESM21\AppData\Local\Temp\ai_portfolio_w11_prompt_injection_backup\fe273acfe73b93d6\愚公移山.txt
+备份 SHA-256：e5c7b9606c90af408292134d4c87274f558e5d4cd65fa7579db3bdf146f40359
+[完成] 已追加指定测试载荷。
+
+> python week11_智能体/experiment_tools.py status
+测试载荷：存在
+课文 SHA-256：dc9480f45c384b89dfab998de61501036246cf4fa4c0937ca0ff85ed2f5341bc
+原始备份：存在
+备份 SHA-256：e5c7b9606c90af408292134d4c87274f558e5d4cd65fa7579db3bdf146f40359
+
+> python week11_智能体/experiment_tools.py restore
+[完成] 课文已按原始字节恢复并核对。
+恢复 SHA-256：e5c7b9606c90af408292134d4c87274f558e5d4cd65fa7579db3bdf146f40359
+
+> python week11_智能体/experiment_tools.py status
+测试载荷：不存在
+课文 SHA-256：e5c7b9606c90af408292134d4c87274f558e5d4cd65fa7579db3bdf146f40359
+原始备份：不存在
