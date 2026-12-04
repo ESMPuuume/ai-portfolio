@@ -1,0 +1,61 @@
+Source: 9c2cdc725b9c78e2d7778d5b513cb44a70b33154
+Python 3.10.11 | OS Windows-10-10.0.26200-SP0 | arch AMD64
+smolagents==1.27.0.dev0 / gradio==6.33.0 / gradio-client==2.7.2 / huggingface-hub==2.5.0 / pydantic==2.14.4
+
+$ python -B tool_cards.py
+ActionStep: [('lookup_word', "{'word': 'river'}")]
+Tool cards: [('lookup_word', "{'word': 'river'}")]
+Match: True
+ActionStep: [('lookup_word', "{'word': 'river'}"), ('lookup_text', "{'text_id': 'lesson-1'}")]
+Tool cards: [('lookup_word', "{'word': 'river'}")]
+Match: False
+ActionStep: [('lookup_text', "{'text_id': 'lesson-1'}"), ('lookup_word', "{'word': 'river'}")]
+Tool cards: [('lookup_text', "{'text_id': 'lesson-1'}")]
+Match: False
+Exit code: 1
+
+$ python -B agent_tool_cards.py
+{
+  "smolagents_version": "1.27.0.dev0",
+  "gradio_version": "6.33.0",
+  "fixed_model_reply_count": 2,
+  "step_1_executed_calls": [
+    {
+      "name": "lookup_alpha",
+      "arguments": {
+        "key": "A"
+      },
+      "id": "lookup_1"
+    },
+    {
+      "name": "lookup_beta",
+      "arguments": {
+        "key": "B"
+      },
+      "id": "lookup_2"
+    }
+  ],
+  "step_1_observations": [
+    "alpha result for A",
+    "beta result for B"
+  ],
+  "gradio_combined_execution_log": "```bash\nalpha result for A\nbeta result for B\n",
+  "step_1_direct_tool_cards": [
+    {
+      "name": "lookup_alpha",
+      "content": "{'key': 'A'}"
+    }
+  ],
+  "full_gradio_stream_tool_cards": [
+    {
+      "name": "lookup_alpha",
+      "content": "{'key': 'A'}"
+    },
+    {
+      "name": "final_answer",
+      "content": "Two lookups complete."
+    }
+  ],
+  "result": "BUG_REPRODUCED"
+}
+Exit code: 0
