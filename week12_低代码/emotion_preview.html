@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>反馈情绪预览｜国际中文教学助教</title>
+  <style>
+    :root {
+      font-family: "Microsoft YaHei UI", "PingFang SC", system-ui, sans-serif;
+      color: #18243a;
+      background: #edf2f9;
+      line-height: 1.6;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    body { margin: 0; }
+    main { width: min(100% - 2rem, 54rem); margin: 0 auto; padding: clamp(1.5rem, 6vw, 4.75rem) 0; }
+    header { margin-bottom: 1.75rem; }
+    h1 { margin: 0; font-size: clamp(2rem, 6vw, 3.6rem); line-height: 1.15; letter-spacing: -.045em; }
+    header p { margin: .75rem 0 0; color: #43546f; }
+
+    fieldset { display: flex; flex-wrap: wrap; gap: .55rem; padding: 0; margin: 0 0 1rem; border: 0; }
+    legend { margin-bottom: .55rem; padding: 0; font-weight: 700; }
+    .choice { position: relative; display: grid; place-items: center; }
+    .choice input { position: absolute; inline-size: 1px; block-size: 1px; opacity: 0; }
+    .choice span {
+      min-inline-size: 5.25rem;
+      padding: .48rem .9rem;
+      border: 1px solid #b8c5d8;
+      border-radius: .7rem;
+      background: white;
+      color: #34455f;
+      text-align: center;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .choice:hover span { border-color: #526b97; }
+    .choice input:checked + span { border-color: #233f76; background: #233f76; color: white; }
+    :focus-visible, .choice input:focus-visible + span { outline: 3px solid #7651b6; outline-offset: 3px; }
+
+    .scene {
+      --accent: #1a664b;
+      --pastel: #d9efe4;
+      --rim: #a5ccbd;
+      --face: #ffe8ad;
+      display: grid;
+      grid-template-columns: minmax(0, 12rem) minmax(0, 1fr);
+      align-items: center;
+      gap: clamp(1rem, 4vw, 2.5rem);
+      min-block-size: 16rem;
+      padding: clamp(1.15rem, 4vw, 2.35rem);
+      border: 1px solid var(--rim);
+      border-radius: 1.3rem;
+      background: var(--pastel);
+    }
+    .scene[data-emotion="explain"] { --accent: #2d5390; --pastel: #dce9fa; --rim: #a9c0e1; --face: #f9e2a5; }
+    .scene[data-emotion="correct"] { --accent: #864123; --pastel: #fae5d7; --rim: #deb9a4; --face: #ffe0a2; }
+
+    .portrait { display: block; width: 100%; max-width: 12rem; margin: 0 auto; }
+    .portrait [data-expression] { display: none; }
+    .scene[data-emotion="encourage"] [data-expression="encourage"],
+    .scene[data-emotion="explain"] [data-expression="explain"],
+    .scene[data-emotion="correct"] [data-expression="correct"] { display: inline; }
+    .bubble {
+      position: relative;
+      padding: clamp(1rem, 4vw, 1.75rem);
+      border: 1px solid var(--rim);
+      border-radius: 1rem;
+      background: white;
+    }
+    .bubble::before {
+      position: absolute;
+      top: calc(50% - .52rem);
+      left: -.52rem;
+      inline-size: 1rem;
+      block-size: 1rem;
+      border: solid var(--rim);
+      border-width: 0 0 1px 1px;
+      background: white;
+      content: "";
+      rotate: 45deg;
+    }
+    .emotion-tag {
+      display: inline-flex;
+      padding: .18rem .65rem;
+      border: 1px solid var(--rim);
+      border-radius: 2rem;
+      background: var(--pastel);
+      color: var(--accent);
+      font-size: .92rem;
+      font-weight: 800;
+    }
+    .feedback { margin: .65rem 0 0; font-size: 1.06rem; white-space: pre-wrap; overflow-wrap: anywhere; }
+
+    details { margin-top: 1rem; padding: .8rem 1rem; border: 1px solid #c4cfdd; border-radius: .75rem; background: #f8fafd; }
+    summary { font-weight: 700; cursor: pointer; }
+    form { display: grid; gap: .7rem; margin-top: .65rem; }
+    label[for="reply"] { color: #43546f; }
+    textarea, button { font: inherit; }
+    textarea { width: 100%; min-height: 6.5rem; padding: .65rem; border: 1px solid #b8c5d8; border-radius: .55rem; resize: vertical; }
+    button { justify-self: start; padding: .4rem .8rem; border: 0; border-radius: .5rem; background: #233f76; color: white; cursor: pointer; }
+    #input-status { margin: 0; color: #8e3427; }
+    #input-status:empty { display: none; }
+
+    @media (max-width: 36rem) {
+      main { width: calc(100% - 1.5rem); }
+      .scene { grid-template-columns: minmax(0, 1fr); gap: 1.35rem; }
+      .portrait { max-width: 9.25rem; }
+      .bubble::before {
+        top: -.52rem;
+        left: calc(50% - .52rem);
+        border-width: 1px 0 0 1px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>反馈情绪预览</h1>
+      <p>切换标签，查看国际中文教学助教的表情与反馈气泡。</p>
+    </header>
+
+    <fieldset id="samples">
+      <legend>作文反馈示例</legend>
+      <label class="choice"><input type="radio" name="emotion" value="encourage" checked><span>鼓励</span></label>
+      <label class="choice"><input type="radio" name="emotion" value="explain"><span>讲解</span></label>
+      <label class="choice"><input type="radio" name="emotion" value="correct"><span>纠错</span></label>
+    </fieldset>
+
+    <section class="scene" id="scene" data-emotion="encourage" aria-label="助教预览">
+      <svg class="portrait" viewBox="0 0 184 184" aria-hidden="true">
+        <circle cx="92" cy="92" r="80" fill="#fff" opacity=".68"/>
+        <path d="M50 143c7-19 22-27 42-27s35 8 42 27" fill="var(--accent)"/>
+        <path d="M52 145v-23c13-4 28-1 40 6 12-7 27-10 40-6v23c-13-3-27-1-40 6-13-7-27-9-40-6Z" fill="#fffbf3" stroke="#24364c" stroke-width="3" stroke-linejoin="round"/>
+        <path d="M92 128v23M63 131l15 2m28 0 15-2" fill="none" stroke="var(--accent)" stroke-width="2.4" stroke-linecap="round"/>
+        <path d="M50 73c-6-12-2-25 9-34 3 8 11 11 15 12 9-4 27-4 36 0 4-1 12-4 15-12 11 9 15 22 9 34 3 6 4 11 4 17 0 25-19 40-46 40S46 115 46 90c0-6 1-11 4-17Z" fill="var(--face)" stroke="#24364c" stroke-width="3.8" stroke-linejoin="round"/>
+        <path d="M60 72c7-11 19-13 32-10 13-3 25-1 32 10" fill="none" stroke="#fff6d8" stroke-width="5.5" stroke-linecap="round"/>
+        <ellipse cx="69" cy="102" rx="6" ry="3" fill="#cf7657" opacity=".55"/>
+        <ellipse cx="115" cy="102" rx="6" ry="3" fill="#cf7657" opacity=".55"/>
+
+        <g data-expression="encourage" fill="none" stroke="#24364c" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M66 89q7-12 14 0m24 0q7-12 14 0"/>
+          <path d="M82 99h20q-2 13-10 13t-10-13Z" fill="#e07562"/>
+          <path d="M141 54v14m-7-7h14M42 50v10m-5-5h10" stroke="var(--accent)"/>
+        </g>
+        <g data-expression="explain" fill="none" stroke="#24364c" stroke-width="3.6" stroke-linecap="round">
+          <circle cx="73" cy="89" r="4.3" fill="#24364c" stroke="none"/>
+          <circle cx="111" cy="89" r="4.3" fill="#24364c" stroke="none"/>
+          <path d="M82 103q10 10 20 0M100 78q8-4 14 0"/>
+          <path d="M141 47q4-7 9-1 3 5-4 8l-3 3m0 5v.4" stroke="var(--accent)"/>
+        </g>
+        <g data-expression="correct" fill="none" stroke="#24364c" stroke-width="3.6" stroke-linecap="round">
+          <circle cx="73" cy="90" r="4.2" fill="#24364c" stroke="none"/>
+          <circle cx="111" cy="90" r="4.2" fill="#24364c" stroke="none"/>
+          <path d="m66 79 13 3m26 0 13-3m-33 22q7 4 14 0"/>
+          <path d="M142 47v12m0 6v.4" stroke="var(--accent)"/>
+        </g>
+      </svg>
+
+      <div class="bubble" aria-live="polite" aria-atomic="true">
+        <span class="emotion-tag" id="emotion-tag">情绪：鼓励</span>
+        <p class="feedback" id="feedback">你把时间、人物和地点都交代清楚了。“我们玩得很开心”也用对了。</p>
+      </div>
+    </section>
+
+    <details>
+      <summary>粘贴助教反馈</summary>
+      <form id="reply-form">
+        <label for="reply">保留末行的情绪标签，例如「情绪：讲解」。</label>
+        <textarea id="reply" rows="4"></textarea>
+        <button type="submit">预览反馈</button>
+        <p role="status" id="input-status"></p>
+      </form>
+    </details>
+  </main>
+  <script>
+    const samples = {
+      encourage: { label: "鼓励", text: "你把时间、人物和地点都交代清楚了。“我们玩得很开心”也用对了。" },
+      explain: { label: "讲解", text: "“玩得很开心”里的“得”介绍玩得怎么样。试着用“跑得很快”造一个句子。" },
+      correct: { label: "纠错", text: "把“我拍照很多”改成“我拍了很多照片”。“很多”放在“照片”前面。" }
+    };
+    const scene = document.querySelector("#scene");
+    const tag = document.querySelector("#emotion-tag");
+    const feedback = document.querySelector("#feedback");
+    const choices = [...document.querySelectorAll('input[name="emotion"]')];
+    const reply = document.querySelector("#reply");
+    const status = document.querySelector("#input-status");
+
+    function render(emotion, text) {
+      scene.dataset.emotion = emotion;
+      tag.textContent = "情绪：" + samples[emotion].label;
+      feedback.textContent = text;
+      status.textContent = "";
+    }
+
+    choices.forEach((choice) => {
+      choice.addEventListener("change", () => render(choice.value, samples[choice.value].text));
+    });
+
+    document.querySelector("#reply-form").addEventListener("submit", (event) => {
+      event.preventDefault();
+      const lines = reply.value.trim().split(/\r?\n/);
+      const lastLine = lines.pop().trim();
+      const match = /^情绪\s*[:：]\s*(鼓励|讲解|纠错)$/.exec(lastLine);
+      const body = lines.join("\n").trim();
+      if (!match || !body) {
+        status.textContent = "请输入反馈正文，并在末行写「情绪：鼓励」「情绪：讲解」或「情绪：纠错」。";
+        return;
+      }
+      const emotion = Object.keys(samples).find((key) => samples[key].label === match[1]);
+      choices.forEach((choice) => { choice.checked = false; });
+      render(emotion, body);
+    });
+  </script>
+</body>
+</html>

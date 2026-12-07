@@ -1,0 +1,2 @@
+# Keep terminal captures byte-for-byte identical to their recorded SHA-256 on every OS.
+*.txt -text whitespace=trailing-space,space-before-tab,cr-at-eol
