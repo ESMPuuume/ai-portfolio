@@ -1,0 +1,21 @@
+diff --git a/src/dotenv/main.py b/src/dotenv/main.py
+index 5faa7f0..4ee6abf 100644
+--- a/src/dotenv/main.py
++++ b/src/dotenv/main.py
+@@ -442,6 +442,6 @@ def load_dotenv(
+         dotenv_path: Absolute or relative path to .env file. A leading `~` is
+             expanded to the user's home directory.
+-        stream: Text stream (such as `io.StringIO`) with .env content, used if
+-            `dotenv_path` is `None`.
++        stream: Text stream (such as `io.StringIO`) with .env content. Used if
++            `dotenv_path` is `None` or the specified file does not exist.
+         verbose: Whether to output a warning the .env file is missing.
+         override: Whether to override the system environment variables with the variables
+@@ -497,5 +497,6 @@ def dotenv_values(
+         dotenv_path: Absolute or relative path to the .env file. A leading `~` is
+             expanded to the user's home directory.
+-        stream: `StringIO` object with .env content, used if `dotenv_path` is `None`.
++        stream: Text stream (such as `io.StringIO`) with .env content. Used if
++            `dotenv_path` is `None` or the specified file does not exist.
+         verbose: Whether to output a warning if the .env file is missing.
+         interpolate: Whether to interpolate variables using POSIX variable expansion.
