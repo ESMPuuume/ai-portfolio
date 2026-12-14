@@ -1,0 +1,62 @@
+pypinyin 0.55.0  |  Python 3.10.11 | git version 2.56.0.windows.3
+太行、王屋二山
+  原版   tài xíng 、 wáng wū èr shān
+  课堂   tài háng 、 wáng wū èr shān
+  练习   tài ____ 、 wáng wū èr shān
+行云流水
+  原版   xíng yún liú shuǐ
+  课堂   xíng yún liú shuǐ
+  练习   ____ yún liú shuǐ
+轻舟已过万重山
+  原版   qīng zhōu yǐ guò wàn zhòng shān
+  课堂   qīng zhōu yǐ guò wàn chóng shān
+  练习   qīng zhōu yǐ guò wàn ____ shān
+举足轻重
+  原版   jǔ zú qīng zhòng
+  课堂   jǔ zú qīng zhòng
+  练习   jǔ zú qīng ____
+中流砥柱
+  原版   zhōng liú dǐ zhù
+  课堂   zhōng liú dǐ zhù
+  练习   ____ liú dǐ zhù
+百发百中
+  原版   bǎi fā bǎi zhòng
+  课堂   bǎi fā bǎi zhòng
+  练习   bǎi fā bǎi ____
+行家里手
+  原版   háng jiā lǐ shǒu
+  课堂   háng jiā lǐ shǒu
+  练习   ____ jiā lǐ shǒu
+重见天日
+  原版   chóng jiàn tiān rì
+  课堂   chóng jiàn tiān rì
+  练习   ____ jiàn tiān rì
+愚公移山
+  原版   yú gōng yí shān
+  课堂   yú gōng yí shān
+  练习   yú gōng yí shān
+山清水秀
+  原版   shān qīng shuǐ xiù
+  课堂   shān qīng shuǐ xiù
+  练习   shān qīng shuǐ xiù
+秀外慧中
+  原版   xiù wài huì zhōng
+  课堂   xiù wài huì zhōng
+  练习   xiù wài huì ____
+中流砥柱
+  原版   zhōng liú dǐ zhù
+  课堂   zhōng liú dǐ zhù
+  练习   ____ liú dǐ zhù
+PASS  十二个词句逐行输出
+PASS  原版复现两个问题
+PASS  改造后八个目标位置与标准读音一致
+PASS  四个接龙词保持原注音
+PASS  不加参数时原命令行为保持不变
+PASS  数字声调经过原库风格转换
+PASS  不把口语的“太行”改成山名
+PASS  长词优先，保留上下文
+PASS  数字、连续标点及多个空位不移位
+PASS  拒绝多个候选读音
+PASS  拒绝同时选两种模式
+PASS  离线练习的题干与三组程序输出一致
+通过 12 / 12

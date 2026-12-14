@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>山水接龙 · 华文小助手</title>
+<style>
+:root{
+  --jade:#1b594e;
+  --vermilion:#b04429;
+  --ink:#203e38;
+  --song:"STSong","Songti SC","Noto Serif CJK SC","SimSun",serif;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{background:#f4f3e9;color:var(--ink);font:16px/1.6 "Microsoft YaHei","PingFang SC",sans-serif;margin:0}
+main{max-width:944px;margin:0 auto;padding:0 22px}
+header,.tools,.stats,.line,#scene,#end,footer{display:flex;align-items:center;justify-content:space-between}
+header{padding:24px 0 18px}
+h1{display:flex;align-items:center;gap:12px;font:700 27px var(--song);letter-spacing:3px;margin:0}
+.seal{display:inline-block;background:var(--vermilion);color:white;border:1px solid #fff8e9;outline:1px solid var(--vermilion);font:700 14px/1.1 var(--song);letter-spacing:0;writing-mode:vertical-rl;padding:4px 3px;transform:rotate(-4deg);border-radius:2px}
+button,input,summary{font:inherit;color:inherit}
+button,summary{cursor:pointer}
+button{border:0;background:transparent;padding:0}
+button:focus-visible,summary:focus-visible,input:focus{outline:3px solid #ba8026;outline-offset:3px}
+.tools{gap:22px;color:#455f55;font-size:14px}
+.tools button:hover,summary:hover{color:var(--vermilion)}
+#rules{position:relative}
+#rules div{position:absolute;z-index:2;right:0;top:32px;width:min(310px,80vw);background:#fffef7;padding:16px 20px;border:1px solid #ced6c8;box-shadow:0 10px 30px #1c3a3330;border-radius:10px;line-height:1.9}
+.paper{border:1px solid #d4daca;border-radius:18px;overflow:hidden;background:#fffdf8;box-shadow:0 12px 40px #3858420a}
+.vista{isolation:isolate;position:relative;background:linear-gradient(#e5eee7,#fcf8e9 82%);padding:22px 30px 35px}
+.hills{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
+.stats{font-size:14px;font-weight:600;line-height:1.2}
+.points{font-size:14px}.points b{font:700 32px Georgia;color:var(--vermilion);vertical-align:middle;margin-left:3px}
+#progress{display:flex;gap:4px;margin-top:8px}
+#progress i{display:block;width:20px;height:4px;background:#b8cdc1;border-radius:3px}
+#progress i.on{background:var(--jade)}
+#box{display:flex;justify-content:center;gap:clamp(6px,1.4vw,14px);margin:17px 0 16px}
+#box span{font:700 clamp(36px,8vw,62px)/1 var(--song);display:grid;place-items:center;width:clamp(54px,16.6vw,94px);aspect-ratio:1;background:#fffdf4f5;border:1px solid #c6cfbf;border-radius:7px;box-shadow:0 3px 0 #314c3c17}
+#box span:last-child{background:var(--jade);color:#fff9e7;border:4px double #e4e7ce}
+#meaning{width:fit-content;max-width:75%;text-align:center;margin:auto;font-size:16px;line-height:1.6;padding:2px 12px;border-radius:6px;background:#f9f9eece}
+.desk{max-width:710px;margin:auto;padding:20px 30px 14px}
+label{font-size:17px;font-weight:600}
+#target{font-size:21px;color:var(--vermilion)}
+.line{gap:10px;margin:10px 0 20px}
+input,.line button,#again{height:50px;border-radius:8px}
+input{background:#fff;min-width:0;flex:1;border:1px solid #b1bfb4;padding:0 16px;font-size:18px}
+input::placeholder{color:#67786f;font-size:15px}
+.line button,#again{padding:0 24px;font-weight:bold}
+#submit,#again{background:var(--jade);color:white;letter-spacing:3px}
+#submit:hover,#again:hover{background:#113f39}
+#hint{background:#fffdf8;border:1px solid #a8baae;color:var(--jade)}
+#hint:hover{background:#eff4e9}
+#hint:disabled{opacity:.58;cursor:default}
+#end{font:700 24px var(--song);margin:6px 0 22px}
+#scene{border-radius:12px;background:#eaf2f8;color:#204c70;padding:8px 18px 8px 11px;min-height:102px;justify-content:flex-start;gap:8px}
+#scene[data-mood="鼓励"]{background:#e6f3e7;color:#20543f}
+#scene[data-mood="纠错"]{background:#faebdd;color:#823720}
+#scene b{font-size:14px;letter-spacing:1px}
+#tip{margin:3px 0 0;font-size:16px;color:var(--ink)}
+#notice{font-size:14px;margin:4px}
+#review{margin-top:15px;padding:10px 0 2px;border-top:1px solid #dfe4d8;color:#3d5b50;font-size:15px}
+#history{margin:10px 0;padding-left:24px}
+#history li{padding:5px 0}
+#history b{margin-right:16px;color:var(--jade)}
+footer{font-size:13px;color:#536c61;padding:14px 2px 20px}
+@media(max-width:640px){
+  main{padding:0 12px}header{padding:18px 3px 15px}h1{font-size:21px;gap:8px;letter-spacing:1px}
+  .tools{gap:12px;font-size:13px}.seal{font-size:12px}
+  .vista{padding:15px 12px 20px}#box{margin:15px 0}#meaning{font-size:14px;max-width:93%}
+  .desk{padding:15px}label{font-size:15px}#target{font-size:18px}
+  .line{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin:6px 0 12px}
+  input{grid-column:1/-1;width:100%}.line button,#again{padding:0 12px;height:44px}
+  #scene{padding:10px 12px 10px 5px;gap:2px}#avatar{width:66px;height:66px}#tip{font-size:15px}
+  #end{font-size:18px}#review{margin-top:12px}footer{font-size:11px}
+}
+</style>
+</head>
+<body>
+<main>
+  <header><h1><span class="seal">山水</span>成语接龙</h1><div class="tools"><button id="restart">重新开始</button><details id="rules"><summary>玩法</summary>
+  <div>从“愚公移山”出发。上一词的末字要和下一词的首字完全相同，每词四个汉字，不能重复。<br>本局接对五棒即通关，每棒 10 分。只判本课词库中的词。提示依次给出词义、前两个字与示例，不扣分。</div></details></div></header>
+  <section class="paper" aria-label="接龙练习">
+    <div class="vista">
+      <svg class="hills" viewBox="0 0 960 288" preserveAspectRatio="none" aria-hidden="true">
+        <defs>
+          <linearGradient id="wash" x2="0" y2="1">
+            <stop stop-color="#769a98"/><stop offset="1" stop-color="#e5eee6"/>
+          </linearGradient>
+          <linearGradient id="ink" x2="0" y2="1">
+            <stop stop-color="#315e59"/><stop offset="1" stop-color="#90b4a8"/>
+          </linearGradient>
+          <g id="pine" fill="currentColor"><path d="M0 0l-3-23-6 4 3-7-9 3 8-9-6 2 8-12-4 1 8-13 1-9 5 18 4 5-5-1 9 12-8-3 11 11-11-3 5 6-8-4 1 22Z"/></g>
+        </defs>
+        <circle cx="782" cy="105" r="40" fill="#d98157" opacity=".83"/>
+        <path fill="url(#wash)" opacity=".64" d="M0 90 24 95 46 72 61 75 83 110 99 104 122 144 154 113 174 93 180 96 196 85 209 91 232 133 246 139 253 163 290 182 336 209 420 250 507 245 584 222 663 171 687 163 725 124 747 128 770 147 813 118 830 89 840 86 853 59 869 52 884 79 896 85 901 105 920 125 960 62V288H0Z"/>
+        <path fill="url(#ink)" opacity=".64" d="M0 98 22 120 36 146 53 121 71 110 90 132 107 163 127 156 146 167 165 193 192 204 235 235 302 250 381 265 560 257 641 241 710 211 734 191 744 196 769 161 789 166 810 148 823 128 837 126 867 161 880 156 914 183 960 153V288H0Z"/>
+        <path fill="#f5f5e9" opacity=".8" d="M0 205q225 29 340 40l-208 4 286 14 420-58-97 29 219-11v65H0Z"/>
+        <path fill="#48766e" d="M0 140q44 35 59 50t65 44l56 20 60 8 58 15L0 288ZM960 109l-32 29-21 37-23 13-36 28-33 9-49 31-84 22 278 10Z"/>
+        <g color="#38645b"><use href="#pine" transform="translate(64 222) scale(.84)"/><use href="#pine" transform="translate(86 232) scale(.57)"/><use href="#pine" transform="translate(103 236) scale(.4)"/><use href="#pine" transform="translate(892 201) scale(.76)"/><use href="#pine" transform="translate(875 212) scale(.5)"/></g>
+        <path fill="#224b47" d="M0 208q35 10 75 45l68 13 127 22H0ZM960 172q-39 28-60 58t-82 30l-73 28h215Z"/>
+        <g color="#224b47"><use href="#pine" transform="translate(22 239) scale(1.4)"/><use href="#pine" transform="translate(41 247) scale(.65)"/><use href="#pine" transform="translate(939 224) scale(1.6)"/><use href="#pine" transform="translate(913 242) scale(.86)"/></g>
+        <path stroke="#31504c" stroke-width="2" fill="none" stroke-linecap="round" d="M670 68q11-3 15 4 6-10 15-10m-48-13q8-2 12 3 4-6 10-6m-34 31q6 0 8 3 3-6 9-6"/>
+      </svg>
+      <div class="stats"><div><span id="stage"></span><div id="progress"></div></div><span class="points">得分 <b id="score">0</b></span></div>
+      <div id="box" aria-label="当前成语"></div>
+      <p id="meaning"></p>
+    </div>
+    <div class="desk">
+      <div id="form">
+        <label for="ans">接一个以「<b id="target">山</b>」开头的四字成语</label>
+        <div class="line">
+          <input type="text" id="ans" autocomplete="off" spellcheck="false" maxlength="32" placeholder="输入成语，回车提交">
+          <button id="submit">接龙</button>
+          <button id="hint">给我提示</button>
+        </div>
+      </div>
+      <div id="end" hidden><strong>五棒接龙成功</strong><button id="again">再来一局</button></div>
+      <div id="scene" role="status" aria-live="polite" aria-atomic="true">
+        <img id="avatar" width="86" height="86" alt="">
+        <div><b>华文小助手 · <span id="mood"></span></b><p id="tip"></p></div>
+      </div>
+      <p id="notice" role="status" hidden></p>
+      <details id="review"><summary>本局词单<span id="count"></span></summary><ol id="history"></ol></details>
+    </div>
+  </section>
+  <footer>华文小助手　·　四字成语练习 <span>离线版　/　48 词</span></footer>
+</main>
+<script>
+const bank = {
+  "愚公移山": "比喻有毅力，肯下苦功克服困难。",
+  "山清水秀": "山水清丽，景色优美。",
+  "秀外慧中": "外表秀丽，内心聪慧。",
+  "中流砥柱": "比喻在困难中起支撑作用的人或力量。",
+  "柱石之臣": "比喻能担负国家重任的大臣。",
+  "臣心如水": "形容为臣清廉，内心像水一样清澈。",
+  "山高水长": "比喻品格高尚，影响深远，也指情谊深厚。",
+  "长驱直入": "一路向前，毫无阻挡。",
+  "入木三分": "形容书法笔力强，也比喻见解深刻。",
+  "分秒必争": "每一秒都要争取，形容抓紧时间。",
+  "争先恐后": "争着向前，唯恐落在后面。",
+  "山穷水尽": "山和水都到了尽头，比喻陷入困境。",
+  "尽善尽美": "好到极点，没有缺点。",
+  "美中不足": "整体很好，还有一点缺憾。",
+  "足智多谋": "富有智慧，善于想办法。",
+  "谋事在人": "事情要靠人去筹划和努力。",
+  "山明水秀": "山色明净，水光秀丽，形容风景优美。",
+  "山盟海誓": "形容相爱的人立下永不变心的誓言。",
+  "誓不两立": "发誓不与对方同时存在，形容矛盾极深。",
+  "立竿见影": "竖起竹竿就看见影子，比喻很快见到效果。",
+  "影影绰绰": "隐隐约约，看得不真切。",
+  "绰绰有余": "形容非常宽裕，用不完。",
+  "山崩地裂": "山倒了，地裂了，形容声势巨大。",
+  "裂石穿云": "像能震裂石头、穿过云层，形容声音高亢。",
+  "云开日出": "乌云散去，太阳出来，比喻局面转好。",
+  "出人意料": "事情的发展超出了原先的想象。",
+  "料事如神": "形容预料事情非常准确。",
+  "长年累月": "经过了很多年月，时间很长。",
+  "月明星稀": "月光明亮，能看到的星星很少。",
+  "稀世之宝": "世上很少见的珍宝。",
+  "宝刀未老": "比喻年纪虽大，本领依然很高。",
+  "长话短说": "用简短的话把事情说明白。",
+  "说一不二": "说了就算数，也形容说话很有分量。",
+  "二话不说": "没有多说什么，马上就行动。",
+  "说到做到": "答应的事一定去做。",
+  "长风破浪": "比喻志向远大，勇敢地克服困难。",
+  "浪子回头": "走过弯路的人改过自新。",
+  "头头是道": "形容说话、做事很有条理。",
+  "道听途说": "在路上听来又传出去，指没有根据的传闻。",
+  "尽心尽力": "用尽心思和力气。",
+  "力不从心": "心里想做，力量跟不上。",
+  "心想事成": "祝愿想做的事都能实现。",
+  "成千上万": "形容数量非常多。",
+  "云淡风轻": "云很淡，风很轻，形容天气晴好。",
+  "轻而易举": "做起来很容易，不费多少力气。",
+  "举一反三": "从一件事推知其他类似的事情。",
+  "到此为止": "事情在这里结束，不再继续。",
+  "止步不前": "停下脚步，不再前进。"
+};
+// 沿用 W12 的小猫底图。每个标签仅保留自己的表情组，作为独立的内嵌图片加载。
+const baseArt = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 184 184" aria-hidden="true">
+        <circle cx="92" cy="92" r="80" fill="#fff" opacity=".68"/>
+        <path d="M50 143c7-19 22-27 42-27s35 8 42 27" fill="var(--accent)"/>
+        <path d="M52 145v-23c13-4 28-1 40 6 12-7 27-10 40-6v23c-13-3-27-1-40 6-13-7-27-9-40-6Z" fill="#fffbf3" stroke="#24364c" stroke-width="3" stroke-linejoin="round"/>
+        <path d="M92 128v23M63 131l15 2m28 0 15-2" fill="none" stroke="var(--accent)" stroke-width="2.4" stroke-linecap="round"/>
+        <path d="M50 73c-6-12-2-25 9-34 3 8 11 11 15 12 9-4 27-4 36 0 4-1 12-4 15-12 11 9 15 22 9 34 3 6 4 11 4 17 0 25-19 40-46 40S46 115 46 90c0-6 1-11 4-17Z" fill="var(--face)" stroke="#24364c" stroke-width="3.8" stroke-linejoin="round"/>
+        <path d="M60 72c7-11 19-13 32-10 13-3 25-1 32 10" fill="none" stroke="#fff6d8" stroke-width="5.5" stroke-linecap="round"/>
+        <ellipse cx="69" cy="102" rx="6" ry="3" fill="#cf7657" opacity=".55"/>
+        <ellipse cx="115" cy="102" rx="6" ry="3" fill="#cf7657" opacity=".55"/>
+
+        <g data-expression="encourage" fill="none" stroke="#24364c" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M66 89q7-12 14 0m24 0q7-12 14 0"/>
+          <path d="M82 99h20q-2 13-10 13t-10-13Z" fill="#e07562"/>
+          <path d="M141 54v14m-7-7h14M42 50v10m-5-5h10" stroke="var(--accent)"/>
+        </g>
+        <g data-expression="explain" fill="none" stroke="#24364c" stroke-width="3.6" stroke-linecap="round">
+          <circle cx="73" cy="89" r="4.3" fill="#24364c" stroke="none"/>
+          <circle cx="111" cy="89" r="4.3" fill="#24364c" stroke="none"/>
+          <path d="M82 103q10 10 20 0M100 78q8-4 14 0"/>
+          <path d="M141 47q4-7 9-1 3 5-4 8l-3 3m0 5v.4" stroke="var(--accent)"/>
+        </g>
+        <g data-expression="correct" fill="none" stroke="#24364c" stroke-width="3.6" stroke-linecap="round">
+          <circle cx="73" cy="90" r="4.2" fill="#24364c" stroke="none"/>
+          <circle cx="111" cy="90" r="4.2" fill="#24364c" stroke="none"/>
+          <path d="m66 79 13 3m26 0 13-3m-33 22q7 4 14 0"/>
+          <path d="M142 47v12m0 6v.4" stroke="var(--accent)"/>
+        </g>
+      </svg>`;
+const frames = {
+  鼓励: ['encourage', '#19614d', '#ffe8ad'],
+  讲解: ['explain', '#2d5390', '#f9e2a5'],
+  纠错: ['correct', '#864123', '#ffe0a2']
+};
+const avatar = document.getElementById('avatar');
+let textOnly = false;
+avatar.addEventListener('error', () => {
+  if(textOnly) return;
+  textOnly = true;
+  avatar.hidden = true;
+  el('notice').textContent = '形象未能加载，已切换为文字提示。';
+  el('notice').hidden = false;
+  setTimeout(() => { el('notice').hidden = true; }, 2800);
+});
+function showFace(tag) {
+  if(textOnly) return;
+  const [key, ink, face] = frames[tag] || frames.讲解;
+  const art = baseArt.replace(/<g data-expression="(\w+)"[\s\S]*?<\/g>/g,
+    (group, mood) => mood === key ? group : '')
+    .replaceAll('var(--accent)', ink).replaceAll('var(--face)', face);
+  avatar.alt = '小猫助教：' + tag;
+  avatar.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(art);
+}
+
+const el = id => document.getElementById(id);
+const ans = el('ans'), used = ['愚公移山'];
+let last = '山', score = 0, clue = 0, candidate = '';
+const goal = 5;
+const done = () => used.length > goal;
+const options = () => Object.keys(bank).filter(w => w[0] === last && !used.includes(w));
+
+function feedback(tag, message) {
+  el('scene').dataset.mood = tag;
+  el('mood').textContent = tag;
+  el('tip').textContent = message;
+  showFace(tag);
+}
+
+function draw(){
+  const current = used.at(-1);
+  el('box').replaceChildren(...Array.from(current, ch => {
+    const tile = document.createElement('span');
+    tile.textContent = ch;
+    return tile;
+  }));
+  el('meaning').textContent = bank[current];
+  el('score').textContent = score;
+  el('stage').textContent = done() ? '五棒完成' : '第 ' + (used.length) + ' 棒，共 5 棒';
+  el('progress').replaceChildren(...Array.from({length: goal},(_,i) => {
+    const step = document.createElement('i');
+    if (i < used.length - 1) step.className = 'on';
+    return step;
+  }));
+  el('history').replaceChildren(...used.map(word => {
+    const row = document.createElement('li');
+    const name = document.createElement('b');
+    name.textContent = word;
+    row.append(name, bank[word]);
+    return row;
+  }));
+  el('count').textContent = '（' + used.length + ' 词）';
+  el('target').textContent = last;
+  el('form').hidden = done();
+  el('end').hidden = !done();
+  el('hint').textContent = firstHint;
+  el('hint').disabled = false;
+  el('restart').hidden = done();
+  if(done()) {
+    el('review').open = true;
+    el('again').focus({preventScroll:true});
+  }
+}
+
+function check(){
+  if(done()) return;
+  const w = ans.value.trim();
+  function retry(message){
+    feedback('纠错',message);
+    ans.focus({preventScroll:true});
+    ans.select();
+  }
+  if(!w) return retry('先写一个以“' + last + '”开头的成语。想不起来可以看提示。');
+  if(!/^[\u4e00-\u9fff]{4}$/u.test(w)) return retry('这一局练四字成语。请写四个汉字，不加标点。');
+  if(used.includes(w)) return retry('“' + w + '”已经在接龙里了。换一个以“' + last + '”开头的成语吧。');
+  if(w[0] !== last) return retry('你写的第一个字是“' + w[0] + '”。上一棒落在“' + last + '”，请从这个字接。');
+  if(!Object.hasOwn(bank,w)) return retry('首字接上了！练习库里还没有这个词，可以留给老师判断。请换一个试试。');
+  // 判定全部通过后，才更新本局的三个状态量。
+  score += 10;
+  used.push(w);
+  last = w.at(-1);
+  ans.value = '';
+  clue = 0;
+  draw();
+  feedback('鼓励', done() ? '五棒都接上了！选一个刚学的成语，给同桌说一句话吧。'
+    : '接对了！“' + w + '”的最后一个字是“' + last + '”。接下来轮到你。');
+  if(!done()) ans.focus({preventScroll:true});
+}
+
+function hint(){
+  if(done()) return;
+  if(clue === 0) {
+    const list = options();
+    candidate = list[Math.floor(Math.random()*list.length)];
+    feedback('讲解','想一个这样的成语：' + bank[candidate]);
+    el('hint').textContent = '看两个字';
+  } else if(clue === 1) {
+    feedback('讲解', candidate.slice(0,2) + '□□　' + bank[candidate]);
+    el('hint').textContent = '看示例';
+  } else {
+    feedback('讲解','可以接“' + candidate + '”。先读一遍，再自己输入。');
+    el('hint').disabled = true;
+  }
+  clue++;
+  ans.focus({preventScroll:true});
+}
+
+function restart(){
+  used.splice(1);
+  score = clue = 0;
+  last = '山';
+  ans.value = '';
+  el('review').open = false;
+  draw();
+  feedback('讲解','再来一条不同的路线吧。先从“山”接起。');
+  ans.focus({preventScroll:true});
+}
+const firstHint = el('hint').textContent;
+el('submit').addEventListener('click', check);
+ans.addEventListener('keydown', event => {
+  if(event.key === 'Enter' && !event.isComposing && event.keyCode !== 229 && !event.repeat) {
+    event.preventDefault();
+    check();
+  }
+});
+el('hint').addEventListener('click', hint);
+el('again').addEventListener('click', restart);
+el('restart').addEventListener('click', () => {
+  if(used.length === 1 || confirm('重新开始会清空本局得分和词单，继续吗？')) restart();
+});
+draw();
+feedback('讲解','“愚公移山”的末字是“山”。想一想，哪个成语能形容山水很美？');
+</script>
+</body>
+</html>

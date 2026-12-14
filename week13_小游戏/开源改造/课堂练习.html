@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>山中有声 · 多音字辨读</title>
+<style>
+:root{--paper:#f9f6ed;--ink:#163d3b;--red:#ad452d;--line:#cdd3c9;--mute:#536b68}
+*{box-sizing:border-box}
+body{font-family:"Microsoft YaHei","PingFang SC",sans-serif;color:var(--ink);background:var(--paper);margin:0}
+main{max-width:900px;width:91%;margin:0 auto}
+header,footer,.row,.tabs,.head{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{padding:30px 0 20px;border-bottom:2px solid var(--ink)}
+h1,h2,p{margin:0}
+h1{font:700 27px SimSun,serif;letter-spacing:.1em}
+h1 span{font:normal 14px "Microsoft YaHei",sans-serif;letter-spacing:.06em;margin-left:12px;color:var(--mute)}
+button{font:inherit;background:none;border:0;color:inherit;cursor:pointer;padding:.6em .95em;border-radius:5px}
+button:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+button:hover:not(:disabled){background:#dce7df;color:var(--ink)}
+.active,#next{background:var(--ink);color:white}
+.tabs{gap:4px;font-size:15px}
+.head{padding:26px 0 10px;font-size:14px;color:var(--mute)}
+progress{appearance:none;border:none;width:42%;height:5px;border-radius:10px;overflow:hidden;background:#dfe5db}
+progress::-webkit-progress-bar{background:#dfe5db}
+progress::-webkit-progress-value{background:var(--red)}
+progress::-moz-progress-bar{background:var(--red)}
+#stage{text-align:center;padding:48px 0 38px}
+#stage p{color:var(--mute);font-size:16px}
+#word{font:700 clamp(29px,6vw,68px) SimSun,serif;letter-spacing:.07em;margin:30px 0 16px}
+em{font-style:normal;color:var(--red)}
+#sounds{font:clamp(16px,3.6vw,29px) "Segoe UI",Arial,sans-serif;word-spacing:.14em;line-height:1.4}
+#answers{display:flex;justify-content:center;gap:15px;margin:32px auto 0}
+#answers button{font:26px "Segoe UI",Arial,sans-serif;border:1px solid var(--ink);padding:14px 0;width:min(38vw,180px);background:#fffefa}
+#answers button.good{color:white;background:var(--ink)}
+#answers button.bad{color:var(--red);border:1px solid var(--red)}
+#answers button:disabled{cursor:default}
+#feedback{border-block:1px solid var(--line);min-height:94px;line-height:1.9;padding:18px 0}
+#feedback b{color:var(--red);white-space:nowrap}
+#feedback p{flex:1}
+#next{white-space:nowrap}
+footer{font-size:12px;color:var(--mute);padding:20px 0}
+#review{padding:32px 0 0}
+#review p{line-height:1.8;margin:12px 0 24px}
+table{width:100%;border-collapse:collapse;table-layout:fixed}
+th,td{text-align:left;padding:13px 8px;border-bottom:1px solid var(--line)}
+th{background:#e3e9df}
+th:first-child{width:24%}
+td+td{font:18px "Segoe UI",Arial,sans-serif;line-height:1.5}
+td b{color:var(--red)}
+#review .note{font-size:14px;color:var(--mute);margin-bottom:0}
+@media(max-width:600px){header{flex-wrap:wrap;padding:20px 0 10px}h1{font-size:23px}header .tabs{width:100%}.tabs button{width:50%}#feedback{align-items:start;flex-wrap:wrap}#feedback p{flex-basis:75%}#next{margin-left:auto}footer{flex-wrap:wrap}#stage{padding:32px 0}td+td{font-size:15px;overflow-wrap:break-word}th,td{font-size:14px;padding:12px 4px}th:first-child{width:25%}}
+</style>
+<main>
+<header>
+<h1>山中有声<span>多音字辨读</span></h1>
+<nav class="tabs"><button id="train" class="active">辨读练习</button><button id="show">改造前后</button></nav>
+</header>
+<section id="practice">
+<div class="head"><span id="counter"></span><progress max="8" value="0" aria-label="已答题数"></progress><span id="score"></span></div>
+<div id="stage">
+<p id="ask">读一遍词句。红色的字，在这里怎么读？</p>
+<h2 id="word"></h2>
+<div id="sounds"></div>
+<div id="answers"></div>
+</div>
+<div id="feedback" class="row" aria-live="polite">
+<b id="kind"></b><p id="hint"></p><button id="next" hidden>下一题</button>
+</div>
+</section>
+<section id="review" hidden>
+<h2>同一个字，放进词里再读</h2>
+<p>八道题里有两处读音改变。第一处是山名里的“行”，第二处是表示层数的“重”。其余六题用来检查，局部改动会不会影响原来正确的读音。</p>
+<table>
+<thead><tr><th>课文与成语</th><th>原版输出</th><th>课堂模式</th></tr></thead>
+<tbody id="rows"></tbody>
+</table>
+<p class="note">红色标出发生变化的音节。两列均来自程序实测，课堂模式保留原有的标点与逐字分隔方式。</p>
+</section>
+<footer><span>华文小助手　/　《愚公移山》拓展练习</span><span>pypinyin 0.55.0　·　离线练习</span></footer>
+</main>
+<script id="results" type="application/json">[
+  [
+    "太行、王屋二山",
+    "tài xíng 、 wáng wū èr shān",
+    "tài háng 、 wáng wū èr shān",
+    "tài ____ 、 wáng wū èr shān"
+  ],
+  [
+    "行云流水",
+    "xíng yún liú shuǐ",
+    "xíng yún liú shuǐ",
+    "____ yún liú shuǐ"
+  ],
+  [
+    "轻舟已过万重山",
+    "qīng zhōu yǐ guò wàn zhòng shān",
+    "qīng zhōu yǐ guò wàn chóng shān",
+    "qīng zhōu yǐ guò wàn ____ shān"
+  ],
+  [
+    "举足轻重",
+    "jǔ zú qīng zhòng",
+    "jǔ zú qīng zhòng",
+    "jǔ zú qīng ____"
+  ],
+  [
+    "中流砥柱",
+    "zhōng liú dǐ zhù",
+    "zhōng liú dǐ zhù",
+    "____ liú dǐ zhù"
+  ],
+  [
+    "百发百中",
+    "bǎi fā bǎi zhòng",
+    "bǎi fā bǎi zhòng",
+    "bǎi fā bǎi ____"
+  ],
+  [
+    "行家里手",
+    "háng jiā lǐ shǒu",
+    "háng jiā lǐ shǒu",
+    "____ jiā lǐ shǒu"
+  ],
+  [
+    "重见天日",
+    "chóng jiàn tiān rì",
+    "chóng jiàn tiān rì",
+    "____ jiàn tiān rì"
+  ]
+]</script>
+<script>
+const get=id=>document.getElementById(id);
+const data=JSON.parse(get('results').textContent);
+const cues=[
+['这里说的是挡在愚公家门前的两座山。','“太行”是山名，读 tài háng。试着把“太行山”连起来读。'],
+['云在天上飘，水在河里流。','“行”表示移动，读 xíng。“行云流水”常用来形容文章写得自然流畅。'],
+['小船已经穿过一层又一层的山。','“重”在这里表示层，读 chóng。和“重重叠叠”里的“重”一样。'],
+['他的意见很重要，足以影响结果。','“轻”和“重”相对，读 zhòng。这里用来形容某个人或事物非常重要。'],
+['先想想，在急流的什么位置屹立着一根石柱？','“中流”是水流的中央。“中”读 zhōng，和“秀外慧中”末尾的“中”同音。'],
+['每次都射中了目标。','“中”在这里是动词，表示命中，读 zhòng。和“中间”里的“中”比一比。'],
+['这里说的是一位精通某个行业的人。','“行家”指懂行的人，“行”读 háng。想一想“内行”和“外行”。'],
+['从长久的黑暗里再一次见到阳光。','“重”表示再一次，读 chóng。想想“重新”和“重来”。']
+];
+const choices={行:['xíng','háng'],重:['chóng','zhòng'],中:['zhōng','zhòng']};
+let n=0,correct=0,done=false;
+function mark(el,parts,pos,space,tag){
+ el.replaceChildren();
+ parts.forEach((s,i)=>{
+  if(i&&space)el.append(' ');
+  if(i===pos){const ink=document.createElement(tag);ink.textContent=s;el.append(ink)}
+  else el.append(s);
+ });
+}
+function stats(){
+ get('counter').textContent='第 '+(n+1)+' 题 / 共 8 题';
+ get('score').textContent='答对 '+correct+' 题';
+ get('counter').nextElementSibling.value=n+Number(done);
+}
+function render(){
+ const [word,original,key,gap]=data[n];
+ const i=gap.split(' ').indexOf('____'),answer=key.split(' ')[i];
+ done=false;stats();
+ mark(get('word'),Array.from(word),i,false,'em');
+ get('sounds').textContent=gap;
+ get('answers').replaceChildren();
+ get('next').hidden=true;
+ get('kind').textContent='想一想';
+ get('hint').textContent=cues[n][0];
+ for(const sound of choices[word[i]]){
+  const button=document.createElement('button');button.textContent=sound;
+  get('answers').append(button);
+  button.onclick=()=>{
+   if(done)return;
+   done=true;
+   const right=sound===answer;
+   if(right)correct++;else button.classList.add('bad');
+   for(const b of get('answers').children){
+    b.disabled=true;
+    if(b.textContent===answer)b.classList.add('good');
+   }
+   mark(get('sounds'),key.split(' '),i,true,'em');
+   get('kind').textContent=right?'读对了':'再读一遍';
+   get('hint').textContent=cues[n][1];
+   stats();
+   get('next').hidden=false;
+   get('next').textContent=n===7?'再练一轮':'下一题';
+   get('next').focus();
+  };
+ }
+}
+get('next').onclick=()=>{
+ if(!done)return;
+ n++;if(n===data.length){n=0;correct=0}
+ render();get('answers').firstChild.focus();
+};
+for(const [word,raw,lesson] of data){
+ const tr=get('rows').insertRow();
+ tr.insertCell().textContent=word;
+ const a=raw.split(' '),b=lesson.split(' '),pos=a.findIndex((s,i)=>s!==b[i]);
+ for(const parts of [a,b])mark(tr.insertCell(),parts,pos,true,'b');
+}
+function switchTab(review){
+ get('review').hidden=!review;get('practice').hidden=review;
+ get('train').classList.toggle('active',!review);get('show').classList.toggle('active',review);
+ get('train').setAttribute('aria-pressed',String(!review));get('show').setAttribute('aria-pressed',String(review));
+}
+get('train').onclick=()=>switchTab(false);get('show').onclick=()=>switchTab(true);
+render();switchTab(false);
+</script>
+</html>

@@ -1,0 +1,113 @@
+--- a/pypinyin/converter.py
++++ b/pypinyin/converter.py
+@@ -27,9 +27,17 @@
+         raise NotImplementedError  # pragma: no cover
+
+
++# W13: 只在这一课的实例里替换读音，不写入 PHRASES_DICT。
++LESSON_TONES = {
++    '太行': ('tài', 'háng'),
++    '太行山': ('tài', 'háng', 'shān'),
++    '万重山': ('wàn', 'chóng', 'shān'),
++}
++
++
+ class DefaultConverter(Converter):
+     def __init__(self, **kwargs):
+-        pass
++        self.lesson = kwargs.get('lesson', False)
+
+     def convert(self, words, style, heteronym, errors, strict, **kwargs):
+         """根据参数把汉字转成相应风格的拼音结果。
+@@ -252,6 +260,9 @@
+         :rtype: list
+         """
+         pinyin_list = []
++        if getattr(self, 'lesson', False) and phrase in LESSON_TONES:
++            # 新建列表，后面的 convert_styles 会原地修改每一项。
++            return [[syllable] for syllable in LESSON_TONES[phrase]]
+         if phrase in PHRASES_DICT:
+             pinyin_list = deepcopy(PHRASES_DICT[phrase])
+         else:
+--- a/pypinyin/core.py
++++ b/pypinyin/core.py
+@@ -4,6 +4,10 @@
+ from __future__ import unicode_literals
+
+ from itertools import chain
++import re
++
++# “你太行了”不是山名。仅接受独立词条和课文里的明确语境。
++_LESSON_SPLIT = re.compile(r'(太行山|太行(?=、?王屋)|万重山|^太行$)')
+
+ from pypinyin.compat import text_type
+ from pypinyin.constants import (
+@@ -56,7 +60,7 @@
+ class Pinyin(object):
+
+     def __init__(self, converter=None, **kwargs):
+-        self._converter = converter or DefaultConverter()
++        self._converter = converter or DefaultConverter(lesson=kwargs.get('lesson', False))
+
+     def pinyin(self, hans, style=Style.TONE, heteronym=False,
+                errors='default', strict=True, **kwargs):
+@@ -147,7 +151,17 @@
+         :param hans: 分词前的字符串
+         :return: ``None`` or ``list``
+         """
+-        pass
++        if getattr(self._converter, 'lesson', False):
++            chunks = _LESSON_SPLIT.split(hans)
++            if len(chunks) > 1:
++                segments = []
++                for index, chunk in enumerate(chunks):
++                    if index % 2:
++                        segments.append(chunk)
++                    elif chunk:
++                        segments.extend(self.get_seg()(chunk))
++                return segments
++        return None
+
+     def seg(self, hans, **kwargs):
+         """对汉字进行分词。
+--- a/pypinyin/runner.py
++++ b/pypinyin/runner.py
+@@ -76,6 +76,9 @@
+     # 输出多音字
+     parser.add_argument('-m', '--heteronym', help='enable heteronym',
+                         action='store_true')
++    task = parser.add_mutually_exclusive_group()
++    task.add_argument('--lesson', action='store_true', help='课文注音')
++    task.add_argument('--practice', action='store_true', help='隐藏行、重、中的读音')
+     # 要查询的汉字
+     parser.add_argument('hans', nargs='+', help='chinese string')
+     return parser
+@@ -103,6 +106,28 @@
+         ]
+     else:
+         hans = options.hans
++    if options.lesson or options.practice:
++        from pypinyin.core import Pinyin
++        if options.func != 'pinyin' or options.heteronym or options.errors != 'default':
++            parser.error('课堂模式使用单一读音并保留标点，不能与 -f slug、-m 或 -e ignore/replace 合用')
++        if style_map[options.style] not in (pypinyin.Style.TONE, pypinyin.Style.TONE3):
++            parser.error('课堂模式仅支持 TONE 或 TONE3')
++        engine = Pinyin(lesson=True)
++        from pypinyin.constants import RE_HANS
++        for line in hans:
++            # 遵循原库分词，连续标点只占一个输出单元。
++            units = []
++            for part in engine.seg(line):
++                units.extend(list(part) if RE_HANS.match(part) else [part])
++            reads = engine.lazy_pinyin(line, style=style_map[options.style])
++            if len(reads) != len(units):
++                parser.error('汉字与读音未对齐，请缩短输入并检查生僻字')
++            pieces = [
++                '____' if options.practice and char in {'行', '重', '中'} else sound
++                for char, sound in zip(units, reads)
++            ]
++            print(' '.join(pieces))
++        return
+     func = getattr(pypinyin, options.func)
+     style = style_map[options.style]
+     heteronym = options.heteronym

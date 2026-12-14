@@ -1,0 +1,2 @@
+Chrome 158.0.8127.108 / 1180×720 / offline / 8 questions, 1 intentional error, 7 correct, reset to 0, 8 comparison rows, no horizontal overflow, no page errors: PASS
+Chrome 158.0.8127.108 / 375×720 / offline / 8 questions, 1 intentional error, 7 correct, reset to 0, 8 comparison rows, no horizontal overflow, no page errors: PASS
