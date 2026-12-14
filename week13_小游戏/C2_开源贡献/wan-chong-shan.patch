@@ -1,0 +1,50 @@
+diff --git a/large_pinyin.txt b/large_pinyin.txt
+index acca128..fcaeb3f 100644
+--- a/large_pinyin.txt
++++ b/large_pinyin.txt
+@@ -3192,6 +3192,7 @@
+ 万里长江: wàn lǐ cháng jiāng
+ 万里鹏程: wàn lǐ péng chéng
+ 万里鹏翼: wàn lǐ péng yì
++万重山: wàn chóng shān
+ 万金: wàn jīn
+ 万金油: wàn jīn yóu
+ 万钟: wàn zhōng
+@@ -308170,6 +308171,7 @@
+ 萨默塞特郡: sà mò sài tè jùn
+ 萨齐玛: sà qí mǎ
+ 萪藤: kē téng
++萬重山: wàn chóng shān
+ 萭蒌: yǔ lóu
+ 萮茈: yú zǐ
+ 萯阳: fù yáng
+diff --git a/overwrite.txt b/overwrite.txt
+index 2a7bccc..1a3ce6a 100644
+--- a/overwrite.txt
++++ b/overwrite.txt
+@@ -917,3 +917,5 @@
+ 九重闺: jiǔ chóng guī
+ 九重阁: jiǔ chóng gé
+ 浮栅: fú shān
++万重山: wàn chóng shān
++萬重山: wàn chóng shān
+diff --git a/pinyin.txt b/pinyin.txt
+index 46bd2ae..a56ed51 100644
+--- a/pinyin.txt
++++ b/pinyin.txt
+@@ -758,6 +758,7 @@
+ 万里长征: wàn lǐ cháng zhēng
+ 万里鹏程: wàn lǐ péng chéng
+ 万里鹏翼: wàn lǐ péng yì
++万重山: wàn chóng shān
+ 万金: wàn jīn
+ 万金油: wàn jīn yóu
+ 万难: wàn nán
+@@ -37098,6 +37099,7 @@
+ 营区: yíng qū
+ 营蝇斐锦: yíng yíng fěi jǐn
+ 萧郎陌路: xiāo láng mò lù
++萬重山: wàn chóng shān
+ 萼片: è piàn
+ 落下: là xià
+ 落不是: luò bú shì

@@ -18,6 +18,7 @@
 | 实验 4 | [改动说明及三轮实测](实验4记录.md) · [五棒复盘](evidence/06_五棒与复盘.png) · [手机宽度](evidence/07_手机宽度.png) |
 | 形象增强线 | [M2 服务边界与图片损坏演示](M2形象驱动.md) · [真实浏览器日志](evidence/浏览器验收.txt) |
 | 开源项目自选作业 | [pypinyin 改造、许可核查和 12 项测试](开源改造/README.md) · [八题离线练习](开源改造/课堂练习.html) |
+| 作业 5 · C2 开源贡献 | [开源贡献记录与 10 项复验](C2_开源贡献/README.md) · [上游 PR #66](https://github.com/mozillazg/phrase-pinyin-data/pull/66) |
 | 下周准备 | [教学字卡、听写与骨架走读](../week14_多模态/README.md) · [Capstone 盘点](../week14_多模态/Capstone盘点.md) |
 
 ## 复验和署名
