@@ -43,6 +43,7 @@ button:focus-visible,summary:focus-visible,input:focus{outline:3px solid #ba8026
 .desk{max-width:710px;margin:auto;padding:20px 30px 14px}
 label{font-size:17px;font-weight:600}
 #target{font-size:21px;color:var(--vermilion)}
+#form small{display:block;color:var(--jade);font-weight:400}
 .line{gap:10px;margin:10px 0 20px}
 input,.line button,#again{height:50px;border-radius:8px}
 input{background:#fff;min-width:0;flex:1;border:1px solid #b1bfb4;padding:0 16px;font-size:18px}
@@ -109,7 +110,7 @@ footer{font-size:13px;color:#536c61;padding:14px 2px 20px}
     </div>
     <div class="desk">
       <div id="form">
-        <label for="ans">接一个以「<b id="target">山</b>」开头的四字成语</label>
+        <label for="ans">接一个以「<b id="target">山</b>」开头的四字成语<small>字间可留空格</small></label>
         <div class="line">
           <input type="text" id="ans" autocomplete="off" spellcheck="false" maxlength="32" placeholder="输入成语，回车提交">
           <button id="submit">接龙</button>
@@ -283,7 +284,7 @@ function draw(){
 
 function check(){
   if(done()) return;
-  const w = ans.value.trim();
+  const w = ans.value.replace(/\s/g, '');
   function retry(message){
     feedback('纠错',message);
     ans.focus({preventScroll:true});

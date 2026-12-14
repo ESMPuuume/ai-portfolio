@@ -48,6 +48,38 @@ async function main(){
   await submit('山清水秀');assert((await read('tip')).includes('已经'));assert.equal(await read('score'),'10');
   page.once('dialog',d=>d.dismiss());await page.click('#restart');assert.equal(await read('score'),'10');
   page.once('dialog',d=>d.accept());await page.click('#restart');assert.equal(await read('score'),'0');
+  // 同一局先分字输入，再合写重交。只允许首次有效提交得分。
+  const clue=page.locator('#form label small');
+  assert.equal(await clue.textContent(),'字间可留空格');
+  assert(await clue.isVisible());
+  const style=await clue.evaluate(el=>{
+    const css=getComputedStyle(el);
+    return [css.display,css.color,css.fontWeight];
+  });
+  assert.deepEqual(style,['block','rgb(27, 89, 78)','400']);
+  console.log('字间空格提示可见，单独成行，绿色，常规字重。');
+  for(const [input,expected,word,mood,count,viaEnter] of [
+    ['山 清 水 秀',10,'山清水秀','鼓励',2,true],
+    ['山清水秀',10,'山清水秀','纠错',2,false],
+    ['秀外慧中',20,'秀外慧中','鼓励',3,true],
+    ['中　流  砥　柱',30,'中流砥柱','鼓励',4,false],
+    ['中 流 砥 柱',30,'中流砥柱','纠错',4,true]
+  ]){
+    await submit(input,viaEnter);
+    assert.equal(await read('box'),word);
+    assert.equal(await read('score'),String(expected));
+    assert.equal(await read('target'),word.at(-1));
+    assert.equal(await read('mood'),mood);
+    assert.equal(await page.locator('#history li').count(),count);
+    if(mood==='纠错') assert((await read('tip')).includes('已经'));
+    console.log('手改复测',JSON.stringify(input),viaEnter?'回车':'按钮',await read('tip'),'总分',expected);
+    if(input==='山 清 水 秀') await photo('09_字间空格');
+    if(input==='山清水秀') await photo('10_合写去重');
+    if(input==='秀外慧中') await photo('11_继续接龙');
+  }
+  page.once('dialog',d=>d.accept());await page.click('#restart');
+  assert.equal(await read('score'),'0');
+  assert.equal(await read('box'),'愚公移山');
   const words=await page.evaluate(()=>Object.keys(bank));
   const paths=[];
   function walk(list){
