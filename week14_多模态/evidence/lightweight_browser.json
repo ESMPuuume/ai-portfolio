@@ -1,0 +1,352 @@
+{
+  "started": "2026-12-21T05:03:09.406Z",
+  "mode": "Chrome / synthetic speech",
+  "url": "http://127.0.0.1:8765/",
+  "tts": {
+    "first": {
+      "position": 1.053569,
+      "duration": 17.99
+    },
+    "stopped": {
+      "paused": true,
+      "position": 1.110623
+    }
+  },
+  "rounds": [
+    {
+      "round": 1,
+      "text": "山清水秀",
+      "cancelMs": 40.2,
+      "endpointToDisplayMs": 1128,
+      "asrMs": 791.6,
+      "paused": true
+    },
+    {
+      "round": 2,
+      "text": "山清水秀",
+      "cancelMs": 40.4,
+      "endpointToDisplayMs": 830,
+      "asrMs": 817.4,
+      "paused": true
+    },
+    {
+      "round": 3,
+      "text": "山清水秀",
+      "cancelMs": 39.9,
+      "endpointToDisplayMs": 825,
+      "asrMs": 811.6,
+      "paused": true
+    },
+    {
+      "round": 4,
+      "text": "山清水秀",
+      "cancelMs": 40,
+      "endpointToDisplayMs": 813,
+      "asrMs": 802.1,
+      "paused": true
+    },
+    {
+      "round": 5,
+      "text": "山清水秀",
+      "cancelMs": 40.3,
+      "endpointToDisplayMs": 859,
+      "asrMs": 847.3,
+      "paused": true
+    },
+    {
+      "round": 6,
+      "text": "山清水秀",
+      "cancelMs": 39.9,
+      "endpointToDisplayMs": 832,
+      "asrMs": 821.9,
+      "paused": true
+    },
+    {
+      "round": 7,
+      "text": "山清水秀",
+      "cancelMs": 39.9,
+      "endpointToDisplayMs": 834,
+      "asrMs": 824.4,
+      "paused": true
+    },
+    {
+      "round": 8,
+      "text": "山清水秀",
+      "cancelMs": 40.4,
+      "endpointToDisplayMs": 815,
+      "asrMs": 802.5,
+      "paused": true
+    },
+    {
+      "round": 9,
+      "text": "山清水秀",
+      "cancelMs": 40.2,
+      "endpointToDisplayMs": 1034,
+      "asrMs": 1020.2,
+      "paused": true
+    },
+    {
+      "round": 10,
+      "text": "山清水秀",
+      "cancelMs": 40.2,
+      "endpointToDisplayMs": 901,
+      "asrMs": 890.4,
+      "paused": true
+    },
+    {
+      "round": 11,
+      "text": "山清水秀",
+      "cancelMs": 39.8,
+      "endpointToDisplayMs": 883,
+      "asrMs": 872.7,
+      "paused": true
+    },
+    {
+      "round": 12,
+      "text": "山清水秀",
+      "cancelMs": 39.8,
+      "endpointToDisplayMs": 876,
+      "asrMs": 865.1,
+      "paused": true
+    },
+    {
+      "round": 13,
+      "text": "山清水秀",
+      "cancelMs": 40,
+      "endpointToDisplayMs": 775,
+      "asrMs": 763.2,
+      "paused": true
+    },
+    {
+      "round": 14,
+      "text": "山清水秀",
+      "cancelMs": 39.7,
+      "endpointToDisplayMs": 807,
+      "asrMs": 796,
+      "paused": true
+    },
+    {
+      "round": 15,
+      "text": "山清水秀",
+      "cancelMs": 40.5,
+      "endpointToDisplayMs": 1309,
+      "asrMs": 1290.1,
+      "paused": true
+    },
+    {
+      "round": 16,
+      "text": "山清水秀",
+      "cancelMs": 40.2,
+      "endpointToDisplayMs": 785,
+      "asrMs": 775.2,
+      "paused": true
+    },
+    {
+      "round": 17,
+      "text": "山清水秀",
+      "cancelMs": 40.3,
+      "endpointToDisplayMs": 788,
+      "asrMs": 777.8,
+      "paused": true
+    },
+    {
+      "round": 18,
+      "text": "山清水秀",
+      "cancelMs": 40.4,
+      "endpointToDisplayMs": 878,
+      "asrMs": 865.5,
+      "paused": true
+    },
+    {
+      "round": 19,
+      "text": "山清水秀",
+      "cancelMs": 39.8,
+      "endpointToDisplayMs": 895,
+      "asrMs": 882.6,
+      "paused": true
+    },
+    {
+      "round": 20,
+      "text": "山清水秀",
+      "cancelMs": 40,
+      "endpointToDisplayMs": 843,
+      "asrMs": 832.4,
+      "paused": true
+    },
+    {
+      "round": 21,
+      "text": "山清水秀",
+      "cancelMs": 40.2,
+      "endpointToDisplayMs": 780,
+      "asrMs": 768.8,
+      "paused": true
+    },
+    {
+      "round": 22,
+      "text": "山清水秀",
+      "cancelMs": 40.5,
+      "endpointToDisplayMs": 772,
+      "asrMs": 762.1,
+      "paused": true
+    },
+    {
+      "round": 23,
+      "text": "山清水秀",
+      "cancelMs": 40.2,
+      "endpointToDisplayMs": 753,
+      "asrMs": 743,
+      "paused": true
+    },
+    {
+      "round": 24,
+      "text": "山清水秀",
+      "cancelMs": 40,
+      "endpointToDisplayMs": 1136,
+      "asrMs": 1122.3,
+      "paused": true
+    },
+    {
+      "round": 25,
+      "text": "山清水秀",
+      "cancelMs": 40.2,
+      "endpointToDisplayMs": 926,
+      "asrMs": 911.9,
+      "paused": true
+    },
+    {
+      "round": 26,
+      "text": "山清水秀",
+      "cancelMs": 40.1,
+      "endpointToDisplayMs": 1014,
+      "asrMs": 1001.9,
+      "paused": true
+    },
+    {
+      "round": 27,
+      "text": "山清水秀",
+      "cancelMs": 40.2,
+      "endpointToDisplayMs": 780,
+      "asrMs": 769.8,
+      "paused": true
+    },
+    {
+      "round": 28,
+      "text": "山清水秀",
+      "cancelMs": 40.3,
+      "endpointToDisplayMs": 738,
+      "asrMs": 726.8,
+      "paused": true
+    },
+    {
+      "round": 29,
+      "text": "山清水秀",
+      "cancelMs": 40,
+      "endpointToDisplayMs": 781,
+      "asrMs": 771.2,
+      "paused": true
+    },
+    {
+      "round": 30,
+      "text": "山清水秀",
+      "cancelMs": 40,
+      "endpointToDisplayMs": 845,
+      "asrMs": 835,
+      "paused": true
+    }
+  ],
+  "layout": [
+    {
+      "width": 390,
+      "section": "story",
+      "overflow": 0
+    },
+    {
+      "width": 390,
+      "section": "poem",
+      "overflow": 0
+    },
+    {
+      "width": 390,
+      "section": "write",
+      "overflow": 0
+    },
+    {
+      "width": 390,
+      "section": "studio",
+      "overflow": 0
+    },
+    {
+      "width": 320,
+      "section": "story",
+      "overflow": 0
+    },
+    {
+      "width": 320,
+      "section": "poem",
+      "overflow": 0
+    },
+    {
+      "width": 320,
+      "section": "write",
+      "overflow": 0
+    },
+    {
+      "width": 320,
+      "section": "studio",
+      "overflow": 0
+    },
+    {
+      "width": 768,
+      "section": "story",
+      "overflow": 0
+    },
+    {
+      "width": 768,
+      "section": "poem",
+      "overflow": 0
+    },
+    {
+      "width": 768,
+      "section": "write",
+      "overflow": 0
+    },
+    {
+      "width": 768,
+      "section": "studio",
+      "overflow": 0
+    },
+    {
+      "width": 1366,
+      "section": "story",
+      "overflow": 0
+    },
+    {
+      "width": 1366,
+      "section": "poem",
+      "overflow": 0
+    },
+    {
+      "width": 1366,
+      "section": "write",
+      "overflow": 0
+    },
+    {
+      "width": 1366,
+      "section": "studio",
+      "overflow": 0
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "browser": "159.0.8154.108",
+  "storyStart": {
+    "position": 0.303629,
+    "duration": 26.409833
+  },
+  "replayEnd": 12.874295,
+  "download": "山水之间_练习单.txt",
+  "poem": "本轮反馈\n轻舟已过万虫山\n\nqīng zhōu yǐ guò wàn chóng shān\n\n参考句　轻舟已过万重山　qīng zhōu yǐ guò wàn chóng shān\n\n检测到声音 → 停播\n本轮未打断\n判停 → 转写上屏\n1599 ms\n其中，离线识别\n921.3 ms\n\n“重”在这里表示层叠。识别器写了哪个字？先看原诗，再判读音。",
+  "syntheticMicrophone": "本轮反馈\n山清水秀\n\nshān qīng shuǐ xiù\n\n把转写和刚才想说的话对照一下。有没有听对了音、却写错了字的地方？\n\n检测到声音 → 停播\n40.2 ms\n判停 → 转写上屏\n923 ms\n其中，离线识别\n911.5 ms\n\n这份转写供回听核对。评分与发音诊断需教师复核。",
+  "reset": true,
+  "finished": "2026-12-21T05:04:54.222Z"
+}

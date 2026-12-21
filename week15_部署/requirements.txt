@@ -1,0 +1,4 @@
+streamlit==1.51.0
+vosk==0.3.45
+pypinyin==0.55.0
+miniaudio==1.71

@@ -1,0 +1,21 @@
+{
+  "url": "http://127.0.0.1:8514/",
+  "started": "2026-12-21T05:15:22.382Z",
+  "browser": "159.0.8154.108",
+  "errors": [],
+  "canceled": {
+    "returnedText": "轻舟已过万虫山",
+    "arrivedMsAfterStop": 1785,
+    "displayHidden": true,
+    "playerPaused": true,
+    "playEvents": 0,
+    "state": "已停止"
+  },
+  "next": {
+    "text": "山清水秀",
+    "newId": true,
+    "playEvents": 1,
+    "playing": true
+  },
+  "finished": "2026-12-21T05:15:31.099Z"
+}

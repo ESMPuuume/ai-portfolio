@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>山水之间 · 华文小助手</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand"><span class="seal" aria-hidden="true">山</span><div>山水之间<small>华文小助手 · 中级中文</small></div></div>
+    <nav aria-label="课堂活动">
+      <button data-go="story" aria-current="page">听故事</button>
+      <button data-go="poem">辨诗音</button>
+      <button data-go="write">看图写话</button>
+      <button data-go="studio">语音实验室</button>
+    </nav>
+    <button id="reset" class="plain">重新开始</button>
+  </header>
+  <main>
+    <p id="loading" role="status">正在打开课堂材料…</p>
+    <section id="story" hidden>
+      <div class="hero landscape">
+        <div class="heroText">
+          <div class="eyebrow">《愚公移山》 · 听辨练习</div>
+          <h1>愚公想把什么挖平？</h1>
+          <p>听一遍故事，再判断哪句话符合故事的意思。</p>
+          <div class="audioRow">
+            <button class="primary" id="playStory">▶　听故事</button>
+            <div class="timeline"><canvas id="waveform" aria-hidden="true"></canvas>
+              <input aria-label="朗读进度" type="range" id="seek" min="0" max="26.41" value="0" step=".01"></div>
+            <span id="clock" class="mono">0:00 / 0:26</span>
+          </div>
+        </div>
+      </div>
+      <div class="grid">
+        <article class="paper">
+          <div class="row"><h2>你听到的是哪一句？</h2><button class="plain" id="replay">↺　只听这一句</button></div>
+          <div id="storyChoices" class="choices">
+            <button data-pick="other"><span>甲</span> 总有一天能把上花瓶。</button>
+            <button data-pick="target"><span>乙</span> 总有一天能把山挖平。</button>
+          </div>
+          <div class="reply" id="storyReply" aria-live="polite" hidden></div>
+          <div id="nextStory" hidden><button class="next" data-go="poem">下一步　辨诗音 →</button></div>
+        </article>
+        <aside><div class="eyebrow">回听线索</div><h3>先找挡路的东西</h3>
+          <p>愚公一家每天为什么要绕远路？想想“挖”这个动作，通常和什么搭配。</p>
+          <details id="transcripts"><summary>教师对照 · 两份转写</summary>
+          <div id="storyEvidence"></div></details>
+        </aside>
+      </div>
+    </section>
+    <section id="poem" hidden>
+      <div class="hero verse landscape">
+        <div class="heroText">
+          <div class="eyebrow">李白《早发白帝城》 · 同音辨字</div>
+          <h1>轻舟已过万<span id="blank">□</span>山</h1>
+          <p>两种写法听起来一样。诗中描写的是怎样的山？</p>
+          <button class="primary" id="playPoem">▶　听诗句</button>
+          <button class="soft" id="poemClip">↺　回听目标字</button>
+        </div>
+      </div>
+      <div class="grid">
+        <article class="paper">
+          <h2>选一个字，读出诗里的画面</h2>
+          <div class="wordChoices" id="poemChoices">
+            <button data-pick="虫"><b>虫</b><span>虫子的虫</span></button>
+            <button data-pick="重"><b>重</b><span>一层又一层</span></button>
+          </div>
+          <div id="poemReply" class="reply" aria-live="polite" hidden></div>
+          <div id="nextPoem" hidden><button class="next" data-go="write">下一步　看图写话 →</button></div>
+        </article>
+        <aside id="proof"><div class="eyebrow">听辨提示</div><h3>从船上往两岸看</h3>
+          <p>听音能帮你缩小范围。要决定用哪个字，还得想一想小船沿途经过了什么。</p>
+          <p class="small">作答后可以对照识别结果和两种注音。</p></aside>
+      </div>
+    </section>
+    <section id="write" hidden>
+      <div class="grid writeGrid">
+        <article class="picture">
+          <img id="card" alt="接龙字卡。左边是愚公移山，右边缺第一个字，后面是清水秀。背景有山峰、湖面和太阳。">
+          <small>自编字卡 · 结合《愚公移山》与成语接龙，AI 辅助制作</small>
+        </article>
+        <article class="paper writeForm">
+          <div class="eyebrow">看图写话 · 从故事到生活</div>
+          <h2>把这个词带到你去过的地方</h2>
+          <form id="sentenceForm">
+            <label for="initial">右边第一个字填什么？</label>
+            <div class="tiles"><input id="initial" maxlength="3" placeholder="？" autocomplete="off"><i>清</i><i>水</i><i>秀</i></div>
+            <label for="sentence">用补好的成语写一句话，提到一处具体景物。</label>
+            <textarea id="sentence" rows="3" maxlength="180" placeholder="我去过的地方，有什么让我印象深刻？"></textarea>
+            <button class="primary" type="submit">检查我的句子</button>
+          </form>
+          <div class="reply" id="writeReply" aria-live="polite" hidden></div>
+          <details id="rubric"><summary>教师参考 · 三个观察点</summary>
+            <p>接对“山”字、写对并恰当使用“山清水秀”、用完整句写出一个具体景物。每项 1 分，需教师复核。</p>
+            <p>示例：外婆家附近山清水秀，小溪清得能看见水底的石头。</p>
+            <p>换个情境：为一位没来过这里的朋友录一句旅行推荐，换一处景物，不照抄示例。</p>
+          </details>
+          <button class="next" data-go="studio">试着说出来 →</button>
+        </article>
+      </div>
+    </section>
+    <section id="studio" hidden>
+      <div class="studioHead">
+        <div class="eyebrow">语音实验室 · 本机运行</div>
+        <h1>想插话，开口就能停</h1>
+        <p>先播放讲解，再用示范音插话。也可以戴上耳机，打开麦克风说一句自己的话。</p>
+      </div>
+      <div class="grid">
+        <article class="paper console">
+          <div class="row"><h2>听与说</h2><span id="engine" class="tag">连接中</span></div>
+          <div class="voiceBox">
+            <div class="row"><strong id="state" role="status">准备就绪</strong><span class="mono" id="elapsed">0:00</span></div>
+            <div class="meter" aria-hidden="true"><div id="meterBar"></div></div>
+            <p id="narration">你已经听出了故事里的人物。现在试着按意思分组读……</p>
+            <div class="actions"><button class="primary" id="coach">▶　朗读点评</button><button id="stop" class="outline">■　停止</button></div>
+          </div>
+          <div class="actions">
+            <button class="outline" id="barge">示范音插话</button>
+            <button class="outline" id="testPoem">识别诗句</button>
+            <button class="outline" id="mic">打开麦克风</button>
+          </div>
+          <label class="auto"><input type="checkbox" id="autoRead"> 识别到本课词句后，自动朗读追问</label>
+          <p class="small" id="privacy">示范音由本机合成。麦克风仅在点击授权后开启，最长 12 秒，结束即释放。录音只在本机内存中处理。</p>
+          <div id="status" role="status"></div>
+        </article>
+        <aside id="livePanel">
+          <div class="eyebrow">本轮反馈</div>
+          <h3 id="heard">等待一句话</h3>
+          <p class="phonetic" id="phonetic"></p><p id="tip">说出一句话，看看机器写下的字是否符合你的原意。</p>
+          <dl id="metrics" hidden>
+            <div><dt>检测到声音 → 停播</dt><dd id="bargeTime">—</dd></div>
+            <div><dt>判停 → 转写上屏</dt><dd id="roundTime">—</dd></div>
+            <div><dt>其中，离线识别</dt><dd id="asrTime">—</dd></div>
+          </dl>
+          <p class="small" id="reason">先回听，再判断。转写差异不能直接用来给发音扣分。</p>
+        </aside>
+      </div>
+    </section>
+  </main>
+  <footer><span>华文小助手 v2.0　·　自编材料与合成朗读</span><div><span id="progress">已作答 0 / 3</span><button class="plain" id="save">保存练习单 ↓</button></div></footer>
+</div>
+<audio id="player" preload="metadata"></audio>
+<script src="sound.js"></script><script src="lesson.js"></script>
+</body></html>

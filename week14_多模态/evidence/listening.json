@@ -1,0 +1,403 @@
+{
+  "story": {
+    "duration_s": 26.41,
+    "recognition_ms": 3092.2,
+    "text": "愚公家门前有两座大山每次出门都要绕很远的路愚公想咱们一家人一起挖总有一天能把上花瓶听完这个故事我们来玩成语接龙我说愚公移山你家山清水秀再往下接第一个字该什么呢",
+    "words": [
+      {
+        "conf": 0.536554,
+        "end": 0.57,
+        "start": 0.15,
+        "word": "愚公"
+      },
+      {
+        "conf": 0.907967,
+        "end": 0.99,
+        "start": 0.57,
+        "word": "家门"
+      },
+      {
+        "conf": 1.0,
+        "end": 1.29,
+        "start": 0.99,
+        "word": "前"
+      },
+      {
+        "conf": 1.0,
+        "end": 1.53,
+        "start": 1.32,
+        "word": "有"
+      },
+      {
+        "conf": 1.0,
+        "end": 1.95,
+        "start": 1.53,
+        "word": "两座"
+      },
+      {
+        "conf": 1.0,
+        "end": 2.49,
+        "start": 1.95,
+        "word": "大山"
+      },
+      {
+        "conf": 1.0,
+        "end": 3.78,
+        "start": 3.3,
+        "word": "每次"
+      },
+      {
+        "conf": 1.0,
+        "end": 4.32,
+        "start": 3.78,
+        "word": "出门"
+      },
+      {
+        "conf": 1.0,
+        "end": 4.86,
+        "start": 4.65,
+        "word": "都"
+      },
+      {
+        "conf": 1.0,
+        "end": 5.04,
+        "start": 4.86,
+        "word": "要"
+      },
+      {
+        "conf": 0.881712,
+        "end": 5.28,
+        "start": 5.04,
+        "word": "绕"
+      },
+      {
+        "conf": 1.0,
+        "end": 5.73,
+        "start": 5.28,
+        "word": "很远"
+      },
+      {
+        "conf": 1.0,
+        "end": 5.82,
+        "start": 5.73,
+        "word": "的"
+      },
+      {
+        "conf": 1.0,
+        "end": 6.09,
+        "start": 5.82,
+        "word": "路"
+      },
+      {
+        "conf": 0.421683,
+        "end": 7.35,
+        "start": 6.93,
+        "word": "愚公"
+      },
+      {
+        "conf": 0.545098,
+        "end": 7.71,
+        "start": 7.35,
+        "word": "想"
+      },
+      {
+        "conf": 1.0,
+        "end": 8.43,
+        "start": 8.07,
+        "word": "咱们"
+      },
+      {
+        "conf": 1.0,
+        "end": 9.03,
+        "start": 8.43,
+        "word": "一家人"
+      },
+      {
+        "conf": 1.0,
+        "end": 9.42,
+        "start": 9.03,
+        "word": "一起"
+      },
+      {
+        "conf": 0.452108,
+        "end": 9.78,
+        "start": 9.42,
+        "word": "挖"
+      },
+      {
+        "conf": 1.0,
+        "end": 10.98,
+        "start": 10.08,
+        "word": "总有一天"
+      },
+      {
+        "conf": 1.0,
+        "end": 11.191944,
+        "start": 10.98,
+        "word": "能"
+      },
+      {
+        "conf": 0.858096,
+        "end": 11.37,
+        "start": 11.191944,
+        "word": "把"
+      },
+      {
+        "conf": 0.42884,
+        "end": 11.61,
+        "start": 11.37,
+        "word": "上"
+      },
+      {
+        "conf": 1.0,
+        "end": 12.18,
+        "start": 11.61,
+        "word": "花瓶"
+      },
+      {
+        "conf": 1.0,
+        "end": 13.5,
+        "start": 12.99,
+        "word": "听完"
+      },
+      {
+        "conf": 1.0,
+        "end": 13.83,
+        "start": 13.5,
+        "word": "这个"
+      },
+      {
+        "conf": 1.0,
+        "end": 14.31,
+        "start": 13.83,
+        "word": "故事"
+      },
+      {
+        "conf": 1.0,
+        "end": 15.0,
+        "start": 14.64,
+        "word": "我们"
+      },
+      {
+        "conf": 0.930915,
+        "end": 15.18,
+        "start": 15.0,
+        "word": "来"
+      },
+      {
+        "conf": 0.930915,
+        "end": 15.45,
+        "start": 15.18,
+        "word": "玩"
+      },
+      {
+        "conf": 1.0,
+        "end": 15.9,
+        "start": 15.45,
+        "word": "成语"
+      },
+      {
+        "conf": 1.0,
+        "end": 16.44,
+        "start": 15.9,
+        "word": "接龙"
+      },
+      {
+        "conf": 1.0,
+        "end": 17.46,
+        "start": 17.22,
+        "word": "我"
+      },
+      {
+        "conf": 1.0,
+        "end": 17.82,
+        "start": 17.46,
+        "word": "说"
+      },
+      {
+        "conf": 1.0,
+        "end": 19.05,
+        "start": 18.15,
+        "word": "愚公移山"
+      },
+      {
+        "conf": 1.0,
+        "end": 20.07,
+        "start": 19.83,
+        "word": "你"
+      },
+      {
+        "conf": 0.951663,
+        "end": 20.4,
+        "start": 20.07,
+        "word": "家"
+      },
+      {
+        "conf": 1.0,
+        "end": 21.78,
+        "start": 20.7,
+        "word": "山清水秀"
+      },
+      {
+        "conf": 0.884017,
+        "end": 22.86,
+        "start": 22.59,
+        "word": "再"
+      },
+      {
+        "conf": 1.0,
+        "end": 23.28,
+        "start": 22.86,
+        "word": "往下"
+      },
+      {
+        "conf": 0.83005,
+        "end": 23.61,
+        "start": 23.28,
+        "word": "接"
+      },
+      {
+        "conf": 1.0,
+        "end": 24.54,
+        "start": 23.97,
+        "word": "第一个"
+      },
+      {
+        "conf": 0.854374,
+        "end": 24.75,
+        "start": 24.57,
+        "word": "字"
+      },
+      {
+        "conf": 0.502628,
+        "end": 24.93,
+        "start": 24.75,
+        "word": "该"
+      },
+      {
+        "conf": 0.892012,
+        "end": 25.44,
+        "start": 25.11,
+        "word": "什么"
+      },
+      {
+        "conf": 1.0,
+        "end": 25.68,
+        "start": 25.44,
+        "word": "呢"
+      }
+    ],
+    "source_sha256": "020b24d3d5d5625a529713b853efed502e8246c538b84515cabcf14d6443f47e",
+    "comparison": {
+      "edits": 5,
+      "length": 80,
+      "differences": [
+        {
+          "transcript": "上花瓶",
+          "reference": "山挖平",
+          "from_s": 10.89,
+          "to_s": 12.66
+        },
+        {
+          "transcript": "家",
+          "reference": "接",
+          "from_s": 19.59,
+          "to_s": 20.88
+        },
+        {
+          "transcript": "",
+          "reference": "是",
+          "from_s": 24.45,
+          "to_s": 25.59
+        }
+      ]
+    },
+    "transcript_pinyin": "yú gōng jiā mén qián yǒu liǎng zuò dà shān měi cì chū mén dōu yào rào hěn yuǎn de lù yú gōng xiǎng zán men yī jiā rén yì qǐ wā zǒng yǒu yī tiān néng bǎ shàng huā píng tīng wán zhè ge gù shì wǒ men lái wán chéng yǔ jiē lóng wǒ shuō yú gōng yí shān nǐ jiā shān qīng shuǐ xiù zài wǎng xià jiē dì yí gè zì gāi shén me ne",
+    "reference": "愚公家门前有两座大山每次出门都要绕很远的路愚公想咱们一家人一起挖总有一天能把山挖平听完这个故事我们来玩成语接龙我说愚公移山你接山清水秀再往下接第一个字该是什么呢",
+    "reference_default": "yú gōng jiā mén qián yǒu liǎng zuò dà shān měi cì chū mén dōu yào rào hěn yuǎn de lù yú gōng xiǎng zán men yī jiā rén yì qǐ wā zǒng yǒu yī tiān néng bǎ shān wā píng tīng wán zhè ge gù shì wǒ men lái wán chéng yǔ jiē lóng wǒ shuō yú gōng yí shān nǐ jiē shān qīng shuǐ xiù zài wǎng xià jiē dì yí gè zì gāi shì shén me ne",
+    "reference_lesson": "yú gōng jiā mén qián yǒu liǎng zuò dà shān měi cì chū mén dōu yào rào hěn yuǎn de lù yú gōng xiǎng zán men yī jiā rén yì qǐ wā zǒng yǒu yī tiān néng bǎ shān wā píng tīng wán zhè ge gù shì wǒ men lái wán chéng yǔ jiē lóng wǒ shuō yú gōng yí shān nǐ jiē shān qīng shuǐ xiù zài wǎng xià jiē dì yí gè zì gāi shì shén me ne"
+  },
+  "poem": {
+    "duration_s": 2.555,
+    "recognition_ms": 1162.8,
+    "text": "轻舟已过万虫山",
+    "words": [
+      {
+        "conf": 1.0,
+        "end": 0.6,
+        "start": 0.06,
+        "word": "轻舟"
+      },
+      {
+        "conf": 1.0,
+        "end": 0.81,
+        "start": 0.6,
+        "word": "已"
+      },
+      {
+        "conf": 1.0,
+        "end": 1.02,
+        "start": 0.81,
+        "word": "过"
+      },
+      {
+        "conf": 1.0,
+        "end": 1.26,
+        "start": 1.02,
+        "word": "万"
+      },
+      {
+        "conf": 0.934405,
+        "end": 1.470158,
+        "start": 1.26,
+        "word": "虫"
+      },
+      {
+        "conf": 0.524464,
+        "end": 1.83,
+        "start": 1.470158,
+        "word": "山"
+      }
+    ],
+    "source_sha256": "6974c95b573c2ae84da910266506ea3f8c89a88f0ba92ab29c2d2cab8fc98c7d",
+    "comparison": {
+      "edits": 1,
+      "length": 7,
+      "differences": [
+        {
+          "transcript": "虫",
+          "reference": "重",
+          "from_s": 0.78,
+          "to_s": 1.95
+        }
+      ]
+    },
+    "transcript_pinyin": "qīng zhōu yǐ guò wàn chóng shān",
+    "reference": "轻舟已过万重山。",
+    "reference_default": "qīng zhōu yǐ guò wàn zhòng shān",
+    "reference_lesson": "qīng zhōu yǐ guò wàn chóng shān"
+  },
+  "idiom": {
+    "duration_s": 1.88,
+    "recognition_ms": 1039.2,
+    "text": "山清水秀",
+    "words": [
+      {
+        "conf": 1.0,
+        "end": 1.14,
+        "start": 0.09,
+        "word": "山清水秀"
+      }
+    ],
+    "source_sha256": "a3f0b8c76bd09474f5c34d0d873be3c54291612a574a696a44aa8181cea6adae",
+    "comparison": {
+      "edits": 0,
+      "length": 4,
+      "differences": []
+    },
+    "transcript_pinyin": "shān qīng shuǐ xiù",
+    "reference": "山清水秀。",
+    "reference_default": "shān qīng shuǐ xiù",
+    "reference_lesson": "shān qīng shuǐ xiù"
+  }
+}
