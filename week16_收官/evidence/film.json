@@ -1,0 +1,14 @@
+{
+  "seconds": 118.009,
+  "width": 1640,
+  "height": 1024,
+  "fps": 30,
+  "videoFrames": 3540,
+  "sourceFrames": 2603,
+  "lastFrame": 114.91649985313416,
+  "captions": 32,
+  "bytes": 7372802,
+  "hasAudio": false,
+  "decoded": true,
+  "sha256": "29b889add522bc395e3d5202f948cfbb11c7d6be6fbc37b45025bc645fbf4d2f"
+}

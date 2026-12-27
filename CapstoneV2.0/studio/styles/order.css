@@ -1,0 +1,31 @@
+.ordering main{display:flex;flex-direction:column}.sortTop{margin:35px 59px 29px}.sortTop h1{font-size:29px}.sortTop>span{font-size:16px;color:var(--dim)}
+.orderArea{margin:0 59px;display:grid;grid-template-columns:409px 1fr;gap:50px}.notice{align-self:start;min-height:579px;padding:28px 30px 30px}
+.metaT{gap:10px;color:var(--green);font-weight:530;font-size:16px;border-bottom:var(--line);padding-bottom:20px}
+.metaT small{font-size:14px;color:var(--dim);font-weight:440}
+.eventText h2{font-size:24px;margin:29px 0 17px}
+.noticeP{font-size:20px;line-height:2.05;text-align:justify}.noticeP mark{background:none;color:inherit}
+.glossary{margin-top:42px;padding:22px 18px;gap:13px;align-items:flex-start;background:#f2f5f2;border-radius:10px}
+.glossary .i{color:var(--green);margin-top:4px}.glossary b{font-size:18px}.glossary small{font-size:16px;margin-left:15px;color:var(--dim)}.glossary p{font-size:16px;color:#3e534c;margin-top:8px;line-height:1.75}
+.sorting h3{font-size:22px;margin-top:5px}.sorting>p{font-size:16px;color:var(--dim);margin-top:7px}
+.blocks{display:flex;flex-direction:column;gap:13px;margin-top:24px;position:relative}
+.sortBlock{height:88px;gap:16px;padding:0 25px;background:#ebeeed;border-radius:10px;font-size:18.5px;letter-spacing:.1px;color:#2b423a}.sortBlock i{font:585 18px Local;color:#657b73;width:18px}
+.moveMe{border:1px solid #aec9be;background:white;box-shadow:0 2px 3px #243e3110;color:#192f29}
+.swap{position:absolute;top:50%;right:26px;transform:translateY(-50%);border-radius:50%;width:44px;height:44px;background:var(--green);color:white;box-shadow:0 0 0 4px #f6f7f6}
+.sortBlock mark{background:#ffe8bc;color:#673d17}.orderHint{min-height:100px;gap:13px;margin:8px 0}.orderHint b{color:var(--green);font-size:17px}.orderHint p{margin-top:6px;color:var(--text);font-size:16px}
+.ordering .foot{padding:0 60px}
+.customMat main{display:grid;grid-template-columns:1fr 1fr}.sourceP{background:#fff;border-right:var(--line);padding:32px 39px 35px;display:flex;flex-direction:column}
+.srcH h2{font-size:24px}.srcH .line{font-size:15px}
+.txtPaste{background:#f3f5f4;border:1px solid #d4dcd9;border-radius:12px;padding:21px 27px 22px;margin-top:26px;height:372px}
+.txtPaste .row{gap:10px;font-size:15px;color:#586c65;margin-bottom:18px;border-bottom:1px solid #d9e2de;padding-bottom:16px}.txtPaste .row span{font-size:14px}
+.pasteBody{font-size:23px;line-height:2.15;letter-spacing:.4px;text-align:justify}.pasteBody mark{color:#483211;background:#fce8b9}
+.srcInfo{gap:9px;margin-top:19px;font-size:15px;color:#60716d}
+.srcPrac{border-top:var(--line);padding-top:29px}.srcPrac b{font-size:18px}.srcPrac p{margin-top:8px;color:var(--dim)}
+.srcPrac .btn{color:var(--green)}
+.helpP{padding:29px 37px 31px;display:flex;flex-direction:column;background:#f6f8f7}
+.helpP .coachName{border-bottom:var(--line);padding-bottom:18px}
+.meRead{justify-content:flex-end;gap:13px;margin:31px 0 22px}.meRead p{background:#d7eee2;border:1px solid #c7e5d5;border-radius:15px 2px 15px 15px;font-size:18px;font-weight:445;padding:13px 18px}
+.aidAnswer{width:90%;background:white;border:var(--line);box-shadow:0 1px 2px #172f2308;padding:17px 20px;border-radius:3px 16px 16px}.aidAnswer p{font-size:18px;line-height:1.86}
+.quote{margin-top:15px;border-left:3px solid #e1b967;background:#fdf7e9;border-radius:0 6px 6px 0;padding:11px 15px;font-size:17px}
+.quote div{color:#88551a;font-size:14px;gap:7px;margin-bottom:5px}
+.questionStub{display:flex;width:fit-content;align-items:center;gap:8px;background:#fff;border:1px solid #c9d9d3;border-radius:24px;padding:10px 15px;font-size:16px;margin-top:21px;color:var(--green)}
+.meRead.smaller{margin-top:21px;margin-bottom:15px}.helpP .composer{min-height:128px}

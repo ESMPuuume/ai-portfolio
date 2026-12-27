@@ -1,0 +1,307 @@
+{
+ "meetHi": [
+  "你好！我叫小安。",
+  "Nǐ hǎo! Wǒ jiào Xiǎo’ān.",
+  "Hello! I’m Xiao An."
+ ],
+ "meetAsk": [
+  "你叫什么名字？",
+  "Nǐ jiào shénme míngzi?",
+  "What’s your name?"
+ ],
+ "meetWho": [
+  "我叫小安，他叫小林。",
+  "Wǒ jiào Xiǎo’ān, tā jiào Xiǎolín.",
+  "I’m Xiao An. He’s Xiao Lin."
+ ],
+ "meetLin": [
+  "你好！我叫小林。",
+  "Nǐ hǎo! Wǒ jiào Xiǎolín.",
+  "Hi! I’m Xiao Lin."
+ ],
+ "phoneAsk": [
+  "最后两位是多少？",
+  "Zuìhòu liǎng wèi shì duōshao?",
+  "What are the last two digits?"
+ ],
+ "numberPart": [
+  "最后两位是三、四。",
+  "Zuìhòu liǎng wèi shì sān, sì.",
+  "It ends in three, four."
+ ],
+ "numberTest": [
+  "后四位是八、六、四、三。",
+  "Hòu sì wèi shì bā, liù, sì, sān.",
+  "The last four digits are eight, six, four, three."
+ ],
+ "numberSwap": [
+  "后四位是八、六、三、四。",
+  "Hòu sì wèi shì bā, liù, sān, sì.",
+  "The last four digits are eight, six, three, four."
+ ],
+ "priceAsk": [
+  "这个苹果多少钱？",
+  "Zhège píngguǒ duōshao qián?",
+  "How much is this apple?"
+ ],
+ "fourYuan": [
+  "四块。",
+  "Sì kuài.",
+  "Four yuan."
+ ],
+ "tenYuan": [
+  "十块。",
+  "Shí kuài.",
+  "Ten yuan."
+ ],
+ "appleBuy": [
+  "我买了三个苹果，一共十块钱。",
+  "Wǒ mǎi le sān ge píngguǒ, yígòng shí kuài qián.",
+  "I bought three apples for ten yuan altogether."
+ ],
+ "mountainTrip": [
+  "周六，我们三个人去爬山。",
+  "Zhōuliù, wǒmen sān ge rén qù pá shān.",
+  "Three of us are going hiking on Saturday."
+ ],
+ "askWhere": [
+  "周六你们去哪儿？",
+  "Zhōuliù nǐmen qù nǎr?",
+  "Where are you going on Saturday?"
+ ],
+ "goHike": [
+  "我们去爬山。",
+  "Wǒmen qù pá shān.",
+  "We’re going hiking."
+ ],
+ "howMany": [
+  "你们几个人去？",
+  "Nǐmen jǐ ge rén qù?",
+  "How many of you are going?"
+ ],
+ "groupOfThree": [
+  "三个人。",
+  "Sān ge rén.",
+  "Three of us."
+ ],
+ "buyBook": [
+  "我想买本书。",
+  "Wǒ xiǎng mǎi běn shū.",
+  "I’d like to buy a book."
+ ],
+ "sellBook": [
+  "我们这儿只卖旧书。",
+  "Wǒmen zhèr zhǐ mài jiù shū.",
+  "We only sell used books here."
+ ],
+ "tang": [
+  "我要一碗汤。",
+  "Wǒ yào yì wǎn tāng.",
+  "A bowl of soup, please."
+ ],
+ "tan": [
+  "她在水果摊买苹果。",
+  "Tā zài shuǐguǒtān mǎi píngguǒ.",
+  "She is buying apples at a fruit stand."
+ ],
+ "mama": [
+  "妈妈",
+  "māma",
+  "mum"
+ ],
+ "nihao": [
+  "你好",
+  "nǐ hǎo",
+  "hello"
+ ],
+ "yige": [
+  "一个",
+  "yí ge",
+  "one"
+ ],
+ "yiben": [
+  "一本书",
+  "yì běn shū",
+  "one book"
+ ],
+ "buqu": [
+  "不去",
+  "bú qù",
+  "not going"
+ ],
+ "buhui": [
+  "不会",
+  "bú huì",
+  "can’t"
+ ],
+ "huar": [
+  "花儿",
+  "huār",
+  "flower"
+ ],
+ "shine": [
+  "是的",
+  "shì de",
+  "yes"
+ ],
+ "shangke": [
+  "上课",
+  "shàng kè",
+  "have class"
+ ],
+ "still": [
+  "我还没看完。",
+  "Wǒ hái méi kàn wán.",
+  "I haven’t finished reading yet."
+ ],
+ "bookback": [
+  "我明天去还书。",
+  "Wǒ míngtiān qù huán shū.",
+  "I’ll return the book tomorrow."
+ ],
+ "mole": [
+  "看了",
+  "kàn le",
+  "have seen"
+ ],
+ "endNe": [
+  "你呢？",
+  "Nǐ ne?",
+  "What about you?"
+ ],
+ "endMe": [
+  "怎么",
+  "zěnme",
+  "how"
+ ],
+ "happym": [
+  "音乐",
+  "yīnyuè",
+  "music"
+ ],
+ "lisha": [
+  "请问，图书馆从哪儿进？",
+  "Qǐngwèn, túshūguǎn cóng nǎr jìn?",
+  "How do I get into the library?"
+ ],
+ "xiapan": [
+  "下雨了，你带伞了吗？",
+  "Xià yǔ le, nǐ dài sǎn le ma?",
+  "It’s raining. Have you brought an umbrella?"
+ ],
+ "benm": [
+  "这本书是我借的。",
+  "Zhè běn shū shì wǒ jiè de.",
+  "I borrowed this book."
+ ],
+ "photoAsk": [
+  "这是我昨天拍的照片。",
+  "Zhè shì wǒ zuótiān pāi de zhàopiàn.",
+  "This is the photo I took yesterday."
+ ],
+ "hanziHi": [
+  "请进，请坐。",
+  "Qǐng jìn, qǐng zuò.",
+  "Come in, please have a seat."
+ ],
+ "hanziFish": [
+  "清水里有鱼。",
+  "Qīngshuǐ lǐ yǒu yú.",
+  "There are fish in the clear water."
+ ],
+ "hanziMom": [
+  "妈妈在看书。",
+  "Māma zài kàn shū.",
+  "Mom is reading."
+ ],
+ "hanziFull": [
+  "饱了，谢谢！",
+  "Bǎo le, xièxie!",
+  "I’m full, thank you!"
+ ],
+ "tea": [
+  "茶",
+  "chá",
+  "tea"
+ ],
+ "apple": [
+  "苹果",
+  "píngguǒ",
+  "apple"
+ ],
+ "bun": [
+  "包子",
+  "bāozi",
+  "steamed bun"
+ ],
+ "drink": [
+  "喝茶",
+  "hē chá",
+  "drink tea"
+ ],
+ "eat": [
+  "吃苹果",
+  "chī píngguǒ",
+  "eat an apple"
+ ],
+ "applePrice": [
+  "一个苹果四块钱。",
+  "Yí ge píngguǒ sì kuài qián.",
+  "One apple costs four yuan."
+ ],
+ "fruitPrice": [
+  "这些苹果一共十块钱。",
+  "Zhèxiē píngguǒ yígòng shí kuài qián.",
+  "These apples cost ten yuan in total."
+ ],
+ "askBook": [
+  "您想买什么？",
+  "Nín xiǎng mǎi shénme?",
+  "What would you like to buy?"
+ ],
+ "mealAsk": [
+  "您要点儿什么？",
+  "Nín yào diǎnr shénme?",
+  "What would you like?"
+ ],
+ "readBook": [
+  "这本书你看完了吗？",
+  "Zhè běn shū nǐ kànwán le ma?",
+  "Have you finished reading this book?"
+ ],
+ "askTomorrow": [
+  "你明天去图书馆做什么？",
+  "Nǐ míngtiān qù túshūguǎn zuò shénme?",
+  "What will you do at the library tomorrow?"
+ ],
+ "qma": [
+  "好吗？",
+  "Hǎo ma?",
+  "Is that OK?"
+ ],
+ "whatis": [
+  "什么",
+  "shénme",
+  "what"
+ ],
+ "watch": [
+  "看着",
+  "kànzhe",
+  "looking at"
+ ],
+ "lets": [
+  "走吧！",
+  "Zǒu ba!",
+  "Let’s go!"
+ ],
+ "runs": [
+  "跑得快",
+  "pǎo de kuài",
+  "run fast"
+ ],
+ "selling": [
+  "这家店卖什么？",
+  "Zhè jiā diàn mài shénme?",
+  "What does this shop sell?"
+ ]
+}

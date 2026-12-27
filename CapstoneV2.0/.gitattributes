@@ -1,0 +1,20 @@
+* text=auto
+*.py text eol=lf
+*.cs text eol=lf
+*.js text eol=lf
+*.cjs text eol=lf
+*.mjs text eol=lf
+*.md text eol=lf
+*.svg text eol=lf
+*.json text eol=lf
+*.txt text eol=lf
+*.css text eol=lf
+*.html text eol=lf
+/index.html binary
+*.dll binary
+*.png binary
+*.webp binary
+*.gz binary
+*.ico binary
+*.woff2 binary
+*.mp3 binary

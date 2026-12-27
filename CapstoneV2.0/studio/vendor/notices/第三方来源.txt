@@ -1,0 +1,88 @@
+知言 · 中文自习室   2.2.1
+本地课程设计体验版   组件、素材和署名说明
+
+本包保留下列开源组件、量化权重和依赖的来源与许可文本。学习内容与练习规则独立编写。未微调模型。2.2 重建了 31 个学习点与 129 道练习的本地语义索引。程序用规则对照短答，不自动给教学评分。
+自编例句中的合成示范使用 Windows 上的 Microsoft Huihui。单音节真人示范来源见第 11 项。Windows 系统音色本身未随包分发。
+插图以项目的 AI 美术和原创矢量图形制作，人物、订单、故事和学习者示例均为虚构。游戏沿用《晴川街》原版的音乐与音效。
+无第三方对本课程项目提供认证或背书。
+
+1. 中文到英语的自由文本机译
+Helsinki-NLP / OPUS-MT, Jörg Tiedemann & Santhosh Thottingal 等。模型卡和引文
+https://huggingface.co/Helsinki-NLP/opus-mt-zh-en
+ONNX 格式及量化来自 Xenova，包内为原始下载的 q8 权重，无微调
+https://huggingface.co/Xenova/opus-mt-zh-en/tree/39d480d52a9ea3065a1f117adfe4dbc55de10e6f
+许可 CC BY 4.0，见 CC-BY-4.0.txt 及 https://creativecommons.org/licenses/by/4.0/
+
+2. 中文句向量和词卡检索
+Beijing Academy of Artificial Intelligence (BAAI), BGE-small-zh-v1.5
+https://huggingface.co/BAAI/bge-small-zh-v1.5
+ONNX 格式及量化来自 Xenova
+https://huggingface.co/Xenova/bge-small-zh-v1.5/tree/75c43b069aac4d136ba6bc1122f995fedcfd2781
+模型卡标注 MIT。附 FlagEmbedding 项目 MIT 文本 BAAI-FlagEmbedding-MIT.txt。
+data/vectors.json 由此模型对 16 组自编讲解离线计算生成。
+
+3. 浏览器端推理
+Hugging Face, Transformers.js 3.8.1 (Apache-2.0)，见 transformers.js-Apache.txt
+https://github.com/huggingface/transformers.js
+Hugging Face, jinja (MIT)，见 HuggingFace-jinja.txt
+https://github.com/huggingface/huggingface.js
+Microsoft, ONNX Runtime Web (MIT)，见 onnxruntime-MIT.txt 与 onnxruntime-ThirdPartyNotices.txt
+https://github.com/microsoft/onnxruntime/tree/89f8206ba4
+
+4. 桌面窗口
+Microsoft.Web.WebView2 SDK 1.0.3595.46，见 WebView2-LICENSE.txt、WebView2-NOTICE.txt
+https://www.nuget.org/packages/Microsoft.Web.WebView2/1.0.3595.46
+桌面版调用 Windows 已有的 WebView2 Runtime。未分发浏览器本体。随行版直接在浏览器运行，不含桌面窗口组件。
+https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution
+
+5. 拼音
+pinyin-pro 3.29.5 (MIT)，见 pinyin-pro-MIT.txt。应用另作语境读音、选区及分词处理。
+https://github.com/zh-lx/pinyin-pro
+以下组件为旧版语音练习数据制作工具。
+pypinyin 0.55.0 (MIT)，见 pypinyin-LICENSE.txt
+https://github.com/mozillazg/python-pinyin
+项目使用单字、词语读音生成本地查读数据，并对部分课内词组另作修订。
+
+6. 中文字体
+随包附 OFL 授权文本，所用字体为本地取得的子集，已改名。
+朱雀仿宋 ZYPaper 见 Song-OFL.txt。霞鹜文楷 TC ZYInk 见 Ink-OFL.txt。龙藏体 ZYBrush 见 Wave-OFL.txt。
+
+7. 词条出处
+《HSK 考试大纲》2025 年 11 月版。记录选用的词语、序号、等级与 PDF 页码，用于回查。
+https://hsk.cn-bj.ufileos.com/3.0/%E6%96%B0%E7%89%88HSK%E8%80%83%E8%AF%95%E5%A4%A7%E7%BA%B21219.pdf
+练习、查词提示和改写情境由课程项目自编。没有内置原始试卷、音频试题或整本大纲。
+
+8. 汉英词典
+CC-CEDICT，社区共编，由 MDBG 发布。原始词典正文及文件头完整保留，仅重压缩以离线携带。
+https://www.mdbg.net/chinese/dictionary?page=cc-cedict
+CC BY-SA 4.0，见 CC-BY-SA-4.0.txt 与 https://creativecommons.org/licenses/by-sa/4.0/
+引用 CEDICT，Copyright (C) 1997, 1998 Paul Andrew Denisowski。词典的授权范围是词典数据本身。
+本地条目检索、拼音排序及例句匹配由程序另行实现。
+
+9. 桌面生成式辅导
+Qwen Team · Qwen2.5-1.5B-Instruct-GGUF，Q4_K_M，Apache-2.0，许可见 Qwen-LICENSE.txt。
+https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF/tree/91cad51170dc346986eccefdc2dd33a9da36ead9
+文件按原始权重打包为 zh.gguf。权重无修改。仅桌面完整版包含此项。
+ggml-org · llama.cpp b13683 (CPU · Windows x64)，MIT，见 llama-LICENSE.txt。
+https://github.com/ggml-org/llama.cpp/releases/tag/b13683
+选用其中的本机命令行推理程序和所需动态库。OpenMP 相关许可见 LLVM-OpenMP-LICENSE.txt。
+模型输出仅作学习参考，禁止据此自动给出正式成绩或等级结论。
+
+10. 界面图标
+Lucide Contributors，见 lucide-ISC.txt。https://lucide.dev/
+
+11. 语音室及《回声小径》中的单音节
+Audio-CMN / Mandarin Chinese audio syllables。Chen Wang 与 Hugo Pierre Lopez，2015。
+https://github.com/hugolpz/audio-cmn
+拼音表收录 1,074 条原始单音节文件（64k/syllabs/cmn-*.mp3，源版本 3b48e380c5eb5d23c1d3d815d52c182a812c81c8）。文件名和来源对应表见源码 studio/library/reading-list.txt。部分示范在两个模块中共用。
+由原录音计算的波形、基频与时长为加工展示数据，见源文件的 library 目录。
+录音与以上衍生数据沿用 CC BY-SA 4.0 许可，见 CC-BY-SA-4.0.txt
+https://creativecommons.org/licenses/by-sa/4.0/
+曲线以 Praat / Parselmouth 离线计算。仅用于观察该段示范，不能判断学习者发音。
+
+12. 阅读、词义与备考
+王维《杂诗三首·其二》为古典诗文。释义、情境与练习由项目编写。
+“琢磨”的读音与释义校对参考杜永道《“琢磨”中“琢”的读音》
+https://paper.people.com.cn/hwbwap/html/2024-05/04/content_26055742.htm
+书写及阅读小练习按公开 HSK 样题形式自编，题号供对照，练习分数不能折算成考试成绩。
+https://www.chinesetest.cn/hsk?lang=cn

@@ -1,0 +1,22 @@
+> zhiyan-self-study-room@2.2.1 test
+> node qa/teaching.cjs && cd game && node qa/rules.cjs
+
+PASS Mandarin reading, second/last occurrence, contextual 还 and 得, ambiguity and missing index.
+PASS Negative dates, activity versus promise, consultation, empathy, detail and lossless revision view.
+PASS Chart direction, percentage, percentage points and undefined zero-base relative change.
+PASS 76 unique transfer prompts across 22 skills, 20 original HSK-format items, 7 practice bands. Checks for answer keys and references, not official alignment or learning outcomes.
+PASS First answer, guided, correction, repeat, delayed recall and reset after a new miss. Full, reduced and v2.0-compatible profiles. Broken, oversized or invalid records rejected.
+PASS: 12 affirmative/negative, rescheduling, returning a book, renewal and food-order checks.
+Audio inventory 43 assets; syllables used in this sample 39 other keys jin1,qin2,shi2,si4
+Echo: 4000 single-solution steps + 1250 routes with reachable goal and required lamps.
+Shop 3 min swaps 1 - 1
+Shop 4 min swaps 2 - 2
+Shop 5 min swaps 2 - 2
+Shop 6 min swaps 3 - 3
+Shop 7 min swaps 2 - 2
+Shop 8 min swaps 5 - 5
+Shop 9 min swaps 3 - 4
+Shop: 226 swaps; revised orders checked 221
+Album: 720 permutations per difficulty, exactly one valid arrangement each. 450 opening shuffles. 36 timetable readings by wording and camera bounds checked.
+Walkable map: 49 ordered landmark pairs.
+PASS

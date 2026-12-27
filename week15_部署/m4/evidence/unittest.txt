@@ -1,0 +1,23 @@
+UTC 2026-12-21T05:57:51+00:00
+Python 3.10.11 / Windows
+python -B -X utf8 -m unittest discover -s tests -v
+
+test_concurrent_votes_are_counted_once (test_room.Lesson) ... ok
+test_duplicate_controls_do_not_skip_steps (test_room.Lesson) ... ok
+test_event_order_no_personal_payload_and_ack (test_room.Lesson) ... ok
+test_expired_and_future_ack_return_scoped_snapshot (test_room.Lesson) ... ok
+test_invalid_input_and_size_limit (test_room.Lesson) ... ok
+test_late_answer_and_old_question (test_room.Lesson) ... ok
+test_late_arrival_does_not_change_denominator (test_room.Lesson) ... ok
+test_retry_and_revision (test_room.Lesson) ... ok
+test_session_reset_invalidates_old_code_and_identity (test_room.Lesson) ... ok
+test_teacher_directs_and_answer_stays_private (test_room.Lesson) ... ok
+test_three_round_report_and_per_student_choice (test_room.Lesson) ... ok
+test_listener_rejects_unlisted_addresses (test_room.LocalInterface) ... ok
+test_student_only_listener_is_separate (test_room.LocalInterface) ... ok
+test_teacher_access_and_material_allowlist (test_room.LocalInterface) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.504s
+
+OK

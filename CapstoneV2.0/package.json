@@ -1,0 +1,23 @@
+{
+  "name": "zhiyan-self-study-room",
+  "private": true,
+  "version": "2.2.1",
+  "description": "知言 · 中文自习室及晴川街",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node game/build.cjs && node studio/assemble.cjs --icons",
+    "travel": "node studio/assemble.cjs --travel",
+    "test": "node qa/teaching.cjs && cd game && node qa/rules.cjs",
+    "test:ui": "node qa/check.cjs",
+    "test:school": "node qa/typography.cjs school && node qa/resize.cjs && node qa/continuity.cjs"
+  },
+  "dependencies": {
+    "sharp": "0.35.5",
+    "lucide": "1.8.0"
+  },
+  "devDependencies": {
+    "playwright": "1.62.1"
+  }
+}

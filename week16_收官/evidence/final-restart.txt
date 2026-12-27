@@ -1,0 +1,16 @@
+Local startup until workbook available (ms): 997
+Native size {Width=1536, Height=1038} state Normal type Desktop dpi 96 web [1024,692,1.5]
+OK Guest account on first run
+OK Native 27 resize steps with editing focus and text intact, 1024 x 692 origin
+TEST Immediate window close with unsaved final keystroke
+
+OK Profile written with Windows user data protection.
+idth=1536, Height=1038} state Normal type Desktop dpi 96 web [1024,692,1.5]
+OK Guest account on first run
+OK Native 27 resize steps with editing focus and text intact, 1024 x 692 origin
+TEST Immediate window close with unsaved final keystroke
+Local startup until workbook available (ms): 984
+Native size {Width=1536, Height=1038} state Normal type Desktop dpi 96 web [1024,692,1.5]
+OK Reopened personal profile and muted
+OK Confirmed the final unsent reply after actual process restart
+PASS Profile restart, account removal and guest state

@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="referrer" content="no-referrer">
+  <title>山水之间 · 同步课堂</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/style.css">
+  <script src="/sync.js" defer></script>
+</head>
+<body data-host="__LOCAL_ONLY__">
+<div class="page">
+  <header>
+    <div class="brand"><span class="seal" aria-hidden="true">山</span><div>山水之间<small id="mode">同步课堂</small></div></div>
+    <div class="topline">
+      <button id="invite" class="quiet" hidden>邀请学生</button>
+      <span id="connection" role="status">正在连接</span>
+    </div>
+  </header>
+  <p class="warning" id="error" role="alert" hidden></p>
+  <main>
+    <section id="enter" hidden>
+      <div class="scenery entryPic">
+        <div class="overline">国际中文 · 听辨练习</div>
+        <h1>加入同步课堂</h1>
+        <p>跟随老师，一起听诗、辨字、选读音。</p>
+      </div>
+      <form id="joinForm" class="card">
+        <label for="code">老师给你的六位课堂码</label>
+        <input type="text" autocomplete="off" inputmode="numeric" maxlength="6" pattern="[0-9]{6}" id="code" placeholder="输入课堂码" required>
+        <button class="primary" type="submit">加入课堂</button>
+        <p class="fine">不用填写姓名。请只打开一个答题页。</p>
+      </form>
+    </section>
+    <section id="live" hidden>
+      <div class="trail">
+        <div class="steps" id="steps" aria-label="本课进度"></div>
+        <span class="status" id="phase"></span>
+      </div>
+      <div class="layout">
+        <div class="column">
+          <article class="scenery" id="scene">
+            <div class="overline" id="eyebrow"></div>
+            <h1 id="line"></h1>
+            <p id="prompt"></p>
+            <button class="sound" id="listen" hidden>▶　听诗句</button>
+            <audio id="audio" src="/poem.wav" preload="none"></audio>
+          </article>
+          <article class="card" id="ballot" hidden>
+            <h2>你的选择</h2>
+            <div class="buttons" id="picks" role="group" aria-label="选择答案">
+              <button data-vote="0" aria-pressed="false"><i>甲</i><strong></strong></button>
+              <button data-vote="1" aria-pressed="false"><i>乙</i><strong></strong></button>
+            </div>
+            <button class="primary" id="submit" disabled>提交选择</button>
+            <p id="receipt" class="fine" role="status"></p>
+          </article>
+          <article class="card" id="distribution" hidden>
+            <div class="row">
+              <h2 id="chartTitle">全班选择</h2>
+              <span class="fine" id="base"></span>
+              <button class="text" id="cover" hidden>遮住分布</button>
+            </div>
+            <div id="bars"></div>
+            <p class="fine" id="chartNote"></p>
+          </article>
+          <article class="card answer" id="solution" hidden>
+            <div id="myResult" class="overline"></div>
+            <h2 id="correct"></h2>
+            <p id="why"></p>
+            <p class="follow" id="ask"></p>
+          </article>
+        </div>
+        <aside class="column" id="host" hidden>
+          <section class="card board">
+            <div class="row"><h2>课堂进度</h2><span class="fine">课堂码 <b id="hostCode"></b></span></div>
+            <div class="totals">
+              <div><strong id="joined">0</strong><span id="seatLabel">已加入</span></div>
+              <div><strong id="submitted">0</strong><span>已作答</span></div>
+              <div><strong id="left">0</strong><span>未作答</span></div>
+            </div>
+            <button id="advance" class="primary"></button>
+            <p class="fine" id="guidance"></p>
+          </section>
+          <section class="card inviteBox">
+            <div class="row"><h2>学生入口</h2><span class="fine" id="range"></span></div>
+            <div id="qrSmall" hidden><img alt="学生加入二维码" id="miniCode"></div>
+            <a id="localStudent" target="_blank" rel="noopener noreferrer" class="secondary">打开本机学生页 ↗</a>
+            <button id="network" class="secondary">让手机加入</button>
+            <p id="localNote" class="fine">每开一个独立学生页，增加一个答题席。刷新原页会保留答案。</p>
+          </section>
+        </aside>
+      </div>
+    </section>
+    <section id="finish" hidden>
+      <div class="scenery compact">
+        <div class="overline">本课已结束</div>
+        <h1>从声音回到词义</h1>
+        <p>向同桌解释“万重山”和“一箱书很重”里的“重”有什么不同。</p>
+      </div>
+      <div class="card summary">
+        <div class="row"><h2 id="summaryTitle">课堂回顾</h2><button id="export" class="quiet" hidden>保存匿名统计 ↓</button></div>
+        <div id="rows"></div>
+        <p class="fine" id="scope"></p>
+        <button id="restart" class="primary" hidden>开始新一课</button>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <span id="foot">不采集姓名、录音或照片</span>
+    <button id="end" class="text" hidden>提前结束</button>
+    <button id="leave" class="text" hidden>换课堂</button>
+  </footer>
+</div>
+<dialog id="share">
+  <div class="row"><h2>邀请学生</h2><button class="close" id="closeShare" aria-label="关闭邀请窗口">×</button></div>
+  <p class="fine" id="shareInfo"></p>
+  <div id="lanSetup">
+    <p>请先让手机和电脑连接同一个可信的 Wi-Fi。选择电脑的局域网地址，再开启学生入口。</p>
+    <label for="interfaces">电脑的局域网地址</label>
+    <div class="address">
+      <select id="interfaces" aria-label="电脑的局域网地址"></select>
+      <button class="text" id="refreshIP">刷新</button>
+    </div>
+    <p class="fine">使用局域网 HTTP，只开放学生答题与课堂素材，最多 90 分钟。请勿在公共网络使用。无需填写个人资料。</p>
+    <button id="enable" class="primary">开启同网学生入口</button>
+  </div>
+  <div id="lanActive" hidden>
+    <img id="qr" alt="扫码加入本课" hidden>
+    <p class="fine" id="qrHelp"></p>
+    <div class="link"><a id="studentURL" target="_blank" rel="noopener noreferrer"></a></div>
+    <p id="shareCode"></p>
+    <button class="secondary" id="disable">关闭同网入口</button>
+  </div>
+  <p id="networkError" class="warning" role="alert" hidden></p>
+  <a id="shareLocal" target="_blank" rel="noopener noreferrer" class="secondary">在本机再打开一个学生页 ↗</a>
+  <p class="fine">扫码打不开时，检查两台设备是否在同一网络、路由器是否隔离客户端。也可以使用本机学生页。</p>
+</dialog>
+</body></html>

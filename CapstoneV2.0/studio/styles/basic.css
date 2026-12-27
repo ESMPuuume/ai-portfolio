@@ -1,0 +1,19 @@
+.hanzi main{display:flex;flex-direction:column}
+.hzTop{height:125px;margin:0 65px;font-size:16px;color:var(--dim)}.hzTop h1{font-size:29px;color:var(--ink)}.hzTop .track{margin-left:15px}.hzTop span{font-size:18px}
+.hzPractice{margin:0 65px;display:grid;grid-template-columns:432px 1fr;gap:42px}
+.hzContext{padding:0;text-align:center}.hzScene{width:100%;height:328px;border-radius:14px;overflow:hidden}.hzScene .art{object-position:50% 50%}
+.hzEx{display:flex;align-items:center;justify-content:center;gap:14px;margin:35px 0 21px 21px}
+.hzUnit{display:flex;flex-direction:column;line-height:1.6;font-size:40px;font-weight:470;align-items:flex-start}
+.hzUnit small{font:500 18px Local;min-width:40px;text-align:center;color:var(--dim)}.hzUnit.askH{color:var(--green);background:#e1eee7;border-radius:8px;padding:6px 8px 0}.hzUnit.askH small{color:var(--green)}
+.hzAudio{display:flex;background:#e7efe9;color:var(--green);width:43px;height:43px;align-items:center;justify-content:center;border-radius:50%;margin-top:20px}
+.hzContext p{font-size:20px;color:#466059}.hzAnswer{height:557px;padding:32px 41px 0}
+.hzAnswer h2{font-size:23px;margin-bottom:4px}.hzAnswer p{font-size:17px;color:var(--dim)}
+.compose{justify-content:center;gap:19px;margin:36px 0;color:#81938d}
+.field{width:120px;height:120px;border:1.4px solid #c6d3cb;display:flex;justify-content:center;align-items:center;font:560 85px/1 Book;color:#19332b;background:linear-gradient(90deg,transparent 49.45%,#dfe6e3 49.45%,#dfe6e3 50.55%,transparent 50.55%),linear-gradient(0deg,transparent 49.45%,#dfe6e3 49.45%,#dfe6e3 50.55%,transparent 50.55%),#fcfdfc}
+.field.faded{border-radius:6px;border:2px dashed #92aa9e;color:#236852;background:#edf5f0;font-size:66px;font-family:SY;font-weight:510}
+.field.accentH{color:var(--green)}.field.miss{color:#9f5c2d}
+.hzoptions{display:grid;gap:14px;grid-template-columns:repeat(3,1fr)}
+.hzChoice{border-radius:10px;border:1px solid #cbd7d0;display:flex;flex-direction:column;align-items:center;padding:7px 0 14px;box-shadow:0 2px 3px #31453d08}
+.hzChoice b{font-size:42px;line-height:1.64;font-weight:470}.hzChoice span{font-size:16px;color:#526762}.hzChoice.selected{background:#e7f2eb;border-color:#478570}.hzChoice.miss{background:#fcf2df;border-color:#c08a58}
+.hzExplain{gap:12px;margin-top:34px;padding-top:25px;border-top:var(--line);font-size:17px;color:#304c45}.hzExplain small{display:block;color:#577168;font-size:16px;margin-top:4px}
+.hanzi .foot{padding:0 65px}

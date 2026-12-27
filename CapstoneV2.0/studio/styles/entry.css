@@ -1,0 +1,43 @@
+.welcome{background:#fff;display:grid;grid-template-columns:42% 1fr;width:100%;height:100%;font-family:Local,'Segoe UI',SY}
+.opening{position:relative;min-width:0;overflow:hidden;background:#222}.opening .art{object-position:51% center}
+.opening:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#0c2c26f0 0%,#0f291c73 15%,transparent 32%)}
+.openingnote{position:absolute;z-index:2;bottom:39px;left:44px;display:flex;align-items:center;color:white;gap:19px}
+.openingnote .brand{font-size:40px;min-height:0;gap:14px;padding:0}.openingnote .brand img{width:71px}.openingnote span{font:500 24px/1.15 Local,'Segoe UI';border-left:1px solid #fff9;padding-left:19px}
+.welright{position:relative}.topp{position:absolute;top:0;left:0;right:0;height:59px}.topp .language{font-size:16px}
+.welex{max-width:570px;margin:121px auto 0}.hi{display:flex;align-items:center;gap:12px;color:var(--green);font-weight:580;font-size:22px;line-height:1.3}.hi small{color:var(--dim);font:420 18px Local;margin-left:-5px}.hi .an{width:46px;height:46px}
+.welex h1{font-size:38px;font-weight:645;line-height:1.25;letter-spacing:-.95px;margin:19px 0 9px}
+.welex p{font-size:18px;color:var(--dim)}
+.decisions{margin-top:35px;display:flex;gap:14px;flex-direction:column}
+.decisions button{display:flex;width:100%;padding:15px 22px;height:94px;gap:19px;border:1px solid #d3ddda;box-shadow:0 2px 3px #18372c06;border-radius:12px;text-align:left}
+.decisions button strong{font-size:20px;font-weight:620;letter-spacing:-.15px}.decisions button small{display:block;font-size:16px;color:#63716e;margin-top:2px}
+.decisions button>svg{color:#768985}.roundI{font-size:16px}
+.welex .roundI{width:48px;height:48px;border-radius:50%}
+.shortcut{margin:30px 0 0;display:flex}.shortcut .line{font-size:17px;gap:11px;font-weight:570}
+.starter main{display:flex;flex-direction:column;background:#f8f9f7}
+.firstBody{width:990px;height:753px;margin:auto}
+.lede{margin-top:42px;font-size:17px;color:var(--dim)}.lede b{color:var(--green);font-weight:620}
+.meter{gap:13px;font-size:16px;font-weight:510}.meter .track{height:7px;width:156px}
+.firstBody h1{text-align:center;font-size:36px;font-weight:640;letter-spacing:-.8px;margin-top:44px;line-height:1.3}
+.cue{display:flex;align-items:center;justify-content:center;gap:27px;margin:26px auto 30px;height:128px}
+.cue i{display:block;background:#d1dcd6;width:1px;height:48px;margin-top:24px}
+.cue .han{font:500 76px/1.15 SY;text-align:center;display:flex;flex-direction:column;gap:5px}
+.han small{font:500 25px/1.12 Local,"Segoe UI";color:#236454}
+.cue .gloss{font-size:39px;line-height:1;font-weight:520;margin-top:23px}
+.cue .hear{background:#e0eee7;border-radius:50%;width:48px;height:48px;color:var(--green);margin-top:25px}
+.words{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.pickword{height:258px;background:white;border:1.5px solid #cfd9d5;position:relative;box-shadow:0 3px 4px #142f2309;border-radius:15px}
+.pickword .index,.pickword>i{position:absolute;top:17px;left:18px;font:600 16px/1.4 Local;color:#566b67}
+.pickword>i{left:auto;right:17px;width:22px;height:22px;display:flex;align-items:center;justify-content:center;border:1.7px solid #c7d2cd;border-radius:50%}
+.pickword.current{border-color:#18735c;box-shadow:0 0 0 1.5px #18735c,0 2px 4px #196d5220}.pickword.current i{color:white;background:var(--green);border-color:var(--green)}.pickword.current .index{color:var(--green)}
+.pickword.oops{border-color:#cc7749;box-shadow:0 0 0 1px #cc7749}.oops i{background:#b76330;border-color:#b76330;color:white}
+.wordpic{width:186px;height:186px;margin-top:17px;background:url('../images/words.png') no-repeat 0 50%/300% auto}
+.n1{background-position-x:50%}.n2{background-position-x:100%}
+.wordhint{display:flex;align-items:center;margin-top:30px;gap:14px;justify-content:center;font-size:17px;color:var(--dim);min-height:55px}
+.wordhint.quiet{gap:8px;color:#626e6e;font-size:16px}
+.wordhint b{color:var(--ink);display:block;font-size:18px}.wordhint .an{width:48px;height:48px}.tipright b{color:var(--green)}
+.starter .foot{padding:0 125px;font-size:17px}.starter .foot .btn{min-width:202px;font-size:18px}
+
+.cn .decisions strong{font-size:19px}.cn .decisions small{font-size:15px}.cn .welex h1{font-size:36px}.cn .topp .language{font-size:15px}.cn .welex p{font-size:17px}
+.starter.picking .pickword.current{box-shadow:0 0 0 1.5px #406b86;border-color:#406b86}
+.starter.picking .pickword.current>i{background:#406b86;border-color:#406b86}
+.starter.picking .pickword.current>.index{color:#406b86}

@@ -1,0 +1,15 @@
+.studyArea{width:1086px;margin:auto;padding-top:38px}.meTitle h1{font-size:31px}.meTitle .line{font-size:16px}
+.studyNav{display:flex;gap:41px;font-size:18px;height:63px;margin:14px 0 0;border-bottom:var(--line)}
+.studyNav button{height:63px;color:var(--dim);font-weight:490}.studyNav .active{font-weight:640;color:var(--green);box-shadow:inset 0 -3px 0 var(--green)}
+.reviewBar{gap:11px;margin:35px auto 19px;font-size:16px;color:var(--dim)}.reviewBar .vsep{margin:0 5px}.reviewBar .track{margin-left:10px}.reviewBar b{font-size:19px;color:var(--ink);font-weight:590}
+.reviewSheet{height:434px;padding:47px 77px 10px;text-align:center}.revQuestion{font-size:20px;color:#40554e}.revEx{font-weight:540;letter-spacing:1px;font-size:30px;margin:30px 0 41px;line-height:1.7}
+.revEx mark{padding:3px 5px;margin:0 3px;color:#104f3d;background:#deefe6;border-radius:4px;border-bottom:2px solid #508f75}.revEx em{margin:0 7px;border-bottom:2px solid #6d9987}
+.revOpts{display:grid;grid-template-columns:1fr 1fr;gap:23px}
+.rOpt{height:82px;font-size:23px;font-weight:540;background:#fcfdfd;border:1px solid #bdcdc6;gap:20px;border-radius:12px;padding:0 27px;box-shadow:0 2px 1px #34564008}
+.rOpt span:first-child{background:#edf2ef;width:34px;height:34px;line-height:34px;font-size:17px;color:#576e63;border-radius:50%}.rOpt .i{color:#98aba2}
+.rOpt.rRight{background:var(--sage);border-color:#4a8e74;color:var(--green)}.rRight .i{color:var(--green)}.rRight span:first-child{background:var(--green);color:#fff}
+.rOpt.rWrong{background:#fcf3e5;border-color:#bf7642;color:#a95424}.rWrong .i{color:#a95424}
+.revAns{height:122px;align-items:center;display:flex;gap:12px;justify-content:center;color:var(--dim);font-size:16px}.revAns:has(b){text-align:left;justify-content:flex-start;gap:16px}.revAns b{color:#995722;font-size:18px}.revAns p{margin-top:4px;font-size:17px;color:var(--ink)}.revAns.revGood b{color:var(--green)}
+.reviewEnd{margin:24px 3px 0;height:50px}.reviewEnd .line{font-weight:515}
+.studyTable{padding:0 30px}.studyRow{gap:21px;min-height:116px}.studyRow img{width:127px;height:79px;border-radius:8px;object-fit:cover}
+.studyRow+.studyRow{border-top:var(--line)}.studyRow b{font-size:19px;font-weight:587}.studyRow small{display:block;font-size:16px;color:var(--dim);margin-top:7px}.studyRow span,.studyRow svg{font-size:15.5px;color:var(--dim)}

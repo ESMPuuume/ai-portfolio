@@ -1,0 +1,11 @@
+2026-12-27 | clean baseline checkout before the Capstone additions
+HEAD f8c66f9885d0f8f51e4e5a1fed36cbe31b22d125
+
+$ git status
+On branch main
+Your branch is up to date with 'origin/main'.
+
+nothing to commit, working tree clean
+
+$ git log --all -- .env
+(no output)

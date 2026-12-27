@@ -1,0 +1,20 @@
+.passage.looking p span[data-link]{border-bottom:2px solid #81a997;background:#e2eee6;border-radius:3px;color:#105140}
+.quickDef{margin-top:auto;background:#f1f6f3;border:1px solid #c9dcd2;border-radius:10px;padding:14px 20px 13px}
+.quickDef .row{gap:12px;color:var(--green)}.quickDef strong{font-size:21px;font-weight:650;background:none}.quickDef .row b{font-size:17px}
+.quickDef div:nth-child(2){margin:8px 0 13px;display:flex;align-items:center;gap:12px;color:var(--text)}
+.quickDef div:nth-child(2) span{color:var(--dim)}.quickDef .row:last-child{border-top:1px solid #d8e5de;padding-top:12px;font-size:15px}
+.starterCN .firstBody h1{font-size:34px}.englishRoute .unit p{font-size:17px;max-width:330px}.englishRoute .unit b{font-size:17.5px}
+.translateArea .row .line{font-size:16px}
+
+.landlord{display:flex;justify-content:center;align-items:center;width:43px;height:43px;border-radius:50%;background:#dfe8f6;color:#355b7e}
+.mySubject{padding:19px 20px 19px;background:#f0f4f2;border-radius:10px}.mySubject .row{font-size:15px;gap:9px;color:var(--green);font-weight:545}.mySubject p{margin-top:9px;font-size:17px;color:#284639}
+.chatbody.dual .bubble{flex-direction:column;align-items:flex-start;line-height:1.5}
+.chatbody.dual .bubble span{display:block;line-height:1.4;font-size:15px;margin-top:3px;color:#4e675d;letter-spacing:0;text-align:left}
+.thread:has(.completed) .chatbody.dual{gap:10px;padding-top:18px}
+.thread:has(.completed) .dual .bubble{padding:9px 18px}.thread:has(.completed) .dual small{display:none}
+
+.editMe{background:#fffef9}.selfsentence{margin:14px 0;font-size:17px}.blankP{background:#eef2f1;border:1px solid #74a390;border-radius:8px;padding:9px 12px;width:220px;margin-left:2px}.blankP span{color:var(--dim);margin-left:4px}.editMe .btn{box-shadow:none}
+.dialogue .hl{white-space:nowrap}
+
+.welcome .langSwitch{height:35px;border:1px solid #d4dfda;border-radius:7px;padding:0 13px;color:#234d42;background:#fafcfb;font-size:15px;font-weight:530}
+.subCoach{gap:12px;margin:0 0 26px}.subCoach b{font-size:16px;font-weight:560;color:#38544a}.subCoach small{display:block;color:var(--dim);margin-top:3px}.subCoach .an{width:40px;height:40px}

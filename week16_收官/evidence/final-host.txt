@@ -1,0 +1,25 @@
+Built qa\native\StudyProbe.exe 175104 bytes
+Local startup until workbook available (ms): 1149
+OK New student profile and all local models present
+OK Two different readings
+Local coach: "本机 AI 选讲 · 原句对照\n\n哪天、几点，或者哪件事之前？"
+OK Qwen selects contextual feedback from original message
+OK Revision preserved
+OK Independent new answer
+Review: "本机 AI 选讲 · 原句对照\n句子里有没有东西回到原来的主人手里？\nAI 选讲"
+OPUS reference: "I haven't returned my book yet."
+OK Custom repair request
+OK Cited text
+BGE: "我已经报名了，周一就能去拿票吗？\n\n我\n\n只报名还不能确定能领票。抽中的人下周一来取票。\n\n原文第 4 句\n抽中的人下周一来取票。\n本地语义检索 · 原文核对\n“抽签”是什么意思？"
+OK Independent edit and diff
+OK Local language model responded in an unscripted conversation
+Free chat: "没问题，上午可以。你几点出发？"
+OK Continue typing after the two goals are met
+Next turn: "好的，八点半见。"
+OK Second AI turn receives prior context
+OK Autosave pending work complete
+OK Windows protected local storage; no plaintext
+Local export verified True (8274 bytes)
+OK Native PNG delivery equals browser album, invalid file rejected.
+OK Cleared, mute protected by host
+PASS

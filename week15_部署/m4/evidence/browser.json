@@ -1,0 +1,162 @@
+{
+  "scope": "Chrome, one computer, one teacher + three independent student contexts. Test LAN interface is loopback only.",
+  "started": "2026-12-21T05:52:55.598Z",
+  "errors": [],
+  "external": [],
+  "states": [
+    {
+      "question": 1,
+      "counts": [
+        2,
+        1
+      ],
+      "unanswered": 0
+    },
+    {
+      "question": 1,
+      "counts": [
+        1,
+        2
+      ],
+      "unanswered": 0
+    },
+    {
+      "question": 2,
+      "counts": [
+        0,
+        0
+      ],
+      "unanswered": 3
+    },
+    {
+      "question": 2,
+      "counts": [
+        1,
+        1
+      ],
+      "unanswered": 1
+    },
+    {
+      "question": 3,
+      "counts": [
+        0,
+        3
+      ],
+      "unanswered": 0
+    }
+  ],
+  "layout": [
+    {
+      "role": "teacher",
+      "width": 320,
+      "overflow": 0
+    },
+    {
+      "role": "student",
+      "width": 320,
+      "overflow": 0
+    },
+    {
+      "role": "teacher",
+      "width": 390,
+      "overflow": 0
+    },
+    {
+      "role": "student",
+      "width": 390,
+      "overflow": 0
+    },
+    {
+      "role": "teacher",
+      "width": 768,
+      "overflow": 0
+    },
+    {
+      "role": "student",
+      "width": 768,
+      "overflow": 0
+    },
+    {
+      "role": "teacher",
+      "width": 1024,
+      "overflow": 0
+    },
+    {
+      "role": "student",
+      "width": 1024,
+      "overflow": 0
+    },
+    {
+      "role": "teacher",
+      "width": 1366,
+      "overflow": 0
+    },
+    {
+      "role": "student",
+      "width": 1366,
+      "overflow": 0
+    }
+  ],
+  "timings": [
+    {
+      "target": "open",
+      "connectedStudents": 3,
+      "clickToAllObservedMs": 248
+    },
+    {
+      "target": "locked",
+      "connectedStudents": 2,
+      "clickToAllObservedMs": 839
+    },
+    {
+      "target": "revealed",
+      "connectedStudents": 2,
+      "clickToAllObservedMs": 318
+    },
+    {
+      "target": "open",
+      "connectedStudents": 2,
+      "clickToAllObservedMs": 854
+    },
+    {
+      "target": "locked",
+      "connectedStudents": 3,
+      "clickToAllObservedMs": 324
+    },
+    {
+      "target": "revealed",
+      "connectedStudents": 3,
+      "clickToAllObservedMs": 252
+    },
+    {
+      "target": "open",
+      "connectedStudents": 3,
+      "clickToAllObservedMs": 837
+    },
+    {
+      "target": "locked",
+      "connectedStudents": 3,
+      "clickToAllObservedMs": 38
+    },
+    {
+      "target": "revealed",
+      "connectedStudents": 3,
+      "clickToAllObservedMs": 843
+    }
+  ],
+  "qrVerified": true,
+  "browser": "159.0.8154.108",
+  "testLink": "http://127.0.0.2:61614/join#954752",
+  "independentSeats": 3,
+  "poemDurationSeconds": 2.555,
+  "refreshAndRevision": true,
+  "reconnected": [
+    "question_locked",
+    "answer_revealed",
+    "question_opened"
+  ],
+  "aggregatesOnly": true,
+  "newRoomResets": true,
+  "leaksBeforeReveal": 0,
+  "finished": "2026-12-21T05:53:13.264Z"
+}

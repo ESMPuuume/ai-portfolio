@@ -1,0 +1,32 @@
+> zhiyan-self-study-room@2.2.1 test:school
+> node qa/typography.cjs school && node qa/resize.cjs && node qa/continuity.cjs
+
+1024 50 states 0 flags
+1024 50 states 0 flags
+1024 50 states 0 flags
+1000 50 states 0 flags
+960 50 states 0 flags
+800 50 states 0 flags
+819 50 states 0 flags
+683 50 states 0 flags
+1152 50 states 0 flags
+1280 50 states 0 flags
+1600 50 states 0 flags
+2560 50 states 0 flags
+No unexpected HTTP requests or JS errors.
+DPI probes 10 glyph flags [] resize steps 76 errors 0 []
+PASS rapid tool changes and reduced motion
+No unexpected HTTP requests or JS errors.
+OK Guest mode never persists this answer
+OK Opt-in automatic save, reload, restore nickname and unsent text
+OK Immediate reload flushes last keystroke
+OK Flower game restored after reload
+OK Pinyin practice drafts return in their original prompt
+OK Completed drafts cleared. Pinyin name and phone replies excluded from autosave, both exports and reload
+OK Turning off local saving removes only the saved profile with confirmation
+OK After clearing, a guest cannot resume the previous profile
+OK Write failure retained the dirty state, without a false success receipt
+OK Successful manual recovery after storage becomes available
+OK A stale window cannot overwrite the other profile
+OK Unreadable data is preserved. The session stays isolated
+No unexpected HTTP requests or JS errors.
