@@ -1,0 +1,134 @@
+/* Paper keepsakes on Qingchuan Street. Dialogue choices stay equal before selection. */
+.qc-key{width:244px;height:77px;flex:none}
+.qc-key:disabled{opacity:1}
+#etools .qc-key{width:267px;height:86px;margin-top:-8px}
+.pg-shop .shop-dock{height:87px;bottom:17px}
+.shop-dock .qc-key{width:256px;height:82px}
+.qc-key.qk-phone{width:214px;height:68px}
+.qc-key.qk-time{width:246px;height:70px;margin:0 auto -5px}
+.qc-key.qk-album{width:254px;height:80px;margin:12px auto -8px}
+.qc-key.qk-rain{width:291px;height:81px}
+.photo-hints .qc-key{align-self:center}
+.qc-key .qc-type{font-family:var(--title-script);font-weight:700}
+.dialogue .talk-buttons{margin-top:12px;gap:9px 12px}
+.qc-choice{height:68px;max-width:100%;min-width:210px}
+.qc-choice .qc-answer{font-size:22px;font-weight:600;letter-spacing:0;padding-left:7%}
+#scene .talk-buttons .qc-choice:only-child{margin-left:auto}
+.dialogue .talk-buttons:has(>:nth-child(3)){max-width:100%;display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.dialogue .talk-buttons:has(>:nth-child(3)) button{width:100%!important}
+.dialogue .talk-buttons:has(>:nth-child(3)) .qc-answer{font-size:19px;letter-spacing:0}
+.ink-ok{position:absolute;right:-17px;top:-13px;display:grid;place-items:center;background:#fff8dc;color:#1c8f54;border-radius:50%;border:2px solid #482633;transform:rotate(-9deg);width:35px;height:35px}
+.ink-ok svg{stroke-width:4}
+.meetclock .clock-setting{padding:10px 0;gap:24px}
+.meetclock .clock-setting .step-time.qc-nudge{width:101px;height:51px;padding:0;border:0;background:transparent}
+.meeting-line{flex-wrap:nowrap}
+.meetclock .meeting-line b,.meetclock>b{font-size:20px;white-space:nowrap}
+.ticket-case .ticket p{font-size:22px;line-height:1.54}
+.qc-post{height:69px;width:100%}
+.qc-post span{font-size:22px}
+.qc-post[aria-pressed=true]{font-weight:bold}
+.pg-card .actions{margin-top:18px}
+.pg-album .photo-hints p{padding:12px 0;min-height:69px}
+.pg-album .photo-hints h2{margin-bottom:22px}
+.qc-key:not(:disabled)[data-cue],.qc-key:not(:disabled).guided{animation:none!important}
+.qc-key[data-cue]::after{display:none}
+.qc-key[data-cue]:not(:disabled) .a-motif{animation:quiver .68s .15s ease-in-out 2}
+@keyframes quiver{50%{transform:rotate(3deg) translateY(-7px)}}
+#app .actions .pill.blue,#app .dialog .pill.blue,#app .award .pill.blue,#app .dialog .pill.gold,#app .level-aside .gold,#app .entry-left .gold,#app .letter-end .gold,#app .pg-camera .gold{
+ color:#4c2635;border-radius:19px 7px 19px 7px;border:2.5px solid #522d3c;box-shadow:inset 0 3px #fff1b2,inset 0 -3px #ed9b5f,0 4px #663239;background:#ffcf79}
+#app .actions .pill.blue:hover,#app .dialog .pill.blue:hover,#app .award .pill.blue:hover,#app .entry-left .gold:hover,#app .level-aside .gold:hover{background:#ffdf92;translate:0 -2px}
+#app .dialog .pill:disabled{opacity:.6}
+#app .choices .choice:hover,#app .choices .choice.marked{color:#512d38;background:#ffdfa7;box-shadow:0 3px #b67a58;border-color:#653644}
+#app .counter-done .result-an{position:static;width:94px;height:96px;margin:0 auto;display:grid;place-items:center}
+#app .counter-done .result-an .an{width:95px;height:95px}
+.counter-done{text-align:center}
+#app .pg-counter .bench{filter:brightness(.88)}
+.counter-scene{position:absolute;left:104px;top:173px;width:1232px;height:539px;display:grid;grid-template-columns:216px 1fr 424px;align-items:center;gap:23px}
+.counter-pick{display:flex;flex-direction:column;gap:22px}
+.flower-pot{width:204px;height:213px;position:relative;background:#fff2ce;border:3px solid #57323d;border-radius:54% 46% 18px 15px / 18% 18% 16px 16px;box-shadow:0 6px #7d453d,inset 0 0 0 5px #ffedc6,inset 0 0 0 7px #cd9052;font-size:25px;color:#592d35;overflow:hidden}
+.flower-pot b{position:absolute;left:0;bottom:0;width:100%;background:#ffebbd;padding:12px 12px 14px;border-top:2px dashed #985639}
+.flower-pot .stem{width:115px;position:absolute;top:-9px;left:44px}
+.flower-pot .ico{position:absolute;right:11px;top:105px;border-radius:100%;border:2px solid;background:#ffd16e}
+.flower-pot:enabled:hover{transform:translateY(-4px)}
+.flower-pot:disabled{opacity:.76}
+.five-bundle{width:530px;height:475px;position:relative;isolation:isolate}
+.five-bundle .paper-wrap{left:24px;bottom:0;width:467px;height:328px}
+.five-bud{width:131px;height:136px;position:absolute;display:grid;place-items:center;border:3px dashed #fff7de;color:#fff9d9;border-radius:100%;background:#421e3947;box-shadow:0 0 0 2px #5b334a70;overflow:visible;opacity:1}
+.five-bud.full{background:transparent;border-color:transparent;box-shadow:none}
+.five-bud .stem{position:absolute;top:-24%;left:-3%;width:106%;filter:drop-shadow(0 3px 2px #582e3147)}
+.stem-spot-0{left:48px;top:51px;rotate:-18deg}.stem-spot-1{left:185px;top:11px}.stem-spot-2{left:325px;top:48px;rotate:16deg}.stem-spot-3{left:116px;top:156px;rotate:-8deg}.stem-spot-4{left:253px;top:153px;rotate:8deg}
+.five-bud:enabled:hover{translate:0 -8px;filter:brightness(1.1)}
+.counter-tape{width:424px;min-height:465px;background:repeating-linear-gradient(transparent 0,transparent 45px,#e6d4b445 46px,#e6d4b445 47px),#fff7e3;color:#482438;box-shadow:0 4px #bb865f,0 13px 38px #52243170,inset 0 0 0 7px #ffedc8,inset 0 0 0 9px #d6a06a;border-radius:15px;position:relative;padding:32px 31px 23px}
+.counter-tape:before{position:absolute;content:'';top:-13px;left:139px;width:144px;height:36px;background:repeating-linear-gradient(-45deg,#f99a7aee 0 9px,#f69274ec 9px 16px);rotate:-4deg;box-shadow:0 2px 4px #7c413128}
+.counter-tape header{display:flex;align-items:center;gap:13px;font:700 31px var(--title-script);padding-bottom:14px;border-bottom:2px dashed #ab7057}
+.counter-tape header small{font-size:20px;color:#844839}
+.counter-tape .cameo{width:66px;height:66px}
+.counter-tape p{font-size:28px;line-height:1.58;font-weight:600;margin:21px 2px 0;min-height:99px}
+.counter-reply{min-height:97px;display:flex;gap:9px;align-items:center;padding:8px 6px 8px 4px;color:#793333;font-size:21px;line-height:1.45}
+.counter-reply.spoken{background:#fae4c8;border-radius:11px}.counter-reply .an{width:67px;height:67px;flex:none}
+.counter-footer{margin:12px auto 0;display:grid;place-items:center;height:82px}
+#app .pg-counter .counter-footer .gold{background:#ffd472;color:#452335;border:2px solid;box-shadow:0 3px #67303a}
+#app .askchoices .qc-choice{height:76px}
+#questionReply{min-height:38px;margin-top:12px}
+
+#app .dialog .micpanel .pill:hover{translate:none}
+.five-bundle{height:551px}
+.five-bundle .paper-wrap{bottom:-8px;height:305px;width:429px;left:45px}
+.five-bud .stem,.flower-pot .stem{clip-path:inset(0 3.5% 0 3.5%)}
+.counter-tape p{white-space:pre-line;font-size:27px;font-weight:600;line-height:1.52;color:#532b32}
+.counter-tape .counter-reply{font-size:20px}
+.five-bud:disabled{background:#5229374a;opacity:1;color:#fff4d8;border-color:#fff5d8}
+.qc-key:disabled .qc-shell{filter:saturate(.35) brightness(.99);opacity:.79}
+#app .pg-counter .gamebar .return-sign{cursor:pointer}
+#app .dialog .askchoices button.qc-choice{max-width:100%;min-width:330px}
+
+/* The actor stays on the stage between turns. Only the sprite changes. */
+.pg-street #talk .speaker{animation:none;transform:none;transition:none;margin:0;width:497px;height:745.5px}
+.pg-street #talk .speaker>i{position:absolute;left:0;bottom:0;transform:none;animation:none;transition:none}
+.pg-street #talk .speaker .retiring{pointer-events:none;z-index:1}
+.pg-street .storySpeech{display:contents}
+.pg-street .storySpeech .dialogue{animation:none}
+
+/* The ticket stamps depict choices, routes and light count. Stars remain a record of play. */
+.levels-row .level-tile{position:relative;display:grid;grid-template-rows:26px 45px auto;align-content:center;align-items:center;justify-content:stretch;gap:3px;text-align:center;height:134px;padding:8px 12px 9px}
+.levels-row .level-tile>div{width:100%;margin:0;min-height:25px;align-items:center}
+.levels-row .level-tile>div>span:first-child{padding:1px 8px 2px;line-height:1.35;font-size:16px}
+.levels-row .level-tile strong{font-size:23.5px;font-weight:700;line-height:1.42;margin:0;letter-spacing:1.2px;align-self:center}
+.stage-preview{display:block;flex:none;align-self:center;pointer-events:none;transform-origin:50% 68%;overflow:visible}
+.level-tile>.stage-preview{width:min(100%,162px);height:44px;margin:0 auto}
+.levels-row .level-tile:after{pointer-events:none}
+@keyframes streamRun{to{stroke-dashoffset:-26}}
+@keyframes liftPaper{50%{transform:translateY(-2px) rotate(3deg)}}
+#app:not(.reduced) .level-tile:is(:hover,:focus-visible) .current-track{animation:streamRun .85s linear forwards}
+#app:not(.reduced) .pg-shopMenu .level-tile:is(:hover,:focus-visible) .stage-preview{animation:liftPaper .42s ease}
+.levels-row:nth-of-type(3) .level-group{background:#92602a}
+.levels-row:nth-of-type(4) .level-group{background:#7f424d}
+.pg-storyMenu .entry-left{top:122px;left:81px;width:638px;padding:36px 45px 39px;min-height:555px}
+.pg-storyMenu .entry-left h1{font-size:47px;line-height:1.26;margin:15px 0}
+.pg-storyMenu .entry-left p{font-size:22px;line-height:1.54;margin:0 0 21px}
+.pg-storyMenu .entry-left .story-select{display:flex;gap:10px;margin:17px 0 10px;padding:0;border:none;background:none;box-shadow:none}
+.pg-storyMenu .story-select button{background:#fffaec;box-shadow:0 3px #d3b99a;border:2px solid #d1af8c;color:#69503d;padding:10px 9px 7px;display:flex;flex-direction:column;align-items:center;justify-content:center;height:92px;gap:4px;flex:1;min-width:0;border-radius:6px 15px 5px 9px}
+.pg-storyMenu .story-select button.chosen{border-color:#76413d;color:#512635;background:#ffdc93;box-shadow:0 4px #875144,inset 0 2px #fff1c3}
+.pg-storyMenu .story-select .stage-preview{width:100%;height:39px;max-width:145px}
+.pg-storyMenu .story-select button>span{font-size:20px;line-height:1.32;font-weight:640;letter-spacing:2px}
+#app:not(.reduced) .pg-storyMenu .story-select button:hover .stage-preview{animation:liftPaper .32s ease}
+.pg-storyMenu .filmSample{margin:15px 0 23px;display:flex;align-items:center;gap:13px;color:#604130;min-height:67px;border-block:1.5px dashed #b59678;padding:10px 0}
+.filmSample span{flex:1;min-width:0;font-size:18px;line-height:1.5;text-align:left;text-wrap:pretty}
+.pg-storyMenu .ticketEdge{display:flex;gap:7px;align-items:center;justify-content:center;line-height:1.3;padding:6px 12px 7px;color:#553844;background:#efe1c1;border-radius:3px 8px;border:1.4px solid #c4986e;font-size:18.5px;font-variant-numeric:tabular-nums}
+.ticketEdge i{color:#a6432d;border:1.6px solid currentColor;rotate:6deg;font-size:15px;font-style:normal;letter-spacing:1px;border-radius:3px;padding:1px 3px;font-weight:700}
+.ticketEdge del{opacity:.82;font-size:16px}
+.pg-echo .pitch-rule{font:650 24px/1.38 var(--font);letter-spacing:.2px;white-space:nowrap;text-align:center}
+.pg-street .dialogue .speaker-name{white-space:nowrap;font-size:27px;line-height:1.35;text-align:center;letter-spacing:2px;justify-content:center;padding:0 27px}
+.pg-street .dialogue p{font-size:25px;line-height:1.64;margin-block:15px 23px}
+
+/* Hover should never move the pointer target. Animate the illustration or the highlight. */
+#app :is(.game-card,.bonus-game,.level-tile,.flower-pot,.five-bud,.supply-bud,.field-tool,.partner,.place,.sorted-print,.gift-choice,.pill):enabled:hover:not(:active),
+#app .levels-row .level-tile:enabled:is(:hover,.inPlay),
+#app .pg-echo .pad:enabled:hover:not(:active){transform:none!important;translate:none!important}
+#app .levels-row .level-tile:enabled:hover{border-color:#a65935;box-shadow:inset 0 0 0 2px #d4945e,0 3px 0 #e1bc8a}
+#app .levels-row .level-tile:focus-visible{outline:3px solid #48649a;outline-offset:2px}
+#app :is(.five-bud,.supply-bud,.gift-choice,.flower-pot,.field-tool,.place,.partner):enabled:hover{filter:brightness(1.075) drop-shadow(0 1px 6px #ffe6a0b8)}
+#app .pg-echo .landing .pad:enabled:hover{transform:translateY(-7px)!important}
+#app .pg-echo .pad:enabled:hover .stone{filter:brightness(1.09)}
+#app .pg-album .memory-tile:enabled:hover{box-shadow:0 0 0 3px #ecc889,0 4px 14px #27181842}
+#app .level-tile .stage-preview *,#app .portrait-holder>*{pointer-events:none}

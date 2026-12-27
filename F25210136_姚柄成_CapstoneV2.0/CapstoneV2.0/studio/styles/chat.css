@@ -1,0 +1,38 @@
+.dialogue main{display:grid;grid-template-columns:minmax(0,1fr) 364px;}
+.thread{position:relative;display:flex;flex-direction:column;min-height:0;padding:0 38px 29px;background:#f6f8f7}
+.threadtitle{height:75px;border-bottom:var(--line);background:#ffffff;margin:0 -38px;padding:0 39px;gap:12px;flex:none}
+.threadtitle h2{font-size:19px}
+.threadtitle small,.coachName small{color:#5c6f6a;font-size:14px}
+.face{display:inline-block;object-fit:cover;border-radius:50%;width:44px;height:44px;border:1px solid #6939140b}
+.threadtitle .face{height:40px;width:40px}.threadtitle .line{font-size:15px}
+.threadtitle .vsep{margin:0 5px}
+.chatbody{display:flex;flex-direction:column;padding-top:37px;gap:30px;flex:1}
+.utter{display:flex;gap:13px;align-items:flex-start}
+.utter small{display:block;font-size:14px;color:var(--dim);margin:0 0 7px}
+.utter .bubble{display:flex;align-items:center;max-width:570px;width:fit-content;border-radius:2px 16px 16px 16px;background:#fff;color:#162c29;font-size:20px;letter-spacing:.35px;padding:14px 20px;box-shadow:0 1px 2px #183f2e0c;border:1px solid #e1e7e4}
+.utter.me{flex-direction:row-reverse;text-align:right}
+.utter .av{height:43px;width:43px}
+.utter.me .bubble{border-radius:16px 2px 16px 16px;background:#d7eee2;border-color:#c7e5d5;color:#123d32}
+.composer{display:flex;flex-direction:column;justify-content:space-between;background:#ebefee;border:1.5px solid #659a88;border-radius:15px;padding:17px 17px 14px 22px;box-shadow:0 0 0 3px #2279610b;min-height:145px}
+.draft{font-size:20px;letter-spacing:.25px}
+.caret{display:inline-block;vertical-align:-5px;width:2px;height:24px;background:var(--green)}
+.composer .line{font-size:15px;color:#415654}.composer .btn{padding:0 19px;height:42px;font-size:16px;gap:11px}.composer .vsep{background:#cdd8d4}
+.sendkey{color:#6c807a;margin-right:15px}
+.lessonContext{background:white;border-left:var(--line);padding:32px 28px;display:flex;flex-direction:column;align-items:stretch}
+.lessonContext h3{font-size:19px;line-height:1.7;margin-bottom:21px}
+.film{width:100%;height:153px;border-radius:10px;overflow:hidden}
+.film .art{object-position:50% 55%}
+.lessonContext h2{font-size:24px;line-height:1.45;margin:21px 0 9px}
+.lessonContext p{color:#485954;font-size:16.5px;line-height:1.85}
+.tasks{display:flex;flex-direction:column;gap:15px;padding:23px 0 27px;border-bottom:var(--line)}
+.taskLine{display:flex;gap:11px;align-items:center;font-size:16px}
+.taskLine svg{color:#93a69e}
+.taskLine.tick svg{color:var(--green);fill:#e3f3ec}.taskLine.tick{color:var(--green)}
+.coachbox{margin-top:27px}
+.coachName{display:flex;gap:10px;align-items:center}
+.coachName strong{font-size:17px}.coachName .an{width:40px;height:40px}
+.coachbox p{color:var(--text);margin-top:13px}
+.pattern{margin-top:14px;background:var(--hint);padding:14px 17px;border-radius:8px;color:#593f22;font-weight:530;font-size:18px}.pattern span{display:inline-block;border-bottom:1px solid #986631;margin:0 4px}
+.hl{color:var(--green);font-weight:600}.lessonContext>.line{align-self:flex-start;font-size:15px}
+.completed{height:85px;border-top:var(--line);padding-top:23px;gap:14px}.completed span{display:flex;color:var(--green);font-size:18px;font-weight:590;align-items:center;gap:10px}
+.thread:has(.completed) .chatbody{gap:20px;padding-top:27px}.thread:has(.completed) .bubble{padding:12px 18px}

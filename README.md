@@ -10,6 +10,8 @@
 
 ## 期末交付物
 
+**[F25210136_姚柄成_CapstoneV2.0](F25210136_姚柄成_CapstoneV2.0/)**　独立目录内有完整的六件材料。解压后双击 [index.html](index.html) 可离线运行《知言》。[独立核对说明](F25210136_姚柄成_CapstoneV2.0/README.md)
+
 课程标签为 `v2.0`，对应《知言》客户端 `2.2.1`。本页前半部分是期末提交，后半部分保留各周作品。[版本发布页](https://github.com/ESMPuuume/ai-portfolio/releases/tag/v2.0) · [六项文件清单](SUBMISSION.json) · [收官预习与验证记录](week16_收官/验收记录.md)
 
 | 交付物 | 入口 | 复核内容 |

@@ -1,0 +1,247 @@
+.voiceRoom main{background:var(--paper);min-height:0;min-width:0;overflow:auto}
+.phDesk{--pitch:clamp(19px,2.4vw,33px);--sp:clamp(15px,1.6vw,26px);width:min(1120px,94%);margin:0 auto;padding:clamp(14px,2.6vh,26px) 0 30px}
+.phDesk h1,.phDesk h2,.phDesk h3{line-height:1.46;color:var(--ink);font-weight:680}
+.phDesk h1{font-size:clamp(23px,2.15vw,32px)}
+.phDesk h2{font-size:clamp(18px,1.75vw,26px)}
+.phDesk .line{gap:7px}
+.phDesk p,.phDesk small{color:var(--dim);line-height:1.6}
+.phDesk .line,.phDesk .btn,.phDesk button{line-height:1.4}
+.phDesk svg,.phMenu svg{flex:none;vertical-align:middle}
+.phTabs{display:flex;align-items:center;gap:clamp(12px,2.5vw,38px);min-height:44px;border-bottom:var(--line);margin-bottom:clamp(14px,2.7vh,28px)}
+.phTabs>button:not(.roomSound){font-weight:590;color:var(--dim);font-size:18px;padding:10px 3px 15px;position:relative;white-space:nowrap}
+.phTabs>button.now,.phTabs>button:hover{color:var(--prime)}
+.phTabs>button.now:after{content:'';position:absolute;inset:auto 2px -1px;height:3px;background:var(--prime);border-radius:3px}
+.phTabs .roomSound{background:var(--card);border:var(--line);color:var(--text);padding:6px 12px;border-radius:20px;font-size:14px}
+.phTabs .roomSound:hover{background:var(--tint)}
+.phLessonTitle,.phLessonFooter{gap:14px;margin-block:16px}
+.phLessonTitle .line,.phLessonFooter .line{min-height:32px}
+.phLessonCard{overflow:hidden;display:grid;grid-template-columns:minmax(205px,39%) minmax(0,1fr);min-height:clamp(357px,54vh,510px);border-radius:20px}
+.phIllustration{position:relative;isolation:isolate;overflow:hidden;background:var(--tint)}
+.phIllustration img.art{position:absolute;inset:0;object-fit:cover;width:100%;height:100%;object-position:center}
+.phIllustration .phGuide{position:absolute;right:16px;bottom:14px;border:3px solid #fffaf5;background:#fff0ca;border-radius:100px;box-shadow:1px 4px 14px #27132925;overflow:hidden;padding:3px}
+.phGuide .an{display:block;width:77px;height:77px}
+.phScript,.phRole,.contextBody{display:flex;flex-direction:column;min-width:0;justify-content:center;padding:var(--pitch) clamp(20px,3.1vw,49px);gap:18px}
+.phScript>div:first-child{flex:1;display:flex;flex-direction:column;justify-content:center;gap:22px}
+.phSay{gap:22px;align-items:center}
+.phSay article{min-width:0}
+.phSay small{color:var(--prime);font-weight:510;font-size:clamp(16px,1.35vw,21px)}
+.phSay h2{font-size:clamp(22px,2.23vw,35px);letter-spacing:1.2px;text-wrap:pretty}
+.phSay p,.lessonPlay p,.teacherAsk p{font-size:15px}
+.phDesk .soundDisc{width:52px;height:52px;flex:none;color:var(--prime);border-radius:50%;background:var(--tint);border:1px solid var(--hair2);justify-content:center;padding:0}
+.phDesk .soundDisc:hover,.phDesk .soundDisc.voiceOn,.phDesk .voiceOn.phWord{background:var(--prime);color:var(--buttonText)}
+.phDesk .voiceOn>.i,.phWriting .voiceOn>.i{animation:audBounce .48s ease alternate infinite}
+.phChips,.phDesk footer,.phReason,.phReplyOut,.phRetry{gap:12px;flex-wrap:wrap}
+.phChips{margin-top:auto}
+.phChips .phWord,.hearKey{flex:none;font-size:17px;font-weight:540;min-height:39px;line-height:1.4;gap:7px;border-radius:11px;background:var(--input);border:var(--line);color:var(--ink);padding:7px 13px}
+.phDesk footer{border-top:var(--line);padding-top:var(--sp)}
+.phDesk .btn{min-height:43px}
+.phMenu{display:grid;gap:6px}
+.phMenu .lessonLine{gap:17px;padding:8px 12px;border-radius:12px;color:var(--ink)}
+.phMenu .lessonLine img{width:74px;height:47px;object-fit:cover;border-radius:9px}
+.phMenu .lessonLine:hover{background:var(--tint)}
+.phLessonCard.inExercise{grid-template-columns:32% minmax(0,1fr)}
+.lessonPlay,.phRole .teacherAsk{gap:16px;flex-wrap:wrap;background:var(--input);border-radius:13px;padding:18px;border:var(--line)}
+.phReason{min-height:50px}
+.phReason p{flex:1;min-width:152px;color:var(--text)}
+.phReason .an,.phRole .teacherAsk .an{width:54px;height:54px}
+.lessonPlay article,.teacherAsk article{flex:1;min-width:156px}
+.phContextOpts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(120px,100%),1fr));gap:12px}
+.phContextOpts .trialButton{height:auto;min-height:58px;font-size:17px;padding:12px;gap:10px;text-align:left;text-wrap:balance}
+.phContextOpts .trialButton em{flex-shrink:0}
+.phDesk .trialButton:disabled{opacity:1}
+.phCompose{flex:1}
+.phCompose label{font-size:15px;color:var(--dim);font-weight:600;display:block;margin:0 0 10px}
+.phDraft,.phWriting input{box-sizing:border-box;background:var(--input);color:var(--ink);border:1px solid var(--hair2);outline:0;font:500 20px/1.6 var(--ui);border-radius:12px;padding:12px 16px;width:100%;resize:vertical}
+.phCompose textarea:focus,.phSearch:focus-within,.phWriting input:focus{border-color:var(--prime);box-shadow:0 0 0 3px var(--tint)}
+.phReplyOut{display:flex;align-items:center;background:var(--tint);padding:14px;border-radius:15px;color:var(--prime)}
+.phReplyOut p{flex-basis:100%}.phReplyOut span{font-size:14px}.phReplyOut b{font-size:20px}
+.phChartHead{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:17px}
+.phSearch{background:var(--card);border:1px solid var(--hair2);border-radius:12px;display:flex;align-items:center;gap:8px;padding:4px 6px 4px 14px;min-width:245px;flex:1;color:var(--dim)}
+.phSearch input{border:none;background:none;outline:0;flex:1;min-width:60px;color:var(--ink);font:500 16px/1.6 var(--ui)}
+.phSearch button:last-child{color:var(--prime);background:var(--tint);padding:7px 12px;border-radius:8px;font-weight:620;font-size:15px}
+.phSearch .closeSearch{color:var(--dim)}
+.phCat{display:flex;border-radius:13px;background:var(--tint);gap:4px;padding:4px;flex-wrap:wrap}
+.phCat button{padding:8px 14px;font-size:15px;color:var(--dim);border-radius:10px}
+.phCat button.selected{background:var(--card);color:var(--prime);box-shadow:0 2px 5px #17294116;font-weight:650}
+.phChartContent{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(308px,1fr);align-items:start;gap:18px}
+.phGroup,.phViewer{padding:var(--sp);border:var(--line);background:var(--card);border-radius:18px;min-width:0}
+.phGroup h2{margin-bottom:18px;font-size:20px}
+.readingGrid{display:flex;flex-direction:column;gap:9px}
+.soundFamily{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px}
+.group-i .soundFamily,.group-w .soundFamily{grid-template-columns:repeat(4,minmax(0,1fr))}
+.group-t .soundFamily{grid-template-columns:repeat(3,minmax(0,1fr))}
+.soundFamily+.soundFamily{padding-top:2px}
+button.phonicKey{height:clamp(40px,6.6vh,60px);font:610 clamp(19px,1.6vw,24px)/1.4 var(--ui);background:var(--input);border:1px solid var(--hair);border-radius:11px;color:var(--text);position:relative;box-shadow:0 2px var(--hair)}
+.group-f button.phonicKey{font-size:clamp(15px,1.33vw,20px);height:clamp(37px,5.25vh,55px)}
+button.phonicKey.toneKey{font-size:17px}
+.phonicKey>i{position:absolute;width:6px;height:6px;background:var(--teal);border-radius:50%;right:6px;top:6px}
+button.phonicKey.current,.phAlternates .current{border-color:var(--prime);background:var(--tint);color:var(--prime)}
+button.phonicKey:hover,.phAlternates button:hover,.phPairLink:hover,.soundPartner:hover,.phWord:hover,.hearKey:hover{color:var(--prime);background:var(--tint);border-color:var(--hair2)}
+.phViewer{min-height:338px;display:flex;flex-direction:column;justify-content:center}
+.previewVoice,.phNone,.phWriting{display:flex;align-items:center;gap:12px;flex-direction:column;text-align:center}
+.previewVoice .an,.phNone .an{width:118px;height:118px}
+.previewVoice .phPreview{width:178px;height:130px;border-radius:14px}
+.previewVoice h3{font-weight:480;font-size:15px;color:var(--dim)}
+.previewVoice button{color:var(--prime);font-size:25px;gap:10px;line-height:1.5}
+.vocalLabel b{font-size:23px;color:var(--text)}
+.phFocus{display:flex;align-items:center;gap:17px;justify-content:center;min-height:130px;padding:16px 0}
+.phFocus>div{display:flex;flex-direction:column;align-items:center;text-align:center;gap:4px}
+.phFocus .phHill,.phNum{height:95px;width:95px;border-radius:13px}
+.phNum,.phNumber{display:grid;place-items:center;font-size:64px;color:var(--warm);background:var(--hint);font-weight:680}
+.phFocus strong{font-size:29px;color:var(--prime);line-height:1.42}
+.phFocus b{font:680 40px/1.45 var(--paperfont)}
+.shownPron>p{text-align:center;font-size:16px;line-height:1.55;margin-bottom:10px}
+.phAlternates{display:flex;flex-wrap:wrap;gap:7px;padding-top:4px}
+.phAlternates button,.soundPartner{border:var(--line);padding:6px 12px;min-height:36px;gap:6px;border-radius:11px;color:var(--ink);background:var(--input);font-weight:500;font-size:16px;line-height:1.45}
+.phCompare{margin-top:16px;border-top:var(--line);padding-top:14px;display:flex;align-items:center;flex-wrap:wrap;gap:7px}
+.phCompare h3{flex-basis:100%;font-size:16px;font-weight:580;color:var(--dim)}
+.phAction{margin-top:16px}
+.phWriting strong{font:650 58px/1.3 var(--paperfont)}
+.phWriting .row{gap:10px;width:100%;margin-top:14px}
+.phWriting input{min-width:0;font-size:17px}
+.phWriting .btn{flex-shrink:0}
+.phWriting p{line-height:1.55;font-size:17px;color:var(--warm)}
+.phWriting p.correct{color:var(--teal)}
+.phAllPairs{display:grid;grid-template-columns:1.2fr 1fr;gap:18px}
+.phAllPairs section,.phRecent{background:var(--card);border-radius:17px;border:var(--line);padding:var(--sp)}
+.phAllPairs section>div{display:grid;gap:9px;grid-template-columns:repeat(auto-fit,minmax(min(144px,100%),1fr))}
+.phAllPairs h2{font-size:20px;margin:0 0 16px}
+.phPairLink,.recentPair{border-radius:11px;background:var(--input);padding:14px;font-size:19px;gap:7px;color:var(--text);font-weight:570;border:var(--line)}
+.phRecent{display:flex;align-items:center;gap:16px;grid-column:1/-1;padding-block:12px}
+.phRecent h2{margin:0}
+.phRecent .recentPair{color:var(--prime);background:var(--tint);padding:9px 18px}
+.phDesk .soundTitle{margin:0 0 17px;gap:16px;flex-wrap:wrap}
+.pairContent{padding:var(--pitch)}
+.compareCards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.phClip{display:flex;gap:16px;position:relative;background:var(--input);border:var(--line);color:var(--ink);border-radius:18px;padding:22px;flex-direction:column;overflow:hidden}
+.phClip:hover,.phClip.voiceOn{background:var(--tint);border-color:var(--prime)}
+.phClip>.i{position:absolute;right:18px;top:18px;color:var(--prime)}
+.phClip>.phObject,.phClip>.phNumber,.phClip>.phHan{border-radius:17px;display:grid;place-items:center;height:clamp(98px,17.5vh,177px);aspect-ratio:1.25;width:auto;object-fit:cover}
+.phClip .phHan{font:630 70px/1.5 var(--paperfont)}
+.phClip b{font-size:33px;line-height:1.24;color:var(--prime)}
+.phClip>span:not(.phNumber,.phHan){font-size:23px;line-height:1.3}
+.phClip:has(.phHan)>span:not(.phHan){display:none}
+.phCross{margin-top:18px}
+.phDesk .pairContent .twoSpeech{min-height:clamp(236px,42vh,390px)}
+.phDesk .pairContent footer{margin-top:20px}
+.phDesk .soundStudio{height:auto;min-height:0;max-width:none;width:auto;margin:0;padding:0}
+.phDesk .blindEar{min-height:clamp(390px,58vh,555px);gap:13px;padding:var(--pitch)}
+.phDesk .listenCenter{min-height:112px}
+.phDesk .trialButton .phObject,.phDesk .trialButton .phNumber{width:95px;height:63px;border-radius:9px;font-size:33px;object-fit:cover;display:grid;place-items:center}
+.phDesk .trialButton:has(.phObject,.phNumber){height:auto;min-height:75px}
+.phDesk .phRetry{font-size:15px}
+.phFootNote{font-size:16px;text-align:center;margin-top:14px}
+@media(max-height:780px),(max-width:1050px){
+.phDesk{--pitch:18px;--sp:15px;padding-top:12px;width:94%}
+.phDesk .phTabs{margin-bottom:12px;min-height:40px}
+.phTabs>button:not(.roomSound){padding:6px 2px 12px}
+.phDesk .phLessonTitle,.phLessonFooter{margin:11px 0}
+.phScript,.phRole,.contextBody{padding:21px 24px;gap:13px}
+.phSay{gap:14px}.phSay h2{font-size:23px}.phSay small{font-size:17px}
+.phScript>div:first-child{gap:14px}
+.phDesk .phTitle{gap:8px}.phCat button{padding:8px 11px}
+.phDesk .phChartHead{margin-bottom:12px}.phGroup h2{margin-bottom:12px}
+.readingGrid{gap:6px}.phFocus{min-height:100px;padding:6px 0}
+.phCompare{margin-top:12px;padding-top:10px}
+.phDesk .phDesk .line{font-size:15px}.phDesk .soundTitle{gap:9px;margin-bottom:12px}
+.phDesk .soundStudio .zyTitle{margin-bottom:12px}
+.phDesk .blindEar{gap:8px;min-height:0}
+.phDesk .blindEar footer{padding-top:10px}
+.phDesk .blindEar .playEar{width:82px;height:82px;font-size:15px}
+.phDesk .playEar .i{width:29px;height:29px}
+.phDesk .phAllPairs{gap:12px}.phAllPairs h2{margin-bottom:10px}
+.phDesk .phClip{padding:16px;gap:12px}
+.phDesk .phPairLink{padding:11px;font-size:17px}
+.phFocus .phHill,.phNum{width:76px;height:76px}
+}
+@media(max-width:1050px){
+.phCat button{padding:7px 10px;font-size:14px}
+.phChartContent{gap:12px;grid-template-columns:1fr 1fr}
+.group-f .soundFamily{grid-template-columns:repeat(5,minmax(0,1fr))}
+.group-f .group0{grid-template-columns:repeat(6,minmax(0,1fr))}
+.phLessonCard,.phLessonCard.inExercise{grid-template-columns:30% minmax(0,1fr)}
+.phDesk .phContextOpts{grid-template-columns:1fr}.phDesk .phContextOpts button{min-height:43px;padding:7px 12px}
+}
+@media(max-width:830px){.phChartContent,.phAllPairs{grid-template-columns:1fr}.phLessonCard,.phLessonCard.inExercise{grid-template-columns:1fr}.phLessonCard .phIllustration{height:137px}.phTabs{gap:12px}.phTabs>button:not(.roomSound){font-size:16px}}
+
+.recommendWhy{margin:10px 0}.recommendWhy summary{cursor:pointer;padding:6px 0;color:var(--green);font-weight:650}
+.phAssistant{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;gap:14px;background:radial-gradient(ellipse at 50% 48%,color-mix(in srgb,var(--tint),#fff 28%),var(--tint) 70%)}
+.phAssistant .an{width:min(16vw,20vh,200px);height:min(16vw,20vh,200px);display:block;transform:rotate(-4deg)}
+.phAssistant>svg{background:var(--paper);border-radius:50%;padding:8px;box-sizing:content-box}
+.hzContext .hearKey{margin:8px auto 0}.hzExplain.row:has(>div:only-child:empty){visibility:hidden}
+@media(max-width:830px){.phAssistant .an{width:88px;height:88px}.phAssistant{display:flex;align-items:center;justify-content:center}}
+
+.answerPinyin{display:block;font-size:.79em;line-height:1.45;color:var(--prime);font-weight:520;margin:0 0 2px}
+.opt.selected .answerPinyin,.trialButton.pass .answerPinyin,.trialButton.miss .answerPinyin{color:inherit}
+
+@media(min-width:730px) and (max-width:930px) {
+ .phDesk .phChartContent{grid-template-columns:minmax(0,.95fr) minmax(284px,1fr);gap:10px}
+ .phDesk .phAllPairs{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .phDesk .phLessonCard,.phDesk .phLessonCard.inExercise{grid-template-columns:28% minmax(0,1fr)}
+ .phDesk .phLessonCard .phIllustration{height:auto}
+ .phDesk .phSay h2{font-size:22px;letter-spacing:0}
+ .phDesk .phScript,.phDesk .contextBody,.phDesk .phRole{padding:16px 20px}
+ .phDesk .phChartHead{gap:7px}
+ .phDesk .phFocus .phHill,.phDesk .phNum{width:60px;height:60px}
+}
+@media(max-height:620px),(max-width:930px) {
+ .phDesk .phGroup,.phDesk .phViewer{padding:12px}
+ .phDesk .phGroup h2{margin:0 0 7px;font-size:18px}
+ .phDesk .readingGrid{gap:6px}
+ .phDesk .soundFamily{gap:5px}
+ .phDesk button.phonicKey{min-height:35px;line-height:1.35;height:auto;padding:4px;font-size:16px}
+ .phDesk .phFocus{min-height:78px;gap:10px;padding:0}
+ .phDesk .phFocus strong{font-size:24px}
+ .phDesk .phFocus b{font-size:33px}
+ .phDesk .phCompare{margin-top:9px;padding-top:7px;gap:5px}
+ .phDesk .phAlternates{gap:6px}
+ .phDesk .phAlternates button,.phDesk .soundPartner{padding:4px 9px;font-size:15px;min-height:32px}
+ .phDesk .phAction{margin-top:9px}
+ .phDesk .phLessonCard{min-height:302px}
+ .phDesk .phContextOpts{grid-template-columns:repeat(auto-fit,minmax(126px,1fr));gap:8px}
+ .phDesk .phContextOpts .trialButton{padding:8px;gap:5px;justify-content:flex-start}
+ .phDesk .phContextOpts button:has(span){align-items:center}
+ .phDesk .phContextOpts button{line-height:1.48;font-size:17px;text-wrap:balance}
+ .phDesk .phRole,.phDesk .contextBody{gap:12px}
+ .phDesk .phReason{padding:9px 12px}
+ .phDesk .phReason p{min-width:140px}
+ .phDesk .phReason .an{width:46px;height:46px}
+ .phDesk .lessonPlay{padding:9px 13px}
+ .phDesk .phChips{margin-block:4px}
+}
+
+.pairsAgain{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px;margin:30px 0 18px}
+.playRecall{padding:20px 14px;display:flex;align-items:center;justify-content:center;gap:13px;background:var(--tint);border-radius:16px;position:relative;color:var(--prime);font-size:22px}
+.playRecall.done svg:last-child{position:absolute;right:14px}
+.playRecall.voiceOn{box-shadow:0 0 0 2px var(--prime) inset}
+
+/* A small preview stays aligned. The complete chart opens separately by tone. */
+.phDesk .vocalLabel{gap:7px;flex-wrap:wrap}
+.phDesk .vocalLabel>b{max-width:100%;overflow-wrap:anywhere}
+.phDesk .phBankOpen{padding:7px 8px;gap:4px;font-size:15px}
+.phDesk .phAlternates.twoRows{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:minmax(37px,auto);align-items:stretch}
+.phDesk .phAlternates.twoRows button{padding:5px 2px;white-space:nowrap;font-size:16px;justify-content:center}
+.phDesk .phAlternates button{text-align:center;max-width:100%;overflow-wrap:anywhere}
+.toneTable{--tg:10px;display:flex;flex-direction:column;gap:var(--tg);padding:0 5px 5px 1px;--rh:48px;min-height:calc(45px + var(--nt)*(var(--rh) + var(--tg)))}
+.toneRow{display:grid;gap:var(--tg);grid-template-columns:repeat(4,minmax(0,1fr));flex:none}
+.toneHead{color:var(--dim);background:var(--card);text-align:center;font-size:16px;padding:9px 0;border-bottom:var(--line)}
+.toneRow button,.phEmpty{display:flex;width:100%;align-items:center;justify-content:center;min-height:48px;line-height:1.45;padding:6px 4px;font-size:17px;gap:10px;border-radius:11px}
+.toneRow button{background:var(--input);color:var(--ink);border:var(--line);flex-wrap:wrap;row-gap:0}
+.toneRow button strong{font-weight:600}
+.toneRow button span{color:var(--dim)}
+.toneRow button.current,.toneRow button:hover{background:var(--tint);border-color:var(--prime);color:var(--prime)}
+.phEmpty{color:var(--dim);opacity:.44}
+@media(max-width:1050px),(max-height:610px){
+ .phDesk .phAlternates.twoRows button{font-size:15px}
+ .phDesk .phAlternates.twoRows{grid-auto-rows:minmax(34px,auto)}
+ .toneTable{--tg:6px;--rh:40px}
+ .toneRow button{font-size:16px;min-height:40px;column-gap:6px}
+ .phDesk .phBankOpen{padding:5px;font-size:14px}
+}
+
+.phTonePages{justify-content:center;gap:18px;padding:8px 0 0;border-top:var(--line)}
+.phTonePages span{font-variant-numeric:tabular-nums;font-size:15px;min-width:50px;text-align:center}
+.phTonePages button{padding:7px 12px}
+.phTonePages button:not(:disabled){color:var(--prime);background:var(--tint)}
+.phTonePages button:disabled{opacity:.4}
+@media(max-height:650px){#panel.phShortDialog{max-height:94vh;padding-bottom:14px}#panel.phShortDialog .modalTop{padding-top:12px;padding-bottom:10px}#panel.phShortDialog .modalBody{padding-top:6px}}

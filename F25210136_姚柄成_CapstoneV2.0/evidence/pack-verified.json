@@ -1,0 +1,15 @@
+{
+  "application": "知言 · 中文自习室",
+  "version": "2.2.1",
+  "arch": "x64",
+  "scope": "per-user",
+  "sourceFiles": 64,
+  "sha256MatchAfterUnpackingMSI": 64,
+  "shortcuts": 1,
+  "shortcutTargetInInstaller": "[StudyFolder]知言.exe",
+  "customActions": 0,
+  "sha256MatchInZip": 64,
+  "systemInstallationPerformed": false,
+  "msiSHA256": "73c897460e4e371d59672c4bca0ad588cfd6b8c483a933e1974ecb76c1e7e0a1",
+  "zipSHA256": "683132aed8c634a42b76be7c3cae672a40300b83f9da47b86996cd52d3921764"
+}

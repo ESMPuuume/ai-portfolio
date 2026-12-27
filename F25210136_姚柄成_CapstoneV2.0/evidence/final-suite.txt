@@ -1,0 +1,153 @@
+> zhiyan-self-study-room@2.2.1 test:ui
+> node qa/check.cjs
+
+PASS Mandarin reading, second/last occurrence, contextual 还 and 得, ambiguity and missing index.
+PASS Negative dates, activity versus promise, consultation, empathy, detail and lossless revision view.
+PASS Chart direction, percentage, percentage points and undefined zero-base relative change.
+PASS 76 unique transfer prompts across 22 skills, 20 original HSK-format items, 7 practice bands. Checks for answer keys and references, not official alignment or learning outcomes.
+PASS First answer, guided, correction, repeat, delayed recall and reset after a new miss. Full, reduced and v2.0-compatible profiles. Broken, oversized or invalid records rejected.
+PASS: 12 affirmative/negative, rescheduling, returning a book, renewal and food-order checks.
+PASS {"bank":1074,"phrases":61,"base":400,"items":85,"comparisons":3252,"noMatch":22} Every sample and pitch trace matches the file. Each comparison changes one component. Directed comparisons, not independent questions.
+1366 768 chart 85 pages 153 sounds 1074 overflow 0 []
+780 492 chart 85 pages 216 sounds 1074 overflow 0 []
+1092 573 chart 12 pages 38 sounds 446 overflow 0 []
+1080 660 chart 12 pages 38 sounds 446 overflow 0 []
+1520 880 chart 12 pages 27 sounds 446 overflow 0 []
+No unexpected HTTP requests or JS errors.
+frame 知言
+纪念册
+晴川街游戏室
+回声小径
+街角花店
+第七张合照
+English help
+制作与授权
+save undefined [ 'shop' ]
+No unexpected HTTP requests or JS errors.
+No unexpected HTTP requests or JS errors.
+Own text retained, two senses, revision, role play, essay and archive roundtrip passed.
+flower 已记录 · 谁比谁多
+event {
+  k: 'direction',
+  q: 'game.counter.0.0',
+  src: '五枝花',
+  text: '一共五枝。红花比白花多一枝。',
+  a: '两枝红花、三枝白花',
+  at: 1798367761755,
+  out: 'miss',
+  kind: 'game',
+  why: '这两种花，哪种该多一点？',
+  hint: false
+}
+No unexpected HTTP requests or JS errors.
+PASS: independent & guided attempts, context transfer, counter -> points, game archive round trip, remove/clear/undo, compact privacy.
+No unexpected HTTP requests or JS errors.
+PASS: muted at boot, explicit session permission, no answer before playback, hidden injected test playback volume zero, no real microphone. 1 marked ear answer.
+PASS: 85 chart entries, 7 lessons / 14 blind listening questions / 8 written replies; 4 known errors and corrections; mistyped text cleared, name excluded, missed recording retried with both clips required. Device sound disabled.
+No unexpected HTTP requests or JS errors.
+No unexpected HTTP requests or JS errors.
+PASS all four HSK sets: incomplete, duplicate, resume, timer, 3/5, 5/5, 4/5, paper-only no grade, repeat evidence, archive import.
+PASS: same prompt, different wrong characters. Corrected answers retain identity. No hearing score from typing.
+No unexpected HTTP requests or JS errors.
+0 图解词典
+花
+1 图解词典
+还书
+2 还书时间
+答复同学
+3 那杯热豆浆
+安慰失意的朋友
+4 故乡的小事
+从王维的诗写起
+明天的会议提前半小时。 句中查词 加入生词本 míng tiān 明天 de 的 huì yì 会议 tí qián 提前 bàn xiǎo shí 半小时   。 提前 tí qián HSK 4 · p. 123 词性 动词 词义
+银行 词语解释 加入生词本 银行 yín háng 词性 名词 词义 可以存钱、取钱、转账的机构。 英文 bank 搭配 去银行 银行卡 银行账户 例句 今天下午我去银行取钱。 造句 CC-CEDICT · MDBG
+我得跑得快一点。 句中查词 加入生词本 wǒ 我 děi 得 pǎo 跑 de 得 kuài 快 yì diǎn 一点   。 de 助词 dé 动词 děi 能愿动词 得 děi HSK 3 · p. 94 词性 能愿动词 字
+得 词语解释 加入生词本 de 助词 dé 动词 děi 能愿动词 得 de HSK 2 · p. 88 词性 助词 字义 放在动词后，接着说动作做得怎么样。 英文 links a verb to its comp
+航天员 词语解释 加入生词本 航天员 háng tiān yuán 自动注音 造句 CC-CEDICT · MDBG 航天員 háng tiān yuán astronaut
+图书馆 词语解释 加入生词本 图书馆 tú shū guǎn HSK 3 · p. 101 词性 名词 词义 可以看书、借书的地方。 英文 library 搭配 去图书馆 图书馆门口 学校图书馆 例句 我们在图书馆门口
+No unexpected HTTP requests or JS errors.
+1024 views 30 menu overflow 0 horizontal  past fold
+1280 views 30 menu overflow 0 horizontal  past fold
+1366 views 30 menu overflow 0 horizontal  past fold
+1440 views 30 menu overflow 0 horizontal  past fold
+1920 views 30 menu overflow 0 horizontal  past fold
+No unexpected HTTP requests or JS errors.
+PASS all 150 measured states at five viewport sizes.
+780 50 states 0 flags
+912 50 states 0 flags
+1024 50 states 0 flags
+1092 50 states 0 flags
+1280 50 states 0 flags
+1366 50 states 0 flags
+1536 50 states 0 flags
+1920 50 states 0 flags
+No unexpected HTTP requests or JS errors.
+No unexpected HTTP requests or JS errors.
+PASS: one active navigation item throughout, shared picture activity from HSK and Courses, dual-purpose poetry entry from reading/writing, back and forward, messages, chat and writing.
+PASS: legacy and new mistakes coexist. Delete one private draft and related feedback without losing work elsewhere. Remove + undo a recent record. Set tomorrow and restore today.
+No unexpected HTTP requests or JS errors.
+PASS echo miss + move + import, no false listening record. Revised flower order, difference, continued order and exact novice answers. Corrupted exports rejected, valid study progress retained.
+No unexpected HTTP requests or JS errors.
+screens 77 flags 0 []
+No unexpected HTTP requests or JS errors.
+PASS 658 frames across two dialogue changes, constant stage [ 20, 74.5, 497, 745.5 ] two-layer fades 78 frames
+No unexpected HTTP requests or JS errors.
+Story results borrow · miss · 我去找她拿吧。
+borrow · guided · 我给她带去吧。
+schedule · miss · 17:55 去南桥，17:15 见。
+schedule · guided · 17:40 去临江，17:30 见。
+sequence · practice · 小苗、雨伞、绣球花、橘猫、灯笼、蓝杯
+PASS actual integrated scene, loan, station, album sorting, gift, personal writing, camera, PNG download 2454950 bytes and restored album.
+No unexpected HTTP requests or JS errors.
+basic route: 还没 hái méi/not yet/截至现在，事情还没发生。/还书 huán shū/return the book/把借的书交回去。/中译英练习/我的试译
+reading method: 我已经报名了，周一就能去拿票吗？
+
+我
+
+只报名还不能确定能领票。抽中的人下周一来取票。
+
+原文第 4 句
+抽中的人下周一来取票。
+原文核对
+“抽签”是什么意思？
+PASS base package teaching, reader, game and export.
+No unexpected HTTP requests or JS errors.
+warning WARNING: `MarianTokenizer` is not yet supported by Hugging Face's "fast" tokenizers library. Therefore, you may experience slightly inaccurate results.
+OPUS-MT: I haven't returned my book yet.
+reading method: 我已经报名了，周一就能去拿票吗？
+
+我
+
+只报名还不能确定能领票。抽中的人下周一来取票。
+
+原文第 4 句
+抽中的人下周一来取票。
+本地语义检索 · 原文核对
+“抽签”是什么意思？
+PASS offline travel package teaching, reader, game and export.
+No unexpected HTTP requests or JS errors.
+Audio inventory 43 assets; syllables used in this sample 39 other keys jin1,qin2,shi2,si4
+Echo: 4000 single-solution steps + 1250 routes with reachable goal and required lamps.
+Shop 3 min swaps 1 - 1
+Shop 4 min swaps 2 - 2
+Shop 5 min swaps 2 - 2
+Shop 6 min swaps 3 - 3
+Shop 7 min swaps 2 - 2
+Shop 8 min swaps 5 - 5
+Shop 9 min swaps 3 - 4
+Shop: 226 swaps; revised orders checked 221
+Album: 720 permutations per difficulty, exactly one valid arrangement each. 450 opening shuffles. 36 timetable readings by wording and camera bounds checked.
+Walkable map: 49 ordered landmark pairs.
+PASS
+PASS five-stem orders, echo, shop, gamebook, album, 36 timetable cases
+Sound: 43 syllables and 1 music track decoded in muted Edge. No autoplay.
+Optional recording and discard: PASS (fake microphone only).
+Echo 9/9 text and 9/9 listening via DOM, optimal paths.
+Flower 9/9 including drag & drop, clarification, both delivery changes, reward, reload.
+PASS
+PASS close from dialogue, borrow/return pop-up, six unique photos & notes, year concealed, keyboard and swipe, pinned print, exact preservation of selection and progress.
+PASS letter, bag, camera, seventh photo with player crop, escaped writing, four viewport sizes, return to selected ending and reopened album.
+PASS story 0 { reverse: false, actual: false }
+PASS story 1 { reverse: true, actual: false }
+PASS story 2 { reverse: false, actual: false }
+PASS UI suite. Browser checks are separate from the optional Windows host test.

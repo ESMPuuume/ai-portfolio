@@ -1,0 +1,86 @@
+{
+  "course": "407P1122 人工智能在学习环境中的应用与实践",
+  "assignment": "期末考核 · Capstone v2.0 · 学科教学智能助手",
+  "title": "知言 · 中文自习室",
+  "track": "国际中文教育 · 课后自主陪练",
+  "tag": "v2.0",
+  "app_version": "2.2.1",
+  "repository": "https://github.com/ESMPuuume/ai-portfolio",
+  "release": "https://github.com/ESMPuuume/ai-portfolio/releases/tag/v2.0",
+  "entrypoint": "CapstoneV2.0/index.html",
+  "run": "解压本文件夹，在本机使用 Edge 或 Chrome 打开 CapstoneV2.0/index.html，选择日常中文并开始学习。基础版可离线运行。",
+  "deliverables": [
+    {
+      "id": 1,
+      "name": "Capstone v2.0 源码",
+      "path": "CapstoneV2.0/",
+      "build": "CapstoneV2.0/README.md"
+    },
+    {
+      "id": 2,
+      "name": "README",
+      "path": "README.md"
+    },
+    {
+      "id": 3,
+      "name": "演示视频",
+      "path": "演示视频/知言_国际中文陪练_CapstoneV2.0.mp4",
+      "url": "https://pan.quark.cn/s/7569b6555b37",
+      "subtitles": "演示视频/知言_国际中文陪练_CapstoneV2.0.srt",
+      "proof": "evidence/film.json"
+    },
+    {
+      "id": 4,
+      "name": "项目报告",
+      "path": "项目报告.md"
+    },
+    {
+      "id": 5,
+      "name": "路演材料",
+      "path": "路演稿.md",
+      "duration_seconds": [
+        90,
+        60,
+        30
+      ]
+    },
+    {
+      "id": 6,
+      "name": "开源贡献记录",
+      "path": "开源贡献记录.md"
+    }
+  ],
+  "features": [
+    {
+      "name": "语义检索、引文与有条件的检索增强生成",
+      "code": "CapstoneV2.0/studio/src/15-read.js",
+      "evidence": "evidence/07-article.png"
+    },
+    {
+      "name": "多模态拼音课",
+      "code": "CapstoneV2.0/studio/src/26b-lessons.js",
+      "evidence": "evidence/lay1024voice.png"
+    },
+    {
+      "name": "小安的形象与正误反馈",
+      "code": "CapstoneV2.0/studio/src/25-path.js",
+      "evidence": "evidence/04-result.png"
+    },
+    {
+      "name": "根据学习记录选择提示",
+      "code": "CapstoneV2.0/studio/src/25-path.js",
+      "evidence": "evidence/02-ai.png"
+    }
+  ],
+  "verification": "验收记录.md",
+  "checksums": "SHA256SUMS.txt",
+  "local_check": "python -X utf8 验证提交.py",
+  "student": {
+    "id": "F25210136",
+    "name": "姚柄成"
+  },
+  "source_commit": "0d0ef160f147a80e9fcaf853fac0314f804a1cff",
+  "launcher": "index.html",
+  "offline_checksums": "文件校验.sha256",
+  "offline_proof": "evidence/独立验收.json"
+}

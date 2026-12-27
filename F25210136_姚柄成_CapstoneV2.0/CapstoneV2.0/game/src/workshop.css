@@ -1,0 +1,196 @@
+/* Other locations in Qingchuan use the same tactile vocabulary on different objects. */
+.gamebar.crafted{padding:10px 28px 10px 19px;gap:12px;background:none}
+.gamebar.crafted .space{pointer-events:none}
+.gamebar.crafted .pill,.gamebar.crafted .round,.shop-count,.arc-progress,.gamebar.crafted .run-score,.home-config .round,.home-config .pill{
+ color:#fff9e8;background:#39372bed;border:1px solid #e7cca581;box-shadow:inset 0 0 0 3px #4f412d77,inset 0 0 0 4px #d7bb8645,0 4px 10px #39271042
+}
+.gamebar.crafted .pill,.arc-progress,.gamebar.crafted .run-score,.shop-count{border-radius:6px 14px 6px 14px;min-height:49px;white-space:nowrap}
+.gamebar.crafted .return-sign:has(+.arc-progress){width:293px}
+.gamebar.crafted .wood-photo{width:287px}.gamebar.crafted .wood-stop{width:244px}
+.gamebar.crafted .wood-photo strong,.gamebar.crafted .wood-stop strong,.gamebar.crafted .return-sign:has(+.arc-progress) strong{font-size:25px;letter-spacing:1px}
+.gamebar.crafted .wood-photo,.gamebar.crafted .wood-stop,.gamebar.crafted .return-sign:has(+.arc-progress){gap:5px}
+.gamebar.crafted .round:hover,.gamebar.crafted .pill:hover{background:#543f2c}
+.gamebar.crafted .shop-count{padding:13px 20px;min-width:185px;text-align:center;background:#523722ed}
+.arc-progress{padding:11px 19px;display:grid;place-items:center;font-size:18px}
+.gamebar.crafted .run-score{display:flex;align-items:center;padding:0 22px}
+.gamebar.crafted .run-score .ico,.gamebar.crafted .run-score b{color:#ffe5ba}
+.shop-chapter{display:flex;align-items:center;gap:14px;height:56px;color:#462c22;background:#fff3d8;border:1px solid #bc8050;border-radius:6px 14px 6px 14px;box-shadow:inset 0 0 0 4px #fff3d8,inset 0 0 0 5px #d5b486,0 5px 10px #7e482450;padding:0 24px 0 15px}
+.shop-chapter b{font:750 26px/1.2 var(--title-script);letter-spacing:1px}
+/* Pin the current rule to the tool it belongs to. A question mark opens the same help everywhere. */
+#deskRule{position:relative;min-width:0}
+#deskRule #goalStrip,.pg-street #goalStrip{
+ background:none;color:#553222;border:none;border-radius:6px;box-shadow:none;backdrop-filter:none;
+ height:54px;min-width:0;position:relative;left:0;top:0;translate:none;width:100%;gap:6px;padding:0;align-items:center;z-index:5
+}
+#deskRule .quest-emblem,#deskRule .goal-toggle>svg{display:none}
+#deskRule .goal-toggle{padding:0 6px;gap:8px;border-radius:5px}
+#deskRule .pass-question{color:currentColor;font-size:0;opacity:.85;flex:none}
+#deskRule .goal-toggle:hover{background:#93734b14}
+#deskRule .goal-title{font:700 21px/1.28 var(--fserif);white-space:normal;letter-spacing:.5px;flex:0 1 auto}
+#deskRule .goal-strip .goal-go,.pg-street .goal-strip .goal-go{display:flex;gap:4px;color:#884028;background:#fffbef;border:1px solid #ac6b4360;min-height:43px;border-radius:6px;padding:0 11px;font-size:17px;box-shadow:0 2px 1px #56290d30}
+#deskRule #goalStrip.has-feedback .goal-note,.pg-street #goalStrip.has-feedback .goal-note{font-size:17px;color:#9f2d1d;line-height:1.3}
+#deskRule .goal-strip .goal-go:hover{background:#fff4dc}
+.field-note[data-anchor=up]:before{top:auto;bottom:-9px;left:calc(var(--arrow) - 9px)}
+.field-note[data-anchor=down]:before{left:calc(var(--arrow) - 9px)}
+#modal:has(.field-note){padding:0}
+.field-note .goal-help-label,.field-note .task-manual{color:#6f4a27}
+.field-note .controls-note{background:#eee6d6;color:#354d40}
+/* Flower shop counter. Stitched apron, perforated order notes and a ribbon fastening the parcel. */
+.pg-shop .shop-dock,.pg-shopRush .rush-ticket,.pg-bouquet .gift-order{
+ color:#59392a;background:linear-gradient(100deg,#fff5d9,#fffbee 48%,#f9e8cc);border:1px solid #8d573d80;
+ border-radius:18px 6px;box-shadow:0 10px 20px #50231650,0 3px 0 #ac754e,inset 0 0 0 5px #ffebcb,inset 0 0 0 6px #c3825777
+}
+.pg-shop .shop-dock{gap:25px;padding:14px 27px 14px 28px;height:86px;bottom:21px;min-height:0}
+.shop-dock #deskRule{width:410px}
+.pg-shop .shop-dock .row{border-left:1px dashed #a46c49;padding-left:21px}
+.pg-shop .receipt{border-radius:5px 6px 11px 4px;box-shadow:0 8px 12px #421d0e3b,0 2px 4px #61351047,inset 0 0 0 5px #ffedca55}
+.receipt:after{content:"";pointer-events:none;position:absolute;inset:7px;border:1px solid #ad775043;border-radius:3px}
+.pg-shop .receipt:before{background:repeating-linear-gradient(60deg,#d1914faa 0 8px,#f6b86399 8px 13px);height:23px;width:92px}
+.pg-shop .order-column:nth-of-type(2) .receipt:before{background:repeating-linear-gradient(-38deg,#73987599 0 9px,#aad8aa99 9px 15px)}
+.pg-shop .order-column:nth-of-type(3) .receipt:before{background:repeating-linear-gradient(45deg,#d983819e 0 9px,#ffc2aebb 9px 15px)}
+.pg-shop .receipt-top{border-bottom:1px dashed #aa876266;padding-bottom:6px}
+.pg-shop .order-text{margin-top:5px}
+.pg-shop .select-row.selected{background:#3a604a;color:#fffce7}
+.pg-shop .shop-dock .gold,.pg-shopRush .rush-actions .gold,.pg-bouquet .blue,.pg-card .blue{background:#a53d2c;color:#fff9e8;border-radius:7px 15px 7px 15px;border:1px solid #742e21;box-shadow:inset 0 0 0 3px #b94832,inset 0 0 0 4px #fddec781,0 3px #6d2b1f;min-height:53px}
+.pg-shop .shop-dock .mild,.pg-shopRush .rush-actions .mild{border:1px solid #c5ab88;border-radius:7px 13px;background:#f6ead9;color:#573522}
+.pg-shopRush .rush-ticket #deskRule{margin:10px 0 -4px;border-block:1px dashed #bda579}
+.pg-shopRush .rush-ticket h2{margin:15px 0 22px}
+.pg-shopRush .rush-ticket{width:560px;padding:24px 35px}
+.pg-shopRush .rush-note{background:#3f4b36;color:#fff2de}
+.pg-shopRush .rush-note.miss{background:#803a28}
+/* Photo chapter. A destination, a timetable, an album leaf, a postcard and a viewfinder. */
+.pg-street #goalStrip{position:absolute;left:311px;top:21px;width:428px;color:#49311e;padding:5px 8px 5px 12px;height:55px;z-index:33;background:#fff6dc;border:1px solid #734c2c87;box-shadow:inset 0 0 0 4px #f1dcaf,0 4px 10px #54371650;border-radius:8px 15px}
+.pg-street.in-talk #goalStrip{display:none}
+.pg-street #goalStrip .goal-toggle{padding:0 7px 0 8px;gap:11px}
+.pg-street #goalStrip .goal-title{font-family:var(--fserif);font-size:20px}
+.pg-street #goalStrip .quest-emblem{background:#744821;border-color:#ad6015}
+.pg-street #goalStrip .goal-go{color:#fffce9;background:#365650;border-color:#31443d}
+.pg-street #goalStrip .goal-toggle>svg{color:#84572a}
+.time-board{top:106px}
+.pg-schedule .meetclock{padding:17px 30px 23px;gap:9px;box-shadow:inset 0 0 0 5px #f6eee1,inset 0 0 0 6px #c6b293,0 7px 19px #4f371836}
+.pg-schedule #deskRule{border-bottom:1px dashed #9b765a7d;margin-bottom:5px;padding-bottom:4px}
+.pg-schedule #deskRule #goalStrip .goal-title,.pg-album #deskRule #goalStrip .goal-title{font-size:20px;letter-spacing:0}
+.pg-schedule #deskRule .goal-toggle,.pg-album #deskRule .goal-toggle{justify-content:start}
+.pg-schedule .meetclock .blue,.pg-album .blue{background:#31584d;color:#fff5e0;box-shadow:inset 0 0 0 4px #31584d,inset 0 0 0 5px #fef1ce6e,0 2px 0 #1c3c33}
+.pg-album .photo-hints{padding:25px 39px 29px 49px}
+.pg-album .photo-hints #deskRule{background:#e7dbc283;border-radius:6px;padding:2px 8px}
+.pg-album .photo-hints h2{font:700 29px var(--title-script);margin:21px 0 6px}
+.pg-album .photo-hints p{padding:10px 0}
+.pg-bouquet #deskRule{flex:1}.pg-bouquet #deskRule .goal-toggle{justify-content:flex-start}
+.pg-card .card-left{background:#fff1d9;border:1px solid #ca9a69;box-shadow:inset 0 0 0 6px #fff1d9,inset 0 0 0 7px #c4a477,0 12px 29px #45231266;rotate:-1deg;padding:27px 35px 34px;color:#653823;border-radius:2px 4px 2px 8px}
+.card-left:before,.pg-shopRush .rush-ticket:before{content:'';position:absolute;top:-11px;width:105px;height:26px;background:repeating-linear-gradient(35deg,#89ac919c 0 8px,#79a078a1 8px 13px);left:calc(50% - 54px);rotate:4deg}
+.pg-shopRush .rush-ticket{position:relative}
+.pg-card #deskRule .goal-title{font:700 31px var(--title-script);letter-spacing:2px}
+.pg-card .card-left small{color:#715536}
+.pg-card .card-opt{background:transparent;border-radius:0;border-bottom:1px dashed #94704d9e;color:#70462f}
+.pg-card .card-opt b{color:#88573a}
+.pg-card .card-opt.here{background:#466658;color:#fffbea;border-radius:4px 13px}.pg-card .card-opt.here b{color:#fff6dc}
+.pg-camera .camera-dark{background:radial-gradient(ellipse at 29% 23%,#62504b,#211f1f 70%)}
+.pg-camera .camera-kit{gap:29px;inset:115px 42px 83px}
+.pg-camera .camera-controls{position:relative;width:305px;padding:26px 24px 36px;color:#fff8e8;background:repeating-linear-gradient(45deg,#ffffff03 0 1px,transparent 1px 3px),linear-gradient(110deg,#433a33,#252422);border-radius:23px;box-shadow:inset 0 0 0 3px #10100e,inset 0 0 0 5px #a9957b99,0 4px 15px #080708a8}
+.pg-camera #deskRule #goalStrip{height:71px;color:#ffefca;border-bottom:1px solid #cbbd9759;padding-bottom:14px;margin-bottom:24px}
+.pg-camera #deskRule .goal-title{font-size:21px;letter-spacing:0}
+.pg-camera #deskRule .goal-strip .goal-go{border-radius:8px;background:#6a5a49;color:#fff0da;font-size:16px;padding:0 7px}
+.pg-camera #deskRule #goalStrip.has-feedback .goal-note{color:#ffdb98}
+.pg-camera .camera-controls .gold{background:#b4432a;border:1px solid #fdccab;color:#fff7eb;box-shadow:inset 0 0 0 3px #a43822,inset 0 0 0 4px #ffd9af75,0 4px #672c24}
+.pg-camera .step-cam{color:#fff1de;background:#655a52}
+/* Echo relay. Keep the phase and repeat action inside the same musical rest. */
+.pg-echoRelay .relay-call,.pg-echoRelay .relay-bottom{background:#fdf1d8;border:2px solid #4b6656;border-radius:19px 7px;box-shadow:inset 0 0 0 4px #faecd3,inset 0 0 0 5px #bca57d,0 6px 16px #11271f80;color:#223e34}
+.pg-echoRelay .relay-call{top:115px;padding:22px 29px}
+.pg-echoRelay .relay-lives i:not(.red){color:#b5b5a3}
+.pg-echoRelay .relay-cells i{background:#e3dcc4;color:#395746;border-color:#cabfa7;border-radius:6px}
+.pg-echoRelay .relay-cells i.current,.pg-echoRelay .relay-cells i.got{background:#2d645a;color:#fff4dc}
+.pg-echoRelay .relay-bottom{bottom:61px;gap:15px;min-height:81px;min-width:490px;padding:10px 20px}
+.pg-echoRelay .relay-bottom #deskRule{min-width:254px}
+.pg-echoRelay .relay-bottom .gold,.pg-echoRelay .relay-bottom .glass{background:#9e4430;box-shadow:0 3px 0 #733524;color:#fff8e5;border-radius:5px 12px}
+.pg-echoRelay .relay-bottom .perfect{color:#2d645a;background:#dae9d3}
+.pg-echoRelay .relay-bottom .miss{color:#80301d;background:#fae3d6}
+.pg-echoRelay #intonation:empty{display:none}
+.pg-echoRelay #intonation:not(:empty){display:grid;place-items:center;min-width:115px;padding:8px 28px;min-height:63px;background:#fff4d9;color:#20483f;border-radius:10px 23px 9px 23px;font-size:34px;text-shadow:none;border:1px solid #967f54;box-shadow:0 5px 0 #9f906f}
+.pg-echoRelay #relayBody[data-phase=input] #intonation,.pg-echoRelay #relayBody[data-phase=next] #intonation{color:#214d41}
+.pg-echoRelay #relayBody[data-phase=next]:has(.miss) #intonation{color:#91382a}
+/* Each book has a fixed illustrated cover and a separate index of playable leaves. */
+.pg-echoMenu,.pg-shopMenu{--cover-color:#294f43;--cover-tint:#b6c7b5;--paper-mark:#a4402b}
+.pg-shopMenu{--cover-color:#7b3a2d;--cover-tint:#d5b5a4;--paper-mark:#345a43}
+.pg-echoMenu .level-veil{background:#112c315c}
+.pg-shopMenu .level-veil{background:#47291859}
+.cover-sheet{position:absolute;left:59px;top:86px;width:465px;height:693px;filter:drop-shadow(0 14px 18px #19211969)}
+
+.level-aside{top:255px;left:111px;width:325px;text-align:center;color:var(--cover-color)}
+.level-aside h1{font:700 46px/1.16 var(--title-script);letter-spacing:5px;margin:0 0 9px}
+.level-aside p{white-space:pre-line;width:100%;min-height:58px;font-size:20px;line-height:1.5;color:#534433}
+.level-aside .switch,.level-aside .ribbon-opts{margin:17px auto 0;background:#dbc9a93d;border:1px solid #a6866191;color:var(--cover-color);border-radius:5px 13px;padding:4px;justify-content:center;max-width:311px}
+.level-aside .switch button{color:var(--cover-color);width:137px;height:43px;border-radius:3px 9px}
+.level-aside .switch .chosen{background:var(--cover-color);color:#fff5df}
+.level-aside .ribbon-opts{gap:10px;padding:7px 12px}.level-aside .ribbon-option{height:34px;width:34px}
+.level-aside small{font-size:16px;color:#695539;margin:9px auto;white-space:nowrap}
+.level-aside .aside-foot{margin-top:19px}
+.level-aside .aside-foot button,.entry-left .gold,.pg-echo .gold{background:#aa412a;color:#fff7df;box-shadow:inset 0 0 0 3px #a33e28,inset 0 0 0 4px #f1caa391,0 3px 0 #70331f;height:53px;border-radius:6px 16px;min-width:260px}
+.level-aside .bonus-game{gap:11px;border:1px solid var(--cover-color);background:transparent;box-shadow:none;color:var(--cover-color);border-radius:6px 16px;min-width:260px;margin-top:17px;height:48px}
+.level-aside .bonus-game .ico{color:var(--cover-color)}.level-aside .bonus-game:hover{background:#fff6e2b0}
+.levels{top:112px;right:65px;width:827px;min-height:636px;padding:30px 40px 31px;background:linear-gradient(91deg,#f3e5cc,#fff8e8 14%,#fff9ec 87%,#f6eedb);border:0;backdrop-filter:none;border-radius:4px 17px 19px 4px;box-shadow:0 1px #dfd1b6,0 4px #fff3d8,0 6px #a7906e,0 9px #ffefd1,0 0 0 9px var(--cover-color),0 12px 0 7px var(--cover-color),0 20px 34px #09140d96;color:var(--cover-color)}
+.binding{position:absolute;left:-108px;top:234px;height:329px;width:133px;display:flex;flex-flow:column;justify-content:space-between;z-index:2;pointer-events:none}
+.binding i{position:relative;height:13px;filter:drop-shadow(1px 5px 2px #3e240e82);border-radius:12px;background:linear-gradient(180deg,#624327,#ceaa77 22%,#fae8c2 40%,#b59463 56%,#785535 71%,#42281a)}
+.binding i:before{content:'';position:absolute;inset:0;border-radius:inherit;background:linear-gradient(90deg,#1c120955,transparent 29%,#fff5ca6d 39%,transparent 56%,#5e321e5c)}
+.binding i:after{content:'';position:absolute;inset:-11px -8px;z-index:-1;background:radial-gradient(circle,#472d17 0 32%,#957652 34% 42%,#ddc497 44% 49%,transparent 51% 100%) left center/32px 32px no-repeat,radial-gradient(circle,#472d17 0 32%,#80623d 34% 42%,#ddc497 44% 49%,transparent 51% 100%) right center/32px 32px no-repeat}
+.levels:after{content:'';position:absolute;inset:10px 10px 10px 15px;border:1px solid #a3875861;pointer-events:none;border-radius:2px 9px 9px 2px}
+.levelstitle{height:62px;justify-content:start;gap:26px;margin:0 0 10px}
+.levelstitle h2{font:700 34px/1.2 var(--title-script);white-space:nowrap;letter-spacing:4px}
+.levelstitle .flow-line{flex:1}.levelstitle span{color:var(--cover-color);font:600 19px var(--font)}
+.levels-row{height:164px;gap:13px;border-top:1px dashed #966e4194;align-items:center;position:relative}
+.levels-row .level-group{width:66px;height:119px;display:flex;flex-direction:column;justify-content:center;gap:10px;flex:none;background:var(--cover-color);color:#ffefcf;font-size:19px;letter-spacing:2px;margin:0;padding:10px 0 20px;clip-path:polygon(0 0,100% 0,100% 100%,50% 89%,0 100%)}
+.level-group b{font:600 19px var(--fserif)}
+.levels-row .level-tile{height:134px;flex:1;min-width:0;padding:13px 14px 15px;position:relative;color:#473d2d;border:1px solid #bf9e7370;background:linear-gradient(125deg,#fffdf7,#f9ebd5);border-radius:5px 13px 6px 6px;box-shadow:0 3px 0 #af91604d;transition:transform .18s ease-out,box-shadow .24s,border .2s}
+.pg-shopMenu .level-tile{background:linear-gradient(125deg,#fffcf2,#fce6cf)}
+.levels-row .level-tile>div{margin-bottom:8px}
+.levels-row .level-tile>div>span:first-child{color:var(--paper-mark);padding:3px 8px;background:transparent;box-shadow:inset 0 0 0 1px var(--paper-mark);font:700 16px/1.25 var(--font);border-radius:11px 4px}
+.levels-row .level-tile strong{font:700 25px var(--title-script);color:var(--cover-color);letter-spacing:2px;margin-bottom:6px}
+.levels-row .level-tile small{font:500 16px/1.45 var(--font);color:#5d5449}
+.levels-row .level-tile .stars i:not(.lit){color:#a6957c99}
+.levels-row .level-tile.inPlay,.levels-row .level-tile:hover{transform:translateY(-4px);border-color:var(--paper-mark);box-shadow:0 5px 0 var(--cover-tint),0 10px 13px #784c1b1a}
+.levels-row .level-tile.inPlay:after{content:'';position:absolute;bottom:-1px;right:12px;width:15px;height:23px;clip-path:polygon(50% 20%,100% 0,100% 100%,0 100%,0 0);background:var(--paper-mark)}
+/* Opening the story feels like unfolding a letter found among photos. */
+.pg-storyMenu .story-shade{background:linear-gradient(110deg,#32261b87,#3e301931)}
+.pg-storyMenu .entry-left{top:148px;left:105px;width:621px;min-height:535px;rotate:-1deg;padding:48px 48px 42px;background:linear-gradient(100deg,#f9ecd5,#fff8e9 42%,#f9eedb);border-radius:5px 11px 4px 2px;box-shadow:4px 7px #eddaba,8px 11px #f8e8c2,14px 20px 32px #2d1c169c,inset 0 0 0 10px #f9efdc,inset 0 0 0 12px #ad926366;color:#583b29}
+.pg-storyMenu .entry-left:before{content:'';position:absolute;top:-12px;right:47px;width:150px;height:41px;background:repeating-linear-gradient(53deg,#799277b0 0 10px,#839e85a0 10px 19px);rotate:7deg}
+.entry-left .chapter-no{color:#8f5233;font-size:18px;letter-spacing:3px}
+.entry-left h1{font:700 49px/1.25 var(--title-script);color:#4f3828}
+.entry-left p{color:#513c2c;font-size:21px;line-height:1.72}
+.entry-left .story-select{background:#efdebf;border:1px solid #c0a37a;margin:26px 0 7px;border-radius:5px 14px}
+.entry-left .story-select button{color:#654632;border-radius:5px 12px;min-width:128px;height:46px}
+.entry-left .story-select .chosen{background:#355949;color:#ffffe8}
+.entry-left .diffdesc,.entry-left small{color:#685741}.entry-left .diffdesc{margin-bottom:23px}
+.entry-left .glass{background:#776049;color:white;border-radius:6px 14px}
+.entry-left .gold{min-width:205px;min-height:55px}
+/* A physical departure board has a different contrast requirement from the private letter. */
+.pg-schedule .timetable{background:#1c3834;border-color:#b8ad91;outline-color:#63533b;color:#fff9e8;box-shadow:inset 0 0 0 4px #102b27,0 8px 13px #29211d66}
+.timetable .bus-label{color:#f2e9d8;background:#132a26}.timetable .table-h small{color:#e1ddbc}
+.timetable .bus-row:hover{background:#326051}.timetable .bus-row.on{background:#f4d9a4;color:#402414}
+.timetable .buswarn{color:#ffdbac}
+.meetclock .clock-setting{color:#2c473b;background:#ede5d3;border:1px solid #d9cfb9}
+.meetclock b,.meetclock strong,.clock-setting .step-time,.meeting-line span{color:#345145}
+.pg-schedule .ticket{border-radius:4px 15px;rotate:.5deg}
+.pg-schedule .ticket h2{color:#65412b;font:700 32px var(--title-script)}
+/* The visual vocabulary also follows a player into a retry, explanation or result. */
+body:not([data-page=home]) .dialog{background:linear-gradient(110deg,#fff9ea,#fcf6e8);color:#304539;box-shadow:0 19px 60px #060f135c,inset 0 0 0 6px #ede2cc,inset 0 0 0 7px #b699705e;border-radius:12px 25px 12px 25px}
+body:not([data-page=home]) .dialog p{color:#495147}
+body:not([data-page=home]) .dialog .blue{background:#34604f;border-radius:7px 14px;color:#fff8e7}
+body:not([data-page=home]) .dialog .mild,body:not([data-page=home]) .dialog .quit{background:#efe3cd;color:#544330}
+body:not([data-page=home]) .dialog .resultstats>div{background:#e8e8d9;color:#47564c}
+body:not([data-page=home]) .dialog .review,body:not([data-page=home]) .dialog .resultstats b{color:#325e4b}
+body:not([data-page=home]) .dialog.field-note:before{background:#fcf6e8}
+.pg-ending .end-back{background-image:linear-gradient(96deg,#33221150,#262a22bb 70%,#332116df),var(--seventh)}
+.pg-ending .letter-end{position:relative;padding:30px 34px 26px;background:linear-gradient(135deg,#fffae8,#f8edd2);border-radius:3px;color:#493e2f;box-shadow:inset 0 0 0 6px #f6e7cd,inset 0 0 0 7px #bfa87d,0 14px 26px #1c100a55}
+.pg-ending .letter-end .chapter-no,.pg-ending .letter-end small,.pg-ending .letter-end .bonus{color:#8c402b}
+.pg-ending .letter-end .chapter-no{letter-spacing:2px}
+.pg-ending .letter-end h1{color:#374f43;font:700 40px/1.25 var(--title-script);margin:9px auto 13px}
+.pg-ending .letter-end h3{color:#7f4429;font:700 22px var(--fserif)}
+.pg-ending .letter-end p{color:#413525;font-size:19px;line-height:1.54}
+.pg-ending .mywords{margin:16px 0 14px;border-color:#ad6543}
+.pg-ending .letter-end .gold{background:#355a48;color:#fff9e3;box-shadow:0 2px 0 #1b3327}
+.pg-ending .ending-tab{background:#312c25cf;border-radius:8px;color:#fffaec}
+.pg-ending .ending-tab.current{color:#653a28;border-color:#ffe3c1;background:#f9eaca}
+.pg-ending .ending-grid{gap:46px}
+.pg-album .tile-cap{max-width:100%}
+.pg-album .memory-tile .photo{max-width:100%}
+.pg-echoRelay .relay-bottom .gold:after,.pg-shop .receipt .gold:after{inset:0}

@@ -1,0 +1,15 @@
+pypinyin 0.55.0
+PASS overwrite.txt
+PASS pinyin.txt
+PASS large_pinyin.txt
+PASS 万重山 wàn zhòng shān -> wàn chóng shān
+PASS 萬重山 wàn zhòng shān -> wàn chóng shān
+PASS 轻舟已过万重山 qīng zhōu yǐ guò wàn zhòng shān -> qīng zhōu yǐ guò wàn chóng shān
+PASS 輕舟已過萬重山 qīng zhōu yǐ guò wàn zhòng shān -> qīng zhōu yǐ guò wàn chóng shān
+PASS 重量 zhòng liàng -> zhòng liàng
+PASS 山重水复 shān chóng shuǐ fù -> shān chóng shuǐ fù
+PASS 一万重量单位 yī wàn zhòng liàng dān wèi -> yī wàn zhòng liàng dān wèi
+PASS 十萬重兵 shí wàn zhòng bīng -> shí wàn zhòng bīng
+PASS 太行山 tài háng shān -> tài háng shān
+PASS 我不太行 wǒ bù tài xíng -> wǒ bù tài xíng
+10/10 passed

@@ -1,0 +1,55 @@
+/* Desktop shelves. Room for controls on a real 1366 × 768 laptop with title bar. */
+#app .zySide .zyMenu{gap:var(--navGap,2px);scroll-padding-block:6px}
+#app .zySide .zyLogo{height:var(--railLogo,80px)}
+#app .zySide .navitem{height:var(--railRow,40px)}
+#app .zySide .navCap{margin:var(--navPad,9px) 14px 3px;line-height:22px}
+#app .zySide .account{height:var(--userHeight,62px);margin:4px 0 0}
+#app .zySide .railSettings .line{height:var(--railRow,40px)}
+#app .zySide .navitem.on:before{top:22%;height:56%}
+#app .zyMenu .navitem,.zyMenu .navCap{flex-shrink:0}
+.condensed #app .zySide .navCap{line-height:19px}.condensed #app .zySide .zyLogo img{width:38px}
+#app .zySide .railSettings .line:hover{background:#ffffff0c}.zySide .navitem:hover{background:#ffffff0e;color:#fff}
+.bookcase{display:flex;flex-direction:column;gap:23px;justify-content:center;max-width:1090px;height:100%;min-height:648px;max-height:900px}
+.bands{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));padding:6px;gap:3px;min-height:80px}
+.bandOption{display:grid;gap:4px;text-align:center;padding:8px 4px;font-size:18px;font-weight:565;border-radius:10px;place-content:center;color:var(--text);border:1px solid transparent}
+.bandOption small{font-size:14px;letter-spacing:.45px;color:var(--dim);font-weight:460}
+.bandOption:hover,.leafRow:hover,.spineLink:hover{color:var(--prime);background:var(--input)}
+.bandOption.on{color:var(--prime);background:var(--tint);border-color:var(--hair2)}.bandOption.on small{color:var(--prime)}
+.unitSpread{display:grid;grid-template-columns:42% 1fr;gap:22px;min-height:354px;flex:1;max-height:555px}
+.coverLeaf{display:grid;grid-template-rows:minmax(0,72%) 1fr}.leafQuote{display:flex;flex-direction:column;gap:7px;align-items:center;justify-content:center;color:var(--ink);font:560 clamp(23px,2vw,35px)/1.25 var(--paperfont);background:linear-gradient(27deg,var(--card),var(--input));text-align:center}
+.leafQuote small{color:var(--dim);font:17px/1.2 var(--ui)}.leafRows{display:flex;flex-direction:column;padding:0 20px 12px}
+.leafRows header{padding:0 16px;display:flex;align-items:center;font-weight:600;font-size:22px;height:18.6%}
+.leafRow{display:flex;align-items:center;gap:15px;flex:1;padding:0 16px;font-size:18px;text-align:left;border-top:1px solid var(--hair);line-height:1.45}
+.leafRow b{font-weight:560}.leafRow span,.leafRow .i:last-child{font-size:16px;color:var(--dim)}.leafRow .i:first-child{color:var(--prime)}
+.leafRow .i:last-child,.spineLink .i,.spineLink .thumb i{transition:transform .3s var(--ease)}
+.leafRow:hover .i:last-child,.spineLink:hover .i{transform:translateX(4px)}
+.courseFoot{padding:0 3px}
+.writingSpine{display:flex;gap:17px;margin:20px 0 21px}.spineLink{background:var(--card);border-radius:11px;padding:10px 15px 10px 10px;border:var(--line);display:flex;align-items:center;gap:15px;flex:1;text-align:left;line-height:1.3;font-size:17px}
+.spineLink b{font-weight:560}.spineLink>.thumb{height:55px;width:69px;border-radius:7px;flex:none}.spineLink:hover .thumb i{transform:translate(-50%,-50%) scale(1.11)}
+.writingSpine+.pracBox{margin:6px 0 25px}
+.compact .bookcase{min-height:570px;gap:15px;padding:20px 0}.compact .leafRows header{font-size:20px}.compact .bands{min-height:67px;padding:4px}.compact .bandOption{font-size:17px;padding:5px}
+.narrow .unitSpread{grid-template-columns:33% 1fr;gap:15px}.narrow .leafRows{padding:0 9px 8px}.narrow .leafRow{font-size:16px;gap:9px;padding:0 10px}.narrow .leafRow span{font-size:14px}
+.narrow .spineLink{padding:7px 11px;gap:8px}.narrow .spineLink>.thumb{height:43px;width:45px}.narrow .writingSpine{gap:12px}
+#app .tiny .bandOption{font-size:15px}.tiny .unitSpread{display:block}.tiny .leafRows{height:100%}.tiny .coverLeaf{display:none}.tiny .spineLink>.thumb{display:none}
+/* Dictionary fields stay in separate reading and practice areas. */
+.clipShelf .snapRecent{align-items:center;gap:2px;margin:1px -3px 1px 0}.clipShelf .snapRecent .line{margin:0;padding:0;display:flex;justify-content:center;flex-shrink:0;width:31px;height:32px}.clipShelf .snapRecent .smallhistory{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;text-align:left}
+.clipShelf .snapRecent .smallhistory span{width:100%;text-align:left;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#app .readBox:has(.lexBody){min-height:0;padding-bottom:0}
+.lexBody{border-top:var(--line);padding:19px 0 18px;user-select:text}
+.lexHeading{gap:14px;min-height:42px;margin-bottom:12px}.lexHeading>b{font:580 28px/1.25 var(--paperfont);overflow-wrap:anywhere;color:var(--ink)}.lexHeading>span{font-size:18px;color:var(--prime)}.lexHeading>small{font-size:14px;color:var(--dim)}
+.senseTabs{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:13px}.senseTabs button{gap:10px;padding:8px 16px;border-radius:8px;border:var(--line);min-height:41px;font-size:17px}.senseTabs button span{color:var(--dim);font-size:15px}.senseTabs button:hover,.senseTabs button.active{border-color:var(--prime);background:var(--tint);color:var(--prime)}
+.usageDesk{display:grid;grid-template-columns:1fr 1.05fr;gap:14px;margin:7px 0 14px}
+.usageDesk>div{background:var(--input);padding:17px 19px;border:var(--line);border-radius:12px;display:flex;flex-direction:column;gap:14px;color:var(--text);font-size:17px;line-height:1.65}
+.usageDesk>div:nth-child(2){background:var(--card)}.usageDesk .line{align-self:flex-end;margin-top:auto;font-size:15px}
+.glossField{display:grid;grid-template-columns:64px 1fr;gap:8px;overflow-wrap:anywhere}
+.glossField em{font-style:normal;font-size:14px;color:var(--dim);line-height:28px}.glossField div{min-width:0}.glossField .pairs21{display:flex;align-items:center;flex-wrap:wrap;gap:7px}
+.pairs21 b{display:inline-block;background:var(--tint);color:var(--prime);border-radius:6px;font-size:16px;line-height:1.4;padding:4px 9px;font-weight:500}
+.sample21{font-size:18px;line-height:1.65}.sample21 b,.sample21 mark,.sample21 span{color:var(--prime);background:linear-gradient(0deg,var(--hint) 44%,transparent 44%)}
+.cedictBox{padding-top:3px;max-width:100%;overflow-wrap:anywhere}
+.cedictBox summary{cursor:pointer;color:var(--dim);font-size:14px;width:max-content;margin:2px 0}
+.dictSense{display:grid;grid-template-columns:1fr 1.33fr 3.6fr;gap:16px;padding:12px 0;border-bottom:var(--line);font-size:17px;line-height:1.6}.dictSense strong{color:var(--prime);font-weight:500}
+.narrow .usageDesk{gap:10px}.narrow .glossField,.english .glossField{grid-template-columns:1fr;gap:1px}.narrow .usageDesk>div{padding:14px}.tiny .usageDesk{grid-template-columns:1fr}
+#app .toolkit .zi:has(.ziL:only-child)+.lexBody{margin-top:10px}.toolkit .zi:has(.ziL:only-child){display:none}
+#app .clipShelf>.line:not(.tbBottom){flex:none}
+#launch{background:#182b4b}#launch img{width:clamp(138px,20vmin,235px)}.bigtype :is(.letterLine,.noteBalloon,.voiceOn,.quizReason,.glossField div,.trialOps .trialButton span,.rvLine,.rvMine,.rvWhy,.formItem,.sourceEg,.zenPoem){font-size:1.1em}
+#app .bookcase .leafRow:focus-visible,#app .bandOption:focus-visible,.glossField button:focus-visible{outline:2px solid var(--prime);outline-offset:-3px}

@@ -1,0 +1,86 @@
+/* All skills keep the application's left rail. Only local tabs, tools and filters sit above the page. */
+#app .prep .examPair{display:flex;flex-direction:column;min-height:0;max-height:none;margin-top:18px;height:auto;overflow:visible;border-radius:14px}
+#app .prep .exmenu{display:flex;align-items:center;flex-direction:row;gap:7px;border:0;border-bottom:var(--line);background:var(--card);padding:9px 17px;border-radius:14px 14px 0 0;flex-wrap:wrap;min-width:0}
+#app .prep .exmenu .skill,#app .prep .exmenu .progmenu .line{width:auto;height:auto;gap:8px;line-height:1.45;min-height:37px;margin:0;padding:8px 14px;display:flex;justify-content:center;align-items:center;position:static;border-radius:10px;font-size:16px;flex:none}
+#app .prep .exmenu .progmenu .line{font-size:15px;color:var(--dim);padding-inline:10px}
+#app .prep .exmenu .skill.on{background:var(--tint);color:var(--prime)}
+#app .prep .progmenu{padding:0;border:none;display:flex;align-items:center;gap:6px;margin:0 0 0 auto;flex-wrap:wrap}
+#app .prep .progmenu .line:hover,#app .prep .exmenu .skill:hover{background:var(--input)}
+#app .prep .exlist{width:auto;min-width:0;padding:20px clamp(17px,2.2vw,36px) 16px}
+#app .prep .exlist>p{display:none}
+#app .prep .exhead{margin-bottom:10px}
+#app .prep .testitem{height:auto;min-height:72px;max-height:none;align-items:center;gap:14px 22px}
+#app .prep .testitem b,#app .prep .testitem p{line-height:1.47}
+#app .prep .testitem .btn{flex-shrink:0}
+#app .prep .footnote{margin-top:12px;line-height:1.5}
+#app .prep .exTitle{padding-top:24px}
+#app .prep .chooselevel{margin-top:15px;align-items:center;height:auto}
+#app .tst .readingLines{white-space:pre-line;line-height:1.88;word-break:normal;text-wrap:pretty}
+#app .tst .passage{height:auto;max-height:none}
+#app .tst .phHintText{display:block;color:var(--prime);font-size:17px;line-height:1.6;letter-spacing:.05px;margin:10px 0 6px}
+#app .phHintText+.readingLines{margin-top:4px}
+#app .tst .ask h2,#app .tst .opt{line-height:1.55}
+#app .tst .wordImages{display:flex;gap:5px;align-items:center;flex:1;justify-content:center}
+#app .tst .wordImages i{width:clamp(53px,5.8vw,78px);height:auto;aspect-ratio:1;border-radius:13px;background-image:url('../images/words.png');background-size:300% auto;background-repeat:no-repeat;background-color:#fcf9f6}
+#app .tst .wordImages i.n1{background-position:50%}
+#app .tst .wordImages i.n2{background-position:100%}
+#app .tst .opt:has(.wordImages){min-height:82px;padding:9px 15px}
+#app .tst .opt .i{flex-shrink:0}
+@media(max-height:790px),(max-width:1140px){
+#app .prep .exTitle{padding-top:16px}
+#app .prep .chooselevel,#app .prep .examPair{margin-top:12px}
+#app .prep .exmenu{padding:6px 11px;gap:4px}
+#app .prep .exmenu .skill,#app .prep .exmenu .progmenu .line{font-size:14.5px;padding:6px 10px;gap:5px;min-height:36px}
+#app .prep .exlist{padding:13px 16px}
+#app .prep .testitem{padding:9px 14px}
+#app .prep .exhead h2{font-size:20px}
+#app .prep .footnote{margin-top:6px}
+#app .tst .readingLines{line-height:1.75}
+}
+@media(max-width:1000px){#app .prep .exmenu .skill,#app .prep .exmenu .progmenu .line{padding:5px 7px}}
+
+#app :is(.btn:not(.pending),.opt,.hzChoice,.pickword,.decisions button,.qsteps button):enabled:hover:not(:active){transform:none}
+#app :is(.btn:not(.pending),.opt,.hzChoice,.pickword,.decisions button,.qsteps button):enabled:focus-visible{outline:3px solid var(--prime);outline-offset:2px}
+#app .hanzi .compose .field{background:var(--input);color:var(--ink);border-color:var(--edge)}
+#app .hanzi .compose .field.accentH:not(.miss){color:var(--prime);background:var(--tint)}
+#app .hanzi .compose .field.faded{opacity:1;color:var(--ink)}
+
+/* Keep the phonetic marks and the descenders of the book typeface inside the hit area. */
+.illustration .bigGlyphs{align-items:center;flex-shrink:0}
+.illustration .glyphBox{gap:4px;justify-content:center;box-sizing:border-box;min-height:max-content}
+.illustration .glyphBox b{font-size:clamp(66px,11vh,96px);line-height:1.48;padding:0 3px 5px}
+.illustration .glyphBox span{line-height:1.55;font-size:clamp(20px,2.9vh,26px)}
+.illustration .illTerm{min-width:0;gap:clamp(6px,1.4vh,15px)}
+.illustration .illGrid{min-height:max-content;grid-template-rows:minmax(min-content,1fr)}
+.illustration .singleMeaning{min-height:max-content;padding:clamp(18px,2.4vh,30px)}
+.illustration .imgSample,.illustration .wayBack{flex-shrink:0}
+.illustration .imgSample>div{min-width:min-content}
+.illustration .wayBack{height:clamp(38px,6vh,60px)}
+.illustration .imgSample .an{flex-shrink:0}
+.illustration .imgSample b{font-size:clamp(22px,3.1vh,27px)}
+.illustration .illGrid .zyScene{min-height:206px;align-self:stretch}
+.starter .cue .speakSymbol{border-radius:50%;width:44px;height:44px;display:flex;align-items:center;justify-content:center;background:var(--tint);color:var(--prime);border:var(--line)}
+.starter .cue .speakSymbol.voiceOn,.starter .cue .speakSymbol:hover{outline:2px solid var(--prime);outline-offset:1px}
+.illGrid .glyphBox:hover{background:var(--tint);border-radius:14px}
+@media(max-height:748px),(max-width:1050px){
+.illustration .imgSample{padding:12px 17px;gap:14px}
+.illustration .imgSample .an{width:68px;height:68px}
+.illustration .imgSample small{font-size:16px}
+.illustration .illTerm h3{font-size:19px}
+.illustration .imgSample>span{font-size:17px}
+.illustration .illGrid .zyScene{min-height:202px}
+.illustration .imgSample b{font-size:22px}
+.illustration .imgSample .vsep{height:45px}
+.illustration .imgSample>div:nth-child(2){flex-shrink:0}
+}
+@media(max-height:580px){
+.zyFrame .illustration.zyContent,.compact .zyContent.illustration{min-height:490px;padding:14px 0 20px}
+.illustration .singleMeaning{padding:16px 20px}
+.illustration .imgSample{padding:8px 15px}
+.illustration .imgSample .an{width:55px;height:55px}
+.illustration .glyphBox b{font-size:62px}
+.illustration .illTerm{gap:4px}
+.illustration .wayBack{height:33px}
+.illustration .illGrid .zyScene{min-height:175px}
+.illustration .lensBottom{margin-top:12px}
+}

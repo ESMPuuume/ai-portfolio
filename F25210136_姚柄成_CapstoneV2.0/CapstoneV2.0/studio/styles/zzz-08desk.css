@@ -1,0 +1,42 @@
+.zySide .navitem>svg,.pracTitle svg,.clipShelf svg,.row button>svg{flex-shrink:0}
+#app :is(.practice,.toolkit) main{display:flex;flex-direction:column;min-width:0;min-height:0;overflow:hidden}
+#app .pracZone,#app .toolkit .util{min-height:0;max-width:1160px;width:100%;margin-inline:auto;flex:1;scrollbar-gutter:stable}
+#app .pracZone{padding:clamp(18px,3.35vh,38px) clamp(22px,5vw,64px) 32px}
+#app .pracTitle{gap:14px;flex-wrap:wrap;align-items:center}
+#app .pracTitle .line{border-radius:9px;padding:7px 11px;border:1px solid var(--hair);background:var(--card);min-height:36px}
+#app .pracTitle .line:hover,#app .clipShelf .line:hover{background:var(--tint);color:var(--prime)}
+#app .clipShelf{display:flex;align-items:center;gap:5px 10px;flex-wrap:wrap;padding:7px max(18px,calc((100% - 1050px)/2));background:var(--card);border-bottom:var(--line);flex:none}
+#app .clipShelf .line{min-height:34px;gap:7px;font-size:15px;line-height:1.35;color:var(--text);padding:6px 11px;border-radius:9px;justify-content:center}
+#app .clipShelf .tbBottom{color:var(--prime)}
+#app .clipShelf .line svg,.pracTitle svg{vertical-align:middle}
+#app .pracZone .samp h3,#app .pracZone .samp p{line-height:1.5}
+#app .pracZone .samp{min-height:70px;height:auto;padding:10px 16px}
+#app .pracZone .samples{margin-block:10px 20px;border:1px solid var(--hair);border-radius:var(--rad);overflow:clip;background:var(--card)}
+#app .pracZone .samples .samp:last-child{border-bottom:none}
+#app .pracZone .samp:hover{background:var(--tint)}
+#app .pracZone .pracBox{background:var(--card);border:1px solid var(--hair2)}
+#app .pracZone .pracEdit{background:var(--input);padding:12px 15px;border-radius:10px}
+#app .pracZone .pracEdit::placeholder{color:var(--muted)}
+#app .pracZone .writingSpine{gap:16px}
+#app .pracZone .spineLink{min-width:0;min-height:59px}
+#app .pracZone .spineLink b{font-size:17px;line-height:1.45}
+@media(max-height:790px),(max-width:1160px){
+#app .pracZone{padding:17px 4.5% 25px}
+#app .pracZone .samp{padding:7px 14px;min-height:66px}
+#app .pracZone .pracEdit{height:74px}
+#app .pracZone .writingSpine{margin-block:12px}
+#app .pracZone .pracBox{margin-block:12px;padding:12px}
+#app .pracZone .rowSamples{margin-top:17px}
+#app .clipShelf{gap:2px;padding:5px 13px}
+#app .clipShelf .line{padding:6px 9px;font-size:14px}}
+@media(max-width:960px){
+#app .clipShelf .line{font-size:13.5px;padding-inline:6px;gap:5px}
+#app .pracTitle{gap:5px}
+#app .pracTitle .line{font-size:14px;padding:6px 8px}
+#app .pracZone .spineLink b{font-size:15px}}
+.wordpic.sceneWord{background-image:url('../images/actions.png')}
+#app .pickword .wordpic{border-radius:18px;aspect-ratio:1/1;margin:0;width:min(77%,186px);height:auto;background-size:300% auto;background-color:#fcf9f6}
+#app .pickword{align-items:center;justify-content:center;padding:12px}
+#app .pickword .index,#app .pickword>i{z-index:1}
+#app .hzAnswer h2{font-size:clamp(18px,1.55vw,23px);line-height:1.55;text-wrap:balance}
+.hzScene .art[src]{object-position:50% 45%}

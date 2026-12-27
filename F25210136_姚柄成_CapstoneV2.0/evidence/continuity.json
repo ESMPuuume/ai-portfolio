@@ -1,0 +1,17 @@
+{
+  "mode": "Edge browser, isolated local file, synthetic learner",
+  "passed": [
+    "Guest mode never persists this answer",
+    "Opt-in automatic save, reload, restore nickname and unsent text",
+    "Immediate reload flushes last keystroke",
+    "Flower game restored after reload",
+    "Pinyin practice drafts return in their original prompt",
+    "Completed drafts cleared. Pinyin name and phone replies excluded from autosave, both exports and reload",
+    "Turning off local saving removes only the saved profile with confirmation",
+    "After clearing, a guest cannot resume the previous profile",
+    "Write failure retained the dirty state, without a false success receipt",
+    "Successful manual recovery after storage becomes available",
+    "A stale window cannot overwrite the other profile",
+    "Unreadable data is preserved. The session stays isolated"
+  ]
+}

@@ -1,0 +1,9 @@
+# Use stable line endings for the offline checks on Windows and macOS.
+* text=auto eol=lf
+*.mp4 binary
+*.png binary
+*.jpg binary
+# The course logs and referenced inputs retain their original Windows bytes.
+/开源材料/python-dotenv/课程示例/requirements.txt -text whitespace=cr-at-eol
+/开源材料/smolagents/evidence/main.txt -text whitespace=cr-at-eol
+/开源材料/smolagents/evidence/release.txt -text whitespace=cr-at-eol

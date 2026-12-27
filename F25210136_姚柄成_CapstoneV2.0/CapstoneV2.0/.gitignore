@@ -1,0 +1,27 @@
+# Local resources, learner records and build products
+.env
+.env.*
+**/__pycache__/
+*.pyc
+node_modules/
+checks/
+game/build/
+game/proof/
+studio/build/
+studio/qa/
+studio/dist/
+studio/release-verified/
+studio/resources/
+studio/extras/models/
+studio/extras/runtime/
+*.gguf
+*.onnx
+*.msi
+*.wixpdb
+*.zip
+*.bin
+知言_*.json
+晴川街_*.png
+
+# Local delivery tooling and temporary measurements
+production/

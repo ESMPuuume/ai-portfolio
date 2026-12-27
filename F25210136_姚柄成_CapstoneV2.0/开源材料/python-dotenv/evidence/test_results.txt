@@ -1,0 +1,32 @@
+python-dotenv docstring verification
+Repository: theskumar/python-dotenv
+Upstream main base: 4fbc6ff07215367ece731006855e732d1405992c
+Local branch: docs/clarify-path-stream-fallback
+Environment: Windows, Python 3.12.14, pytest 9.0.3, Click 8.5.1
+Test imports use the checkout's src directory.
+
+$ python -B -m pytest -q -rs -p no:cacheprovider tests/test_main.py -k "test_load_dotenv_existing_file or test_load_dotenv_no_file_verbose or test_load_dotenv_existing_variable or test_load_dotenv_string_io or test_load_dotenv_file_stream or test_dotenv_values"
+s.ssss.ssssssssssssssssssss.........                                     [100%]
+=========================== short test summary info ===========================
+SKIPPED [1] tests\test_main.py:607: This test assumes case-sensitive variable names
+SKIPPED [1] tests\test_main.py:767: This test assumes case-sensitive variable names
+SKIPPED [1] tests\test_main.py:780: This test assumes case-sensitive variable names
+SKIPPED [1] tests\test_main.py:819: This test assumes case-sensitive variable names
+SKIPPED [1] tests\test_main.py:832: This test assumes case-sensitive variable names
+SKIPPED [20] tests\test_main.py:879: This test assumes case-sensitive variable names
+11 passed, 25 skipped, 120 deselected in 0.11s
+Exit code: 0
+
+Offline path/stream matrix using StringIO and synthetic temporary file values.
+Both APIs were called for each row. dotenv_values left the environment unchanged.
+existing file       dotenv_values='file-value' load_dotenv=True resulting config='file-value'
+missing file        dotenv_values='stream-value' load_dotenv=True resulting config='stream-value'
+existing empty file dotenv_values=None load_dotenv=False resulting config=None
+omitted file        dotenv_values='stream-value' load_dotenv=True resulting config='stream-value'
+python-dotenv 1.2.4 from source: 4 path/stream pairs matched for both APIs
+Exit code: 0
+
+$ git diff --check
+Exit code: 0
+
+Only src/dotenv/main.py docstrings changed. No commit or publication was made.

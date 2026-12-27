@@ -1,0 +1,52 @@
+[
+{
+"id":"later","art":"afternoon","kind":"clock","title":"明天几点见？","source":"校园生活","who":"小林","name":"图书馆的约定","tag":"推迟时间",
+"text":"明天的小组讨论原定下午三点开始，往后推半个小时。我们还是在图书馆见。",
+"en":"Tomorrow’s group discussion was set for 3 p.m. Let’s move it half an hour later. We’ll still meet at the library.",
+"prompt":"给小林回一句，确认讨论几点开始。",
+"goal":"听清时间的变化，用一句话确认。","key":"往后推",
+"hints":["先找原来的时间。","“往后推”就是比原来晚。","从下午三点出发，再过半个小时。"],
+"start":"好的，","end":"开始。","suggest":"好，那明天下午三点半开始。","next":"earlier",
+"listen":"听听小林怎么改时间。","lines":["明天的小组讨论原定下午三点开始，","往后推半个小时。","我们还是在图书馆见。"]
+},
+{
+"id":"earlier","art":"cinema","kind":"clock","title":"电影几点开场？","source":"周末出行","who":"阿晴","name":"雨夜看电影","tag":"提前时间",
+"text":"今晚的电影原定晚上八点开场，现在提前二十分钟。我们在电影院门口见吧。",
+"en":"Tonight’s film was due to start at 8 p.m. It’s now starting twenty minutes earlier. Let’s meet outside the cinema.",
+"prompt":"告诉阿晴，电影现在几点开场。",
+"goal":"区分“提前”和“推迟”。","key":"提前",
+"hints":["找找电影原来的开场时间。","“提前”表示时间变早了。","从晚上八点往回数二十分钟。"],
+"start":"那就","end":"开场。","suggest":"那电影晚上七点四十分开场。","next":"later",
+"listen":"听清新的开场安排。","lines":["今晚的电影原定晚上八点开场，","现在提前二十分钟。","我们在电影院门口见吧。"]
+},
+{
+"id":"class","art":"room","kind":"room","room":205,"title":"去哪间教室？","source":"校园生活","who":"丁老师","name":"临时换教室","tag":"变更地点",
+"text":"明天的口语课从203教室换到205教室了。上课时间不变。",
+"en":"Tomorrow’s speaking class has moved from Room 203 to Room 205. The class time is the same.",
+"prompt":"给同学回一句，告诉他新教室的号码。",
+"goal":"从两个地点里分清新地点。","key":"换到",
+"hints":["听听“从”和“到”的位置。","“从”后面是原来的地点。","注意“换到”后面的号码。"],
+"pieces":["明天","我们去","203","205","教室","上课。"],"suggest":"明天我们去205教室上课。","next":"noodles",
+"listen":"听听课在哪间教室上。","lines":["明天的口语课从203教室换到205教室了。","上课时间不变。"]
+},
+{
+"id":"noodles","art":"noodles","kind":"noodles","title":"帮我点碗面吧","source":"吃在街巷","who":"大明","name":"午饭吃什么","tag":"转述要求",
+"text":"能帮我带一碗牛肉面吗？我不吃辣，香菜可以多放一点。",
+"en":"Could you pick up a bowl of beef noodles for me? I don’t eat spicy food. A little extra cilantro would be great.",
+"prompt":"替大明点一碗面，告诉店员辣椒怎么放。",
+"goal":"听清口味，把同伴的话转告店员。","key":"不吃辣",
+"hints":["要点什么面？能吃辣吗？","“少辣”和“不辣”意思不一样。","可以用“请给我……，不要放……”来点餐。"],
+"pieces":["请给我","一碗","牛肉面，","少放","不要放","辣椒。","香菜多一点。"],"suggest":"请给我一碗牛肉面，不要放辣椒，香菜可以多放一点。","next":"class",
+"listen":"留意大明不吃什么。","lines":["能帮我带一碗牛肉面吗？","我不吃辣，","香菜可以多放一点。"]
+},
+{
+"id":"stream","art":"stream","kind":"water","title":"把风景寄出去","source":"山水之间","who":"小安","name":"一张明信片","tag":"写出程度",
+"text":"你说那里的溪水很清。到底有多清？写一句话，让我也能想象出来吧。",
+"en":"You said the stream was clear. Just how clear was it? Write a sentence so I can picture it too.",
+"prompt":"用“清得……”写一句话，让小安想象出溪水的样子。",
+"goal":"用看得见的细节来写程度。","key":"有多清",
+"hints":["往水面下面看，能看见什么？","可以写小鱼、鱼尾或石子的形状。","试试从“溪水清得能看见……”开始。"],
+"pieces":["这里的","溪水","清得","清的","能看见","水底的","小鱼。","石子。"],"suggest":"这里的溪水清得能看见水底的石子。","next":"later",
+"listen":"听一听，朋友想知道什么？","lines":["你说那里的溪水很清。","到底有多清？","写一句话，让我也能想象出来吧。"]
+}
+]

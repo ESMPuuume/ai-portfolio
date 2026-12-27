@@ -74,5 +74,13 @@
   ],
   "verification": "week16_收官/验收记录.md",
   "checksums": "week16_收官/SHA256SUMS.txt",
-  "local_check": "python -X utf8 week16_收官/验证提交.py"
+  "local_check": "python -X utf8 week16_收官/验证提交.py",
+  "launcher": "index.html",
+  "independent_submission": {
+    "directory": "F25210136_姚柄成_CapstoneV2.0/",
+    "manifest": "F25210136_姚柄成_CapstoneV2.0/SUBMISSION.json",
+    "readme": "F25210136_姚柄成_CapstoneV2.0/README.md",
+    "entrypoint": "F25210136_姚柄成_CapstoneV2.0/CapstoneV2.0/index.html",
+    "local_check": "python -X utf8 F25210136_姚柄成_CapstoneV2.0/验证提交.py"
+  }
 }

@@ -1,0 +1,59 @@
+/* Fixed navigation. The indicator, rather than the user's pointer target, moves. */
+#app .zyMenu{position:relative;isolation:isolate;overflow-anchor:none}
+#app .zyMenu>.railPill{position:absolute;left:0;z-index:0;pointer-events:none;border-radius:9px;background:var(--rbright);border:1px solid #97b8fc38;box-shadow:0 2px 5px #0c1b4825}
+.railPill:before{content:'';position:absolute;top:22%;height:56%;left:-1px;width:3px;background:var(--gold);border-radius:0 4px 4px 0}
+#app .zySide .navitem{position:relative;z-index:1;transition:color .15s,background-color .15s;transform:none}
+#app .zySide .navitem b{font-weight:530}
+#app .zySide .navitem .i{transform:none;transition:color .14s}
+#app .zyMenu .navitem.on{background:transparent;box-shadow:none;border-color:transparent}
+#app .zySide .navitem.on:before{display:none}
+#app .zySide .navitem:active{background-color:#fff2}
+#app .zySide .navitem:focus-visible{outline:2px solid var(--gold);outline-offset:-2px}
+#app .zySide .railSettings .line,#app .zySide .account{transform:none}
+#app .navitem,#app .phTabs>button,#app .studyNav button,#app .bandOption{transform:none}
+#app .studyNav .active{position:relative;transition:none}
+#app .phTabs .now:has(.tabInk):after{display:none}
+#app .studyNav .active:has(.tabInk){box-shadow:none}
+#app .tabInk{transform-origin:left;pointer-events:none;border-radius:2px}
+#app .phTabs .tabInk{bottom:-1px}
+#app .zySide .account{min-height:0}
+#app .zySide .account>div{min-width:0}
+#app .zySide .account b{white-space:nowrap;text-overflow:ellipsis;overflow:hidden;display:block}
+#app .zyMenu .navitem .i{flex:none}
+#app .english .zySide .navitem{gap:9px;padding-inline:10px}
+#app .english .zySide .navitem b{font-size:15px}
+#app .english .zySide .navitem .i{width:18px}
+
+/* Local learning identity. A receipt only changes after the write has succeeded. */
+#app .zySide .account{padding-inline:9px;gap:10px}
+#app .account .av{flex:none}
+#app .account div{text-align:left}
+#app .account small[data-save-line]{display:flex;align-items:center;gap:5px;line-height:18px;white-space:nowrap;letter-spacing:0}
+[data-save-line]:before,.saveWelcome i,.profileReceipt i{content:"";display:inline-block;flex:none;width:7px;height:7px;border-radius:50%;background:#99aaca}
+body[data-save="error"],body[data-save="blocked"]{--saveDot:#ec855a}
+body[data-save="writing"],body[data-save="deleting"]{--saveDot:#f0b84c}
+body[data-save="saved"]{--saveDot:#52bd94}
+[data-save-line]:before,.profileReceipt i,.saveWelcome i{background:var(--saveDot,#98a9c4)}
+body[data-save="writing"] [data-save-line]:before{animation:saveLit .65s ease-in-out infinite alternate}
+@keyframes saveLit{to{opacity:.52}}
+#app .zyTitle .saveWelcome{display:flex;align-items:center;gap:8px;background:var(--card);border:var(--line);border-radius:9px;height:37px;padding-inline:12px;font-size:15px;color:var(--text);margin-right:14px;white-space:nowrap}
+#app .zyTitle .saveWelcome b{font-size:13px;line-height:19px;color:var(--prime);border-radius:5px;background:var(--tint);padding:1px 6px}
+#app .zyTitle .saveWelcome:hover{border-color:var(--prime)}
+.profileIdentity{gap:14px}
+.profileIdentity .boxInput{min-width:0;flex:1}
+.savePrivacy{display:flex;align-items:flex-start;gap:9px;color:var(--dim);background:var(--paper);font-size:14px;line-height:1.6;padding:12px 15px;margin:13px 0;border-radius:10px}
+.savePrivacy>svg{flex:none;margin-top:2px;color:var(--prime)}
+#panel .profileReceipt{gap:9px;min-height:40px;margin-top:11px;line-height:1.6}
+.profileReceipt strong{font-size:15px;color:var(--text);font-weight:560}
+#panel [data-do="retryLocal"][hidden]{display:none}
+#panel .nick .boxInput{min-width:0}
+#panel .caps.row{flex-wrap:wrap}
+.narrow #app .zySide .account{gap:6px;padding-inline:4px}
+.narrow #app .account small[data-save-line]{font-size:12px}
+.narrow #app .zyTitle .saveWelcome{font-size:14px;margin-right:6px}
+.english [data-save-line]{font-size:12px}
+.narrow .english .account .av{width:32px;height:32px}
+@media(prefers-reduced-motion:reduce){[data-save-line]:before{animation:none!important}}
+.reduced [data-save-line]:before{animation:none!important}
+
+#app .heroNote h1{line-height:1.46;padding-block:2px 4px;flex:none}

@@ -1,0 +1,66 @@
+{
+  "checked_at": "2026-12-27T20:31:26+08:00",
+  "scope": "从暂存快照仅导出实名目录，在一个没有父级作品集、没有 .git 的空目录解压。关闭网络和音频后，以虚构学习者身份自动操作真实 Edge 界面。",
+  "procedure": "双击入口对应的本地文件，进入日常中文。输入初稿，查看两种读音，返回、查看提示、改写并发送。换到还伞一题，选择 huán 后提交。",
+  "deliverables": [
+    "CapstoneV2.0/",
+    "README.md",
+    "演示视频/知言_国际中文陪练_CapstoneV2.0.mp4",
+    "项目报告.md",
+    "路演稿.md",
+    "开源贡献记录.md"
+  ],
+  "program": {
+    "browser": "Microsoft Edge 159.0.4402.78",
+    "resolution": {
+      "width": 1024,
+      "height": 696
+    },
+    "muted": true,
+    "offline": true,
+    "external_requests": 0,
+    "page_errors": 0,
+    "opened_files": [
+      "index.html",
+      "CapstoneV2.0/index.html"
+    ],
+    "application_sha256": "473a9adf6fd1b570a7fa32b406604283549c34b0933e7dd3d933a3adf1991a9c",
+    "actions": [
+      "doorStart",
+      "noteWord",
+      "sense:0",
+      "sense:1",
+      "back",
+      "noteGuide",
+      "noteSend",
+      "drill:return",
+      "trialPick:1",
+      "checkTrial"
+    ],
+    "exercise": "日常中文 · 还书时间",
+    "draft": "我没还书。",
+    "readings": [
+      "hái",
+      "huán"
+    ],
+    "draft_after_lookup": "我没还书。",
+    "hint_requested": true,
+    "revision": "我还没还书，明天上午就还给你。",
+    "original_and_revision_visible": true,
+    "next_item": "还伞",
+    "answer": "B huán",
+    "graded_as_correct": true,
+    "saved_images": {
+      "独立验收_改写.png": "39535cbb718778faf4fe7ff1ce19cc78625c84a711699c2d526b4f099e2ddd3d",
+      "独立验收_辨音.png": "3b128f8d9f11bbffc28eb5a1bbefdcac19ffae85d3c0cd3c691e6713a768a06d"
+    }
+  },
+  "film": {
+    "frames_decoded": 3540,
+    "duration_seconds": 118.009,
+    "captions": 32,
+    "sha256": "29b889add522bc395e3d5202f948cfbb11c7d6be6fbc37b45025bc645fbf4d2f",
+    "decode_errors": 0
+  },
+  "limits": "本机离线基础版的操作复验。课堂互查、个人理解与教师评分另行确认。"
+}

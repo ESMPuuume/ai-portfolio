@@ -1,0 +1,15 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="@@policy@@">
+<meta name="referrer" content="no-referrer">
+<title>知言 · 中文自习室</title>
+<link rel="icon" href="@@favicon@@"><style>@@css@@</style></head><body>
+<div id="app"></div>
+<dialog id="panel" aria-labelledby="panelTitle"></dialog>
+<div id="notice" aria-live="polite" role="status"></div>
+<div id="launch"><img alt="知言" src="@@emblem@@"></div>
+<input id="loadProfile" type="file" accept=".json,application/json" hidden>
+<input id="loadText" type="file" accept=".txt,.md,text/plain,text/markdown" hidden>
+<pre id="creditsText" hidden>@@credits@@</pre>
+<script id="dict-data" type="application/octet-stream">@@dictionary@@</script>
+<script>@@js@@</script></body></html>
